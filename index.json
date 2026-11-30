@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-11-27T02:33:22.551Z",
-  "total_datasets": 599,
-  "total_records": 1098112,
+  "generated": "2026-11-30T02:25:05.389Z",
+  "total_datasets": 600,
+  "total_records": 1098158,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -2033,6 +2033,34 @@
         "xlsx": {
           "name": "pl-produkty-tradycyjne-wojewodztwa_PL.xlsx",
           "size": 7038
+        }
+      }
+    },
+    {
+      "id": "pl-przecietne-ceny-detaliczne-zywnosci-2021-2025",
+      "name": "Przeciętne ceny detaliczne wybranych artykułów żywnościowych (2021–2025)",
+      "category": "food",
+      "record_count": 46,
+      "columns": [
+        "product",
+        "quantity",
+        "y2021",
+        "y2022",
+        "y2023",
+        "y2024",
+        "y2025"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P1466",
+      "updated": "2026-11",
+      "size": 10781,
+      "files": {
+        "csv": {
+          "name": "pl-przecietne-ceny-detaliczne-zywnosci-2021-2025_PL.csv",
+          "size": 3020
+        },
+        "xlsx": {
+          "name": "pl-przecietne-ceny-detaliczne-zywnosci-2021-2025_PL.xlsx",
+          "size": 9210
         }
       }
     },

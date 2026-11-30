@@ -1,0 +1,475 @@
+{
+  "id": "pl-przecietne-ceny-detaliczne-zywnosci-2021-2025",
+  "name": "Przeciętne ceny detaliczne wybranych artykułów żywnościowych (2021–2025)",
+  "title": "Przeciętne ceny detaliczne wybranych artykułów żywnościowych (2021–2025)",
+  "description": "Średnie roczne ceny detaliczne (w zł) wybranych artykułów żywnościowych i napojów bezalkoholowych w Polsce w latach 2021–2025 według GUS (Bank Danych Lokalnych). Puste pole oznacza brak notowania danego artykułu w danym roku.",
+  "category": "food",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P1466",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P1466",
+  "updated": "2026-11",
+  "record_count": 46,
+  "columns": [
+    {
+      "key": "product",
+      "label": "Product",
+      "type": "string"
+    },
+    {
+      "key": "quantity",
+      "label": "Quantity",
+      "type": "string"
+    },
+    {
+      "key": "y2021",
+      "label": "Y2021",
+      "type": "number"
+    },
+    {
+      "key": "y2022",
+      "label": "Y2022",
+      "type": "number"
+    },
+    {
+      "key": "y2023",
+      "label": "Y2023",
+      "type": "number"
+    },
+    {
+      "key": "y2024",
+      "label": "Y2024",
+      "type": "number"
+    },
+    {
+      "key": "y2025",
+      "label": "Y2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "product": "ryż",
+      "quantity": "1kg",
+      "y2021": 4.59,
+      "y2022": 5.72,
+      "y2023": 6.48,
+      "y2024": 6.23,
+      "y2025": 6.32
+    },
+    {
+      "product": "bułka pszenna mała wagi do 60g",
+      "quantity": "1 szt.",
+      "y2021": "",
+      "y2022": "",
+      "y2023": "",
+      "y2024": 0.84,
+      "y2025": 0.88
+    },
+    {
+      "product": "mąka pszenna",
+      "quantity": "1kg",
+      "y2021": "",
+      "y2022": "",
+      "y2023": 4.08,
+      "y2024": 3.87,
+      "y2025": 3.76
+    },
+    {
+      "product": "chleb żytni razowy",
+      "quantity": "1kg",
+      "y2021": 8.8,
+      "y2022": 10.98,
+      "y2023": 12.63,
+      "y2024": 13.41,
+      "y2025": 13.99
+    },
+    {
+      "product": "chleb pszenno-żytni",
+      "quantity": "0,5kg",
+      "y2021": 3.17,
+      "y2022": 4.16,
+      "y2023": 4.82,
+      "y2024": 5.13,
+      "y2025": 5.38
+    },
+    {
+      "product": "musli zbożowe z dodatkami (np. owoców)",
+      "quantity": "350g",
+      "y2021": "",
+      "y2022": "",
+      "y2023": "",
+      "y2024": 8.36,
+      "y2025": 8.62
+    },
+    {
+      "product": "makaron jajeczny",
+      "quantity": "400g",
+      "y2021": 4.67,
+      "y2022": 5.49,
+      "y2023": 6.42,
+      "y2024": 6.6,
+      "y2025": 6.49
+    },
+    {
+      "product": "kasza jęczmienna",
+      "quantity": "0,5kg",
+      "y2021": 2.68,
+      "y2022": 3.31,
+      "y2023": 3.8,
+      "y2024": 3.85,
+      "y2025": 3.84
+    },
+    {
+      "product": "kasza gryczana, prażona",
+      "quantity": "0,5kg",
+      "y2021": 5.44,
+      "y2022": 7.59,
+      "y2023": 8.49,
+      "y2024": 7.35,
+      "y2025": 6.86
+    },
+    {
+      "product": "mięso wieprzowe bez kości (schab)",
+      "quantity": "1kg",
+      "y2021": 17.99,
+      "y2022": 21.84,
+      "y2023": 25.73,
+      "y2024": 26.02,
+      "y2025": 25.04
+    },
+    {
+      "product": "mięso wieprzowe bez kości (łopatka)",
+      "quantity": "1kg",
+      "y2021": 14.65,
+      "y2022": 17.38,
+      "y2023": 20.77,
+      "y2024": 20.25,
+      "y2025": 19.44
+    },
+    {
+      "product": "kurczęta patroszone",
+      "quantity": "1kg",
+      "y2021": 8.55,
+      "y2022": 11.69,
+      "y2023": 11.76,
+      "y2024": 11.93,
+      "y2025": 13.24
+    },
+    {
+      "product": "kiełbasa sucha",
+      "quantity": "1kg",
+      "y2021": 37.85,
+      "y2022": 42.43,
+      "y2023": 47.94,
+      "y2024": 50.31,
+      "y2025": 52.02
+    },
+    {
+      "product": "boczek wędzony",
+      "quantity": "1kg",
+      "y2021": 27.74,
+      "y2022": 30.79,
+      "y2023": 36.03,
+      "y2024": 38.04,
+      "y2025": 39.45
+    },
+    {
+      "product": "salceson",
+      "quantity": "1kg",
+      "y2021": 20.1,
+      "y2022": 23.01,
+      "y2023": 26.98,
+      "y2024": 28.3,
+      "y2025": 29.68
+    },
+    {
+      "product": "kiszka kaszana",
+      "quantity": "1kg",
+      "y2021": 14.14,
+      "y2022": 16.83,
+      "y2023": 19.55,
+      "y2024": 20.71,
+      "y2025": 21.87
+    },
+    {
+      "product": "filety z morszczuka mrożone",
+      "quantity": "1kg",
+      "y2021": 26.86,
+      "y2022": 32.68,
+      "y2023": 39.09,
+      "y2024": 40.1,
+      "y2025": 40.99
+    },
+    {
+      "product": "makrela wędzona, odgłowiona",
+      "quantity": "1kg",
+      "y2021": 20.22,
+      "y2022": 24,
+      "y2023": 26.33,
+      "y2024": 27.77,
+      "y2025": 33.31
+    },
+    {
+      "product": "mleko krowie spożywcze o zawartości tłuszczu 3-3,5%, sterylizowane",
+      "quantity": "1l",
+      "y2021": 3.05,
+      "y2022": 3.8,
+      "y2023": 4.37,
+      "y2024": 4.33,
+      "y2025": 4.4
+    },
+    {
+      "product": "jogurt owocowy",
+      "quantity": "150g",
+      "y2021": 1.47,
+      "y2022": 1.7,
+      "y2023": 1.97,
+      "y2024": 1.98,
+      "y2025": 2.06
+    },
+    {
+      "product": "ser dojrzewający",
+      "quantity": "1kg",
+      "y2021": 22.88,
+      "y2022": 30.79,
+      "y2023": 32.06,
+      "y2024": 31.11,
+      "y2025": 32.82
+    },
+    {
+      "product": "śmietana 18% tłuszczu",
+      "quantity": "200g",
+      "y2021": 1.97,
+      "y2022": 2.35,
+      "y2023": 2.73,
+      "y2024": 2.79,
+      "y2025": 2.88
+    },
+    {
+      "product": "jaja kurze świeże",
+      "quantity": "1szt.",
+      "y2021": 0.67,
+      "y2022": 0.81,
+      "y2023": 0.99,
+      "y2024": 0.94,
+      "y2025": 1.13
+    },
+    {
+      "product": "masło świeże o zawartości tłuszczu ok. 82,5%",
+      "quantity": "200g",
+      "y2021": 5.75,
+      "y2022": 7.87,
+      "y2023": 6.9,
+      "y2024": 7.78,
+      "y2025": 8.99
+    },
+    {
+      "product": "karp świeży lub chłodzony",
+      "quantity": "1kg",
+      "y2021": "",
+      "y2022": "",
+      "y2023": "",
+      "y2024": 37.6,
+      "y2025": 38.32
+    },
+    {
+      "product": "olej rzepakowy produkcji krajowej",
+      "quantity": "1l",
+      "y2021": 7.47,
+      "y2022": 11.53,
+      "y2023": 10.71,
+      "y2024": 9.1,
+      "y2025": 9.55
+    },
+    {
+      "product": "boczek surowy",
+      "quantity": "1kg",
+      "y2021": 18.03,
+      "y2022": 20.81,
+      "y2023": 23.49,
+      "y2024": 23.42,
+      "y2025": 23.65
+    },
+    {
+      "product": "słonina",
+      "quantity": "1kg",
+      "y2021": 7.64,
+      "y2022": 9.23,
+      "y2023": 11.64,
+      "y2024": 11.74,
+      "y2025": 11.17
+    },
+    {
+      "product": "smalec",
+      "quantity": "250g",
+      "y2021": 2.09,
+      "y2022": 2.92,
+      "y2023": 3.54,
+      "y2024": 3.27,
+      "y2025": 3.23
+    },
+    {
+      "product": "mieszanka mrożona marchew i groszek",
+      "quantity": "0,5kg",
+      "y2021": 5.62,
+      "y2022": 6.32,
+      "y2023": 7.15,
+      "y2024": 7.62,
+      "y2025": 7.94
+    },
+    {
+      "product": "cukier biały kryształ",
+      "quantity": "1kg",
+      "y2021": 2.87,
+      "y2022": 4.75,
+      "y2023": 6.13,
+      "y2024": 4.61,
+      "y2025": 3.28
+    },
+    {
+      "product": "dżem",
+      "quantity": "360g",
+      "y2021": 5.13,
+      "y2022": 5.65,
+      "y2023": 6.96,
+      "y2024": 7.3,
+      "y2025": 7.7
+    },
+    {
+      "product": "czekolada mleczna",
+      "quantity": "100g",
+      "y2021": 4.06,
+      "y2022": 4.14,
+      "y2023": 4.59,
+      "y2024": 5.22,
+      "y2025": 7.56
+    },
+    {
+      "product": "kawa naturalna rozpuszczalna",
+      "quantity": "100g",
+      "y2021": "",
+      "y2022": "",
+      "y2023": 17.21,
+      "y2024": 18.08,
+      "y2025": 20.31
+    },
+    {
+      "product": "herbata czarna, liściasta",
+      "quantity": "100g",
+      "y2021": 7.89,
+      "y2022": 8.32,
+      "y2023": 10,
+      "y2024": 11.77,
+      "y2025": 11.15
+    },
+    {
+      "product": "kakao naturalne",
+      "quantity": "100g",
+      "y2021": 5.14,
+      "y2022": 5.79,
+      "y2023": 6.8,
+      "y2024": 7.1,
+      "y2025": 8.59
+    },
+    {
+      "product": "sok jabłkowy",
+      "quantity": "1l",
+      "y2021": 4.1,
+      "y2022": 4.15,
+      "y2023": 4.55,
+      "y2024": 4.83,
+      "y2025": 5.42
+    },
+    {
+      "product": "mięso wołowe z kością",
+      "quantity": "1kg",
+      "y2021": "",
+      "y2022": "",
+      "y2023": 35.84,
+      "y2024": 36.91,
+      "y2025": 42.39
+    },
+    {
+      "product": "szynka wieprzowa",
+      "quantity": "1kg",
+      "y2021": "",
+      "y2022": "",
+      "y2023": 41.27,
+      "y2024": 43.97,
+      "y2025": 45.86
+    },
+    {
+      "product": "konserwa mięsna, w puszce",
+      "quantity": "300g",
+      "y2021": "",
+      "y2022": "",
+      "y2023": 7.74,
+      "y2024": 8.21,
+      "y2025": 8.21
+    },
+    {
+      "product": "ser twarogowy",
+      "quantity": "1kg",
+      "y2021": "",
+      "y2022": "",
+      "y2023": 20.11,
+      "y2024": 20.71,
+      "y2025": 21.41
+    },
+    {
+      "product": "miód pszczeli",
+      "quantity": "400g",
+      "y2021": "",
+      "y2022": "",
+      "y2023": 19.34,
+      "y2024": 19.62,
+      "y2025": 19.8
+    },
+    {
+      "product": "sok wieloowocowy",
+      "quantity": "300ml",
+      "y2021": "",
+      "y2022": "",
+      "y2023": 4.24,
+      "y2024": 4.47,
+      "y2025": 4.42
+    },
+    {
+      "product": "kiełbasa",
+      "quantity": "1kg",
+      "y2021": "",
+      "y2022": "",
+      "y2023": "",
+      "y2024": "",
+      "y2025": 32.96
+    },
+    {
+      "product": "polędwica lub szynka drobiowa",
+      "quantity": "1kg",
+      "y2021": "",
+      "y2022": "",
+      "y2023": "",
+      "y2024": "",
+      "y2025": 34.88
+    },
+    {
+      "product": "owoce mrożone",
+      "quantity": "0,5kg",
+      "y2021": "",
+      "y2022": "",
+      "y2023": "",
+      "y2024": "",
+      "y2025": 12.06
+    }
+  ],
+  "meta": {
+    "title": "Przeciętne ceny detaliczne wybranych artykułów żywnościowych (2021–2025) - Free Download",
+    "description": "Średnie roczne ceny detaliczne (w zł) wybranych artykułów żywnościowych i napojów bezalkoholowych w Polsce w latach 2021–2025 według GUS (Bank Danych Lokalnych). Puste pole oznacza brak notowania danego artykułu w danym roku. Contains 46 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Przeciętne ceny detaliczne wybranych artykułów żywnościowych (2021–2025) | ListBase",
+    "seo_description": "Download Przeciętne ceny detaliczne wybranych artykułów żywnościowych (2021–2025) — 46 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 46 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P1466"
+    ]
+  }
+}
