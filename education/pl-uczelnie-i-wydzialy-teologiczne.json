@@ -1,0 +1,196 @@
+{
+  "id": "pl-uczelnie-i-wydzialy-teologiczne",
+  "name": "Uczelnie i wydziały teologiczne w Polsce",
+  "title": "Uczelnie i wydziały teologiczne w Polsce",
+  "description": "Wyższe szkoły teologiczne, seminaria duchowne i wydziały teologiczne uczelni w Polsce wraz z wyznaniem (dla szkół kościelnych) oraz rektorem lub dziekanem.",
+  "category": "education",
+  "source": "https://pl.wikipedia.org/wiki/Uczelnie_teologiczne_w_Polsce",
+  "source_url": "https://pl.wikipedia.org/wiki/Uczelnie_teologiczne_w_Polsce",
+  "updated": "2026-11",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "denomination",
+      "label": "Denomination",
+      "type": "string"
+    },
+    {
+      "key": "head",
+      "label": "Head",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Ewangelikalna Wyższa Szkoła Teologiczna we Wrocławiu",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Ewangelikalizm",
+      "head": "dr hab. Wojciech Szczerba, prof. EWST"
+    },
+    {
+      "name": "Instytut Teologiczny im. Bł. Wincentego Kadłubka w Sandomierzu",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Kościół Katolicki",
+      "head": "ks. dr hab. Roman B. Sieroń, prof. KUL"
+    },
+    {
+      "name": "Instytut Teologiczny im. św. Jana Kantego w Bielsku-Białej",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Kościół Katolicki",
+      "head": "ks. prof. dr hab. Tadeusz Borutka"
+    },
+    {
+      "name": "Papieski Wydział Teologiczny w Warszawie",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Kościół Katolicki",
+      "head": "ks. prof. dr hab. Krzysztof Pawlina"
+    },
+    {
+      "name": "Papieski Wydział Teologiczny we Wrocławiu",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Kościół Katolicki",
+      "head": "ks. prof. PWT dr hab. Andrzej Tomko"
+    },
+    {
+      "name": "Prawosławne Seminarium Duchowne w Warszawie",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Polski Autokefaliczny Kościół Prawosławny",
+      "head": "ks. mitrat dr Jerzy Tofiluk"
+    },
+    {
+      "name": "Wyższa Szkoła Teologiczno-Humanistyczna im. Michała Beliny-Czechowskiego w Podkowie Leśnej",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Kościół Adwentystów Dnia Siódmego w RP",
+      "head": "dr Adam Grześkowiak"
+    },
+    {
+      "name": "Wyższa Szkoła Teologiczno-Społeczna w Warszawie",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Kościół Zielonoświątkowy w RP",
+      "head": "dr Ewa Wasilewska-Kamińska"
+    },
+    {
+      "name": "Wyższe Baptystyczne Seminarium Teologiczne w Warszawie",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Kościół Chrześcijan Baptystów w RP",
+      "head": "pastor dr Włodzimierz Tasak"
+    },
+    {
+      "name": "Wyższe Seminarium Duchowne Kościoła Polskokatolickiego w Warszawie",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Kościół Polskokatolicki w RP",
+      "head": "bp dr Andrzej Gontarek"
+    },
+    {
+      "name": "Wyższe Seminarium Kościoła Starokatolickiego Mariawitów w Płocku",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Kościół Starokatolicki Mariawitów w RP",
+      "head": "bp Jarosław Maria Jan Opala"
+    },
+    {
+      "name": "Wyższe Seminarium Teologiczne im. Jana Łaskiego w Warszawie",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Kościół Ewangelicko-Metodystyczny w RP",
+      "head": "ks. Józef Bartos"
+    },
+    {
+      "name": "Wyższe Śląskie Seminarium Duchowne w Katowicach",
+      "type": "wyższa szkoła teologiczna",
+      "denomination": "Kościół Katolicki",
+      "head": "ks. Krzysztof Matuszewski"
+    },
+    {
+      "name": "Wyższe Seminarium Duchowne Polskiego Narodowego Katolickiego Kościoła w RP im. bpa Józefa Padewskiego",
+      "type": "seminarium duchowne",
+      "denomination": "Polski Narodowy Katolicki Kościół w RP",
+      "head": "bp Tomasz Rybka"
+    },
+    {
+      "name": "Wyższe Seminarium Duchowne Katolickiego Kościoła Narodowego",
+      "type": "seminarium duchowne",
+      "denomination": "Katolicki Kościół Narodowy w Polsce",
+      "head": "ks. Marcin Dżuła"
+    },
+    {
+      "name": "Wydział Teologiczny Chrześcijańskiej Akademii Teologicznej w Warszawie",
+      "type": "wydział teologiczny uczelni",
+      "denomination": "",
+      "head": "dr hab. Jerzy Ostapczuk"
+    },
+    {
+      "name": "Wydział Teologiczny Uniwersytetu im. Adama Mickiewicza w Poznaniu",
+      "type": "wydział teologiczny uczelni",
+      "denomination": "",
+      "head": "ks. dr hab. Mieczysław Polak, prof. uczelni"
+    },
+    {
+      "name": "Wydział Teologiczny Uniwersytetu Kardynała Stefana Wyszyńskiego w Warszawie",
+      "type": "wydział teologiczny uczelni",
+      "denomination": "",
+      "head": "ks. dr hab. Rafał Bednarczyk, prof. uczelni"
+    },
+    {
+      "name": "Wydział Teologiczny Uniwersytetu Mikołaja Kopernika w Toruniu",
+      "type": "wydział teologiczny uczelni",
+      "denomination": "",
+      "head": "ks. prof. dr hab. Dariusz Kotecki"
+    },
+    {
+      "name": "Wydział Teologiczny Uniwersytetu Opolskiego",
+      "type": "wydział teologiczny uczelni",
+      "denomination": "",
+      "head": "ks. dr hab. Mateusz Rafał Potoczny, prof. uczelni"
+    },
+    {
+      "name": "Wydział Teologiczny Uniwersytetu Papieskiego Jana Pawła II w Krakowie",
+      "type": "wydział teologiczny uczelni",
+      "denomination": "",
+      "head": "ks. dr hab. Witold Ostafiński, prof. uczelni"
+    },
+    {
+      "name": "Wydział Teologiczny Uniwersytetu Szczecińskiego",
+      "type": "wydział teologiczny uczelni",
+      "denomination": "",
+      "head": "ks. dr hab. Kazimierz Dullak"
+    },
+    {
+      "name": "Wydział Teologiczny Uniwersytetu Śląskiego",
+      "type": "wydział teologiczny uczelni",
+      "denomination": "",
+      "head": "ks. dr hab. Jacek Kempa, prof. uczelni"
+    },
+    {
+      "name": "Wydział Teologii Katolickiego Uniwersytetu Lubelskiego Jana Pawła II",
+      "type": "wydział teologiczny uczelni",
+      "denomination": "",
+      "head": "ks. prof. dr hab. Przemysław Kantyka"
+    },
+    {
+      "name": "Wydział Teologii Uniwersytetu Warmińsko-Mazurskiego",
+      "type": "wydział teologiczny uczelni",
+      "denomination": "",
+      "head": "ks. dr hab. Adam Bielinowicz, prof. uczelni"
+    }
+  ],
+  "meta": {
+    "title": "Uczelnie i wydziały teologiczne w Polsce - Free Download",
+    "description": "Wyższe szkoły teologiczne, seminaria duchowne i wydziały teologiczne uczelni w Polsce wraz z wyznaniem (dla szkół kościelnych) oraz rektorem lub dziekanem. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Uczelnie i wydziały teologiczne w Polsce | ListBase",
+    "seo_description": "Download Uczelnie i wydziały teologiczne w Polsce — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Uczelnie_teologiczne_w_Polsce"
+    ]
+  }
+}

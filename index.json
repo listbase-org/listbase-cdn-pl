@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-11-30T02:25:05.389Z",
-  "total_datasets": 600,
-  "total_records": 1098158,
+  "generated": "2026-11-30T02:25:13.726Z",
+  "total_datasets": 601,
+  "total_records": 1098183,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "entertainment",
@@ -977,6 +977,31 @@
         "xlsx": {
           "name": "pl-szkoly_PL.xlsx",
           "size": 524202
+        }
+      }
+    },
+    {
+      "id": "pl-uczelnie-i-wydzialy-teologiczne",
+      "name": "Uczelnie i wydziały teologiczne w Polsce",
+      "category": "education",
+      "record_count": 25,
+      "columns": [
+        "name",
+        "type",
+        "denomination",
+        "head"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Uczelnie_teologiczne_w_Polsce",
+      "updated": "2026-11",
+      "size": 7462,
+      "files": {
+        "csv": {
+          "name": "pl-uczelnie-i-wydzialy-teologiczne_PL.csv",
+          "size": 3800
+        },
+        "xlsx": {
+          "name": "pl-uczelnie-i-wydzialy-teologiczne_PL.xlsx",
+          "size": 8309
         }
       }
     },
