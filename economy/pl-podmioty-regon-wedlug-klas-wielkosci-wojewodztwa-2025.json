@@ -1,0 +1,205 @@
+{
+  "id": "pl-podmioty-regon-wedlug-klas-wielkosci-wojewodztwa-2025",
+  "name": "Podmioty gospodarki narodowej w rejestrze REGON według klas wielkości i województw (2025)",
+  "title": "Podmioty gospodarki narodowej w rejestrze REGON według klas wielkości i województw (2025)",
+  "description": "Liczba podmiotów gospodarki narodowej wpisanych do rejestru REGON w 2025 r. w każdym województwie, z podziałem na klasy wielkości według liczby pracujących (0–9, 10–49, 50–249, 250–999, 1000 i więcej). Źródło: GUS, Bank Danych Lokalnych.",
+  "category": "economy",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2315",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2315",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "podmioty_ogolem",
+      "label": "Podmioty Ogolem",
+      "type": "number"
+    },
+    {
+      "key": "podmioty_0_9",
+      "label": "Podmioty 0 9",
+      "type": "number"
+    },
+    {
+      "key": "podmioty_10_49",
+      "label": "Podmioty 10 49",
+      "type": "number"
+    },
+    {
+      "key": "podmioty_50_249",
+      "label": "Podmioty 50 249",
+      "type": "number"
+    },
+    {
+      "key": "podmioty_250_999",
+      "label": "Podmioty 250 999",
+      "type": "number"
+    },
+    {
+      "key": "podmioty_1000_i_wiecej",
+      "label": "Podmioty 1000 I Wiecej",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "wojewodztwo": "mazowieckie",
+      "podmioty_ogolem": 1089830,
+      "podmioty_0_9": 1060882,
+      "podmioty_10_49": 23171,
+      "podmioty_50_249": 4742,
+      "podmioty_250_999": 778,
+      "podmioty_1000_i_wiecej": 257
+    },
+    {
+      "wojewodztwo": "śląskie",
+      "podmioty_ogolem": 556288,
+      "podmioty_0_9": 536748,
+      "podmioty_10_49": 15787,
+      "podmioty_50_249": 3233,
+      "podmioty_250_999": 447,
+      "podmioty_1000_i_wiecej": 73
+    },
+    {
+      "wojewodztwo": "wielkopolskie",
+      "podmioty_ogolem": 530897,
+      "podmioty_0_9": 514495,
+      "podmioty_10_49": 13353,
+      "podmioty_50_249": 2651,
+      "podmioty_250_999": 334,
+      "podmioty_1000_i_wiecej": 64
+    },
+    {
+      "wojewodztwo": "małopolskie",
+      "podmioty_ogolem": 516516,
+      "podmioty_0_9": 502329,
+      "podmioty_10_49": 11654,
+      "podmioty_50_249": 2207,
+      "podmioty_250_999": 272,
+      "podmioty_1000_i_wiecej": 54
+    },
+    {
+      "wojewodztwo": "dolnośląskie",
+      "podmioty_ogolem": 469865,
+      "podmioty_0_9": 458445,
+      "podmioty_10_49": 9129,
+      "podmioty_50_249": 1952,
+      "podmioty_250_999": 286,
+      "podmioty_1000_i_wiecej": 53
+    },
+    {
+      "wojewodztwo": "pomorskie",
+      "podmioty_ogolem": 380508,
+      "podmioty_0_9": 370801,
+      "podmioty_10_49": 7801,
+      "podmioty_50_249": 1677,
+      "podmioty_250_999": 196,
+      "podmioty_1000_i_wiecej": 33
+    },
+    {
+      "wojewodztwo": "łódzkie",
+      "podmioty_ogolem": 296577,
+      "podmioty_0_9": 286767,
+      "podmioty_10_49": 8027,
+      "podmioty_50_249": 1557,
+      "podmioty_250_999": 190,
+      "podmioty_1000_i_wiecej": 36
+    },
+    {
+      "wojewodztwo": "zachodniopomorskie",
+      "podmioty_ogolem": 259159,
+      "podmioty_0_9": 252471,
+      "podmioty_10_49": 5456,
+      "podmioty_50_249": 1101,
+      "podmioty_250_999": 111,
+      "podmioty_1000_i_wiecej": 20
+    },
+    {
+      "wojewodztwo": "kujawsko-pomorskie",
+      "podmioty_ogolem": 234467,
+      "podmioty_0_9": 226573,
+      "podmioty_10_49": 6311,
+      "podmioty_50_249": 1380,
+      "podmioty_250_999": 171,
+      "podmioty_1000_i_wiecej": 32
+    },
+    {
+      "wojewodztwo": "lubelskie",
+      "podmioty_ogolem": 221103,
+      "podmioty_0_9": 214892,
+      "podmioty_10_49": 4994,
+      "podmioty_50_249": 1098,
+      "podmioty_250_999": 92,
+      "podmioty_1000_i_wiecej": 27
+    },
+    {
+      "wojewodztwo": "podkarpackie",
+      "podmioty_ogolem": 218997,
+      "podmioty_0_9": 212306,
+      "podmioty_10_49": 5312,
+      "podmioty_50_249": 1207,
+      "podmioty_250_999": 144,
+      "podmioty_1000_i_wiecej": 28
+    },
+    {
+      "wojewodztwo": "warmińsko-mazurskie",
+      "podmioty_ogolem": 152340,
+      "podmioty_0_9": 147507,
+      "podmioty_10_49": 3808,
+      "podmioty_50_249": 920,
+      "podmioty_250_999": 93,
+      "podmioty_1000_i_wiecej": 12
+    },
+    {
+      "wojewodztwo": "lubuskie",
+      "podmioty_ogolem": 136812,
+      "podmioty_0_9": 132940,
+      "podmioty_10_49": 3088,
+      "podmioty_50_249": 706,
+      "podmioty_250_999": 69,
+      "podmioty_1000_i_wiecej": 9
+    },
+    {
+      "wojewodztwo": "świętokrzyskie",
+      "podmioty_ogolem": 133914,
+      "podmioty_0_9": 129585,
+      "podmioty_10_49": 3510,
+      "podmioty_50_249": 712,
+      "podmioty_250_999": 91,
+      "podmioty_1000_i_wiecej": 16
+    },
+    {
+      "wojewodztwo": "podlaskie",
+      "podmioty_ogolem": 126612,
+      "podmioty_0_9": 122975,
+      "podmioty_10_49": 2860,
+      "podmioty_50_249": 692,
+      "podmioty_250_999": 70,
+      "podmioty_1000_i_wiecej": 15
+    },
+    {
+      "wojewodztwo": "opolskie",
+      "podmioty_ogolem": 117033,
+      "podmioty_0_9": 113326,
+      "podmioty_10_49": 3008,
+      "podmioty_50_249": 617,
+      "podmioty_250_999": 72,
+      "podmioty_1000_i_wiecej": 10
+    }
+  ],
+  "meta": {
+    "title": "Podmioty gospodarki narodowej w rejestrze REGON według klas wielkości i województw (2025) - Free Download",
+    "description": "Liczba podmiotów gospodarki narodowej wpisanych do rejestru REGON w 2025 r. w każdym województwie, z podziałem na klasy wielkości według liczby pracujących (0–9, 10–49, 50–249, 250–999, 1000 i więcej). Źródło: GUS, Bank Danych Lokalnych. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Podmioty gospodarki narodowej w rejestrze REGON według klas wielkości i województw (2025) | ListBase",
+    "seo_description": "Download Podmioty gospodarki narodowej w rejestrze REGON według klas wielkości i województw (2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2315"
+    ]
+  }
+}

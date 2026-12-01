@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-01T02:20:23.191Z",
-  "total_datasets": 602,
-  "total_records": 1098200,
+  "generated": "2026-12-01T02:20:32.400Z",
+  "total_datasets": 603,
+  "total_records": 1098216,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -701,6 +701,34 @@
         "xlsx": {
           "name": "pl-placa-minimalna_PL.xlsx",
           "size": 9344
+        }
+      }
+    },
+    {
+      "id": "pl-podmioty-regon-wedlug-klas-wielkosci-wojewodztwa-2025",
+      "name": "Podmioty gospodarki narodowej w rejestrze REGON według klas wielkości i województw (2025)",
+      "category": "economy",
+      "record_count": 16,
+      "columns": [
+        "wojewodztwo",
+        "podmioty_ogolem",
+        "podmioty_0_9",
+        "podmioty_10_49",
+        "podmioty_50_249",
+        "podmioty_250_999",
+        "podmioty_1000_i_wiecej"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2315",
+      "updated": "2026-12",
+      "size": 6360,
+      "files": {
+        "csv": {
+          "name": "pl-podmioty-regon-wedlug-klas-wielkosci-wojewodztwa-2025_PL.csv",
+          "size": 1054
+        },
+        "xlsx": {
+          "name": "pl-podmioty-regon-wedlug-klas-wielkosci-wojewodztwa-2025_PL.xlsx",
+          "size": 7632
         }
       }
     },
