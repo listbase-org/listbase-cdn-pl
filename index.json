@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-11-30T02:25:13.726Z",
-  "total_datasets": 601,
-  "total_records": 1098183,
+  "generated": "2026-12-01T02:20:23.191Z",
+  "total_datasets": 602,
+  "total_records": 1098200,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "education",
@@ -649,6 +649,32 @@
         "xlsx": {
           "name": "pl-najwieksze-przedsiebiorstwa-2012_PL.xlsx",
           "size": 7926
+        }
+      }
+    },
+    {
+      "id": "pl-pkb-na-mieszkanca-wedlug-regionow-nuts2-2024",
+      "name": "PKB na mieszkańca według regionów NUTS 2 (2024)",
+      "category": "economy",
+      "record_count": 17,
+      "columns": [
+        "region",
+        "pkb_na_mieszkanca_zl_2024",
+        "pkb_na_mieszkanca_polska_100",
+        "pkb_ogolem_mln_zl_2024",
+        "pkb_na_mieszkanca_zl_2015"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P3499",
+      "updated": "2026-12",
+      "size": 5824,
+      "files": {
+        "csv": {
+          "name": "pl-pkb-na-mieszkanca-wedlug-regionow-nuts2-2024_PL.csv",
+          "size": 941
+        },
+        "xlsx": {
+          "name": "pl-pkb-na-mieszkanca-wedlug-regionow-nuts2-2024_PL.xlsx",
+          "size": 7512
         }
       }
     },

@@ -1,0 +1,170 @@
+{
+  "id": "pl-pkb-na-mieszkanca-wedlug-regionow-nuts2-2024",
+  "name": "PKB na mieszkańca według regionów NUTS 2 (2024)",
+  "title": "PKB na mieszkańca według regionów NUTS 2 (2024)",
+  "description": "Produkt krajowy brutto (ceny bieżące) na 1 mieszkańca i ogółem w 17 regionach NUTS 2 Polski w 2024 r. (z podziałem Mazowsza na region warszawski stołeczny i mazowiecki regionalny), wskaźnik Polska = 100 oraz porównanie z 2015 r. Źródło: GUS, Bank Danych Lokalnych.",
+  "category": "economy",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P3499",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P3499",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "pkb_na_mieszkanca_zl_2024",
+      "label": "Pkb Na Mieszkanca Zl 2024",
+      "type": "number"
+    },
+    {
+      "key": "pkb_na_mieszkanca_polska_100",
+      "label": "Pkb Na Mieszkanca Polska 100",
+      "type": "number"
+    },
+    {
+      "key": "pkb_ogolem_mln_zl_2024",
+      "label": "Pkb Ogolem Mln Zl 2024",
+      "type": "number"
+    },
+    {
+      "key": "pkb_na_mieszkanca_zl_2015",
+      "label": "Pkb Na Mieszkanca Zl 2015",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "region": "warszawski stołeczny",
+      "pkb_na_mieszkanca_zl_2024": 197889,
+      "pkb_na_mieszkanca_polska_100": 202.4,
+      "pkb_ogolem_mln_zl_2024": 683617,
+      "pkb_na_mieszkanca_zl_2015": 101426
+    },
+    {
+      "region": "dolnośląskie",
+      "pkb_na_mieszkanca_zl_2024": 103845,
+      "pkb_na_mieszkanca_polska_100": 106.2,
+      "pkb_ogolem_mln_zl_2024": 302857,
+      "pkb_na_mieszkanca_zl_2015": 53030
+    },
+    {
+      "region": "wielkopolskie",
+      "pkb_na_mieszkanca_zl_2024": 102459,
+      "pkb_na_mieszkanca_polska_100": 104.8,
+      "pkb_ogolem_mln_zl_2024": 360987,
+      "pkb_na_mieszkanca_zl_2015": 51469
+    },
+    {
+      "region": "śląskie",
+      "pkb_na_mieszkanca_zl_2024": 97752,
+      "pkb_na_mieszkanca_polska_100": 100,
+      "pkb_ogolem_mln_zl_2024": 420391,
+      "pkb_na_mieszkanca_zl_2015": 49190
+    },
+    {
+      "region": "pomorskie",
+      "pkb_na_mieszkanca_zl_2024": 93228,
+      "pkb_na_mieszkanca_polska_100": 95.3,
+      "pkb_ogolem_mln_zl_2024": 220562,
+      "pkb_na_mieszkanca_zl_2015": 45597
+    },
+    {
+      "region": "łódzkie",
+      "pkb_na_mieszkanca_zl_2024": 92344,
+      "pkb_na_mieszkanca_polska_100": 94.4,
+      "pkb_ogolem_mln_zl_2024": 219773,
+      "pkb_na_mieszkanca_zl_2015": 44695
+    },
+    {
+      "region": "mazowiecki regionalny",
+      "pkb_na_mieszkanca_zl_2024": 88094,
+      "pkb_na_mieszkanca_polska_100": 90.1,
+      "pkb_ogolem_mln_zl_2024": 197312,
+      "pkb_na_mieszkanca_zl_2015": 41740
+    },
+    {
+      "region": "małopolskie",
+      "pkb_na_mieszkanca_zl_2024": 88003,
+      "pkb_na_mieszkanca_polska_100": 90,
+      "pkb_ogolem_mln_zl_2024": 299660,
+      "pkb_na_mieszkanca_zl_2015": 42858
+    },
+    {
+      "region": "zachodniopomorskie",
+      "pkb_na_mieszkanca_zl_2024": 80211,
+      "pkb_na_mieszkanca_polska_100": 82,
+      "pkb_ogolem_mln_zl_2024": 130001,
+      "pkb_na_mieszkanca_zl_2015": 40632
+    },
+    {
+      "region": "opolskie",
+      "pkb_na_mieszkanca_zl_2024": 78452,
+      "pkb_na_mieszkanca_polska_100": 80.2,
+      "pkb_ogolem_mln_zl_2024": 71281,
+      "pkb_na_mieszkanca_zl_2015": 39672
+    },
+    {
+      "region": "kujawsko-pomorskie",
+      "pkb_na_mieszkanca_zl_2024": 78410,
+      "pkb_na_mieszkanca_polska_100": 80.2,
+      "pkb_ogolem_mln_zl_2024": 153545,
+      "pkb_na_mieszkanca_zl_2015": 38814
+    },
+    {
+      "region": "lubuskie",
+      "pkb_na_mieszkanca_zl_2024": 77936,
+      "pkb_na_mieszkanca_polska_100": 79.7,
+      "pkb_ogolem_mln_zl_2024": 76239,
+      "pkb_na_mieszkanca_zl_2015": 39971
+    },
+    {
+      "region": "podlaskie",
+      "pkb_na_mieszkanca_zl_2024": 75564,
+      "pkb_na_mieszkanca_polska_100": 77.3,
+      "pkb_ogolem_mln_zl_2024": 82333,
+      "pkb_na_mieszkanca_zl_2015": 35109
+    },
+    {
+      "region": "świętokrzyskie",
+      "pkb_na_mieszkanca_zl_2024": 74701,
+      "pkb_na_mieszkanca_polska_100": 76.4,
+      "pkb_ogolem_mln_zl_2024": 84581,
+      "pkb_na_mieszkanca_zl_2015": 35148
+    },
+    {
+      "region": "podkarpackie",
+      "pkb_na_mieszkanca_zl_2024": 70899,
+      "pkb_na_mieszkanca_polska_100": 72.5,
+      "pkb_ogolem_mln_zl_2024": 140487,
+      "pkb_na_mieszkanca_zl_2015": 34074
+    },
+    {
+      "region": "warmińsko-mazurskie",
+      "pkb_na_mieszkanca_zl_2024": 69118,
+      "pkb_na_mieszkanca_polska_100": 70.7,
+      "pkb_ogolem_mln_zl_2024": 90370,
+      "pkb_na_mieszkanca_zl_2015": 34131
+    },
+    {
+      "region": "lubelskie",
+      "pkb_na_mieszkanca_zl_2024": 69026,
+      "pkb_na_mieszkanca_polska_100": 70.6,
+      "pkb_ogolem_mln_zl_2024": 135536,
+      "pkb_na_mieszkanca_zl_2015": 33153
+    }
+  ],
+  "meta": {
+    "title": "PKB na mieszkańca według regionów NUTS 2 (2024) - Free Download",
+    "description": "Produkt krajowy brutto (ceny bieżące) na 1 mieszkańca i ogółem w 17 regionach NUTS 2 Polski w 2024 r. (z podziałem Mazowsza na region warszawski stołeczny i mazowiecki regionalny), wskaźnik Polska = 100 oraz porównanie z 2015 r. Źródło: GUS, Bank Danych Lokalnych. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "PKB na mieszkańca według regionów NUTS 2 (2024) | ListBase",
+    "seo_description": "Download PKB na mieszkańca według regionów NUTS 2 (2024) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P3499"
+    ]
+  }
+}
