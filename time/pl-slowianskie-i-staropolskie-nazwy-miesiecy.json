@@ -1,0 +1,118 @@
+{
+  "id": "pl-slowianskie-i-staropolskie-nazwy-miesiecy",
+  "name": "Słowiańskie i staropolskie nazwy miesięcy",
+  "title": "Słowiańskie i staropolskie nazwy miesięcy",
+  "description": "Dawne słowiańskie i staropolskie nazwy 12 miesięcy w brzmieniu spolszczonym według Kazimierza Moszyńskiego i innych źródeł oraz według propozycji Henryka Łowmiańskiego, zestawione ze współczesnymi nazwami miesięcy. Źródło: Wikipedia w języku polskim.",
+  "category": "time",
+  "source": "https://pl.wikipedia.org/wiki/Kalendarz_słowiański",
+  "source_url": "https://pl.wikipedia.org/wiki/Kalendarz_słowiański",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "nr",
+      "label": "Nr",
+      "type": "string"
+    },
+    {
+      "key": "miesiac_wspolczesny",
+      "label": "Miesiac Wspolczesny",
+      "type": "string"
+    },
+    {
+      "key": "nazwa_wg_moszynskiego",
+      "label": "Nazwa Wg Moszynskiego",
+      "type": "string"
+    },
+    {
+      "key": "nazwa_wg_lowmianskiego",
+      "label": "Nazwa Wg Lowmianskiego",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nr": "I",
+      "miesiac_wspolczesny": "styczeń",
+      "nazwa_wg_moszynskiego": "mały sieczeń / tyczeń",
+      "nazwa_wg_lowmianskiego": "prosiniec"
+    },
+    {
+      "nr": "II",
+      "miesiac_wspolczesny": "luty",
+      "nazwa_wg_moszynskiego": "duży sieczeń / strąpacz",
+      "nazwa_wg_lowmianskiego": "sieczeń / suszec"
+    },
+    {
+      "nr": "III",
+      "miesiac_wspolczesny": "marzec",
+      "nazwa_wg_moszynskiego": "brzezień",
+      "nazwa_wg_lowmianskiego": "brzezień"
+    },
+    {
+      "nr": "IV",
+      "miesiac_wspolczesny": "kwiecień",
+      "nazwa_wg_moszynskiego": "łżykwiat",
+      "nazwa_wg_lowmianskiego": "kwiecień"
+    },
+    {
+      "nr": "V",
+      "miesiac_wspolczesny": "maj",
+      "nazwa_wg_moszynskiego": "trawień",
+      "nazwa_wg_lowmianskiego": "trawień"
+    },
+    {
+      "nr": "VI",
+      "miesiac_wspolczesny": "czerwiec",
+      "nazwa_wg_moszynskiego": "ugornik",
+      "nazwa_wg_lowmianskiego": "czerwień / izok"
+    },
+    {
+      "nr": "VII",
+      "miesiac_wspolczesny": "lipiec",
+      "nazwa_wg_moszynskiego": "lipień",
+      "nazwa_wg_lowmianskiego": "lipień"
+    },
+    {
+      "nr": "VIII",
+      "miesiac_wspolczesny": "sierpień",
+      "nazwa_wg_moszynskiego": "sirzpień",
+      "nazwa_wg_lowmianskiego": "sierpień"
+    },
+    {
+      "nr": "IX",
+      "miesiac_wspolczesny": "wrzesień",
+      "nazwa_wg_moszynskiego": "rujeń",
+      "nazwa_wg_lowmianskiego": "wersień"
+    },
+    {
+      "nr": "X",
+      "miesiac_wspolczesny": "październik",
+      "nazwa_wg_moszynskiego": "pościernik",
+      "nazwa_wg_lowmianskiego": "październik"
+    },
+    {
+      "nr": "XI",
+      "miesiac_wspolczesny": "listopad",
+      "nazwa_wg_moszynskiego": "pajęcznik",
+      "nazwa_wg_lowmianskiego": "listopad"
+    },
+    {
+      "nr": "XII",
+      "miesiac_wspolczesny": "grudzień",
+      "nazwa_wg_moszynskiego": "prosiniec",
+      "nazwa_wg_lowmianskiego": "grudzień / studzień"
+    }
+  ],
+  "meta": {
+    "title": "Słowiańskie i staropolskie nazwy miesięcy - Free Download",
+    "description": "Dawne słowiańskie i staropolskie nazwy 12 miesięcy w brzmieniu spolszczonym według Kazimierza Moszyńskiego i innych źródeł oraz według propozycji Henryka Łowmiańskiego, zestawione ze współczesnymi nazwami miesięcy. Źródło: Wikipedia w języku polskim. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Słowiańskie i staropolskie nazwy miesięcy | ListBase",
+    "seo_description": "Download Słowiańskie i staropolskie nazwy miesięcy — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Kalendarz_słowiański"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-01T02:20:32.400Z",
-  "total_datasets": 603,
-  "total_records": 1098216,
+  "generated": "2026-12-01T02:20:54.130Z",
+  "total_datasets": 604,
+  "total_records": 1098228,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -15457,6 +15457,31 @@
         "xlsx": {
           "name": "pl-przyslowia-pogodowe_PL.xlsx",
           "size": 7193
+        }
+      }
+    },
+    {
+      "id": "pl-slowianskie-i-staropolskie-nazwy-miesiecy",
+      "name": "Słowiańskie i staropolskie nazwy miesięcy",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "nr",
+        "miesiac_wspolczesny",
+        "nazwa_wg_moszynskiego",
+        "nazwa_wg_lowmianskiego"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Kalendarz_słowiański",
+      "updated": "2026-12",
+      "size": 3963,
+      "files": {
+        "csv": {
+          "name": "pl-slowianskie-i-staropolskie-nazwy-miesiecy_PL.csv",
+          "size": 608
+        },
+        "xlsx": {
+          "name": "pl-slowianskie-i-staropolskie-nazwy-miesiecy_PL.xlsx",
+          "size": 7205
         }
       }
     },
