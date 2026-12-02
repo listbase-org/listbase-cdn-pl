@@ -1,0 +1,226 @@
+{
+  "id": "pl-ciagniki-i-maszyny-rolnicze-wojewodztwa-psr-2020",
+  "name": "Ciągniki i maszyny rolnicze w gospodarstwach według województw (PSR 2020)",
+  "title": "Ciągniki i maszyny rolnicze w gospodarstwach według województw (PSR 2020)",
+  "description": "Liczba ciągników rolniczych, kombajnów (zbożowych, ziemniaczanych, buraczanych), silosokombajnów i opryskiwaczy w gospodarstwach rolnych według województw — Powszechny Spis Rolny 2020. Źródło: GUS, Bank Danych Lokalnych.",
+  "category": "agriculture",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "ciagniki_rolnicze",
+      "label": "Ciagniki Rolnicze",
+      "type": "number"
+    },
+    {
+      "key": "kombajny_zbozowe",
+      "label": "Kombajny Zbozowe",
+      "type": "number"
+    },
+    {
+      "key": "kombajny_ziemniaczane",
+      "label": "Kombajny Ziemniaczane",
+      "type": "number"
+    },
+    {
+      "key": "kombajny_buraczane",
+      "label": "Kombajny Buraczane",
+      "type": "number"
+    },
+    {
+      "key": "silosokombajny",
+      "label": "Silosokombajny",
+      "type": "number"
+    },
+    {
+      "key": "opryskiwacze_polowe",
+      "label": "Opryskiwacze Polowe",
+      "type": "number"
+    },
+    {
+      "key": "opryskiwacze_sadownicze",
+      "label": "Opryskiwacze Sadownicze",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "wojewodztwo": "dolnośląskie",
+      "ciagniki_rolnicze": 51900,
+      "kombajny_zbozowe": 8344,
+      "kombajny_ziemniaczane": 2236,
+      "kombajny_buraczane": 354,
+      "silosokombajny": 56,
+      "opryskiwacze_polowe": 16805,
+      "opryskiwacze_sadownicze": 478
+    },
+    {
+      "wojewodztwo": "kujawsko-pomorskie",
+      "ciagniki_rolnicze": 87357,
+      "kombajny_zbozowe": 13557,
+      "kombajny_ziemniaczane": 4234,
+      "kombajny_buraczane": 2281,
+      "silosokombajny": 360,
+      "opryskiwacze_polowe": 30223,
+      "opryskiwacze_sadownicze": 851
+    },
+    {
+      "wojewodztwo": "lubelskie",
+      "ciagniki_rolnicze": 173962,
+      "kombajny_zbozowe": 23111,
+      "kombajny_ziemniaczane": 6055,
+      "kombajny_buraczane": 2899,
+      "silosokombajny": 327,
+      "opryskiwacze_polowe": 75779,
+      "opryskiwacze_sadownicze": 11675
+    },
+    {
+      "wojewodztwo": "lubuskie",
+      "ciagniki_rolnicze": 18978,
+      "kombajny_zbozowe": 2805,
+      "kombajny_ziemniaczane": 511,
+      "kombajny_buraczane": 28,
+      "silosokombajny": 45,
+      "opryskiwacze_polowe": 4791,
+      "opryskiwacze_sadownicze": 141
+    },
+    {
+      "wojewodztwo": "mazowieckie",
+      "ciagniki_rolnicze": 230535,
+      "kombajny_zbozowe": 19952,
+      "kombajny_ziemniaczane": 8888,
+      "kombajny_buraczane": 416,
+      "silosokombajny": 582,
+      "opryskiwacze_polowe": 73798,
+      "opryskiwacze_sadownicze": 18003
+    },
+    {
+      "wojewodztwo": "małopolskie",
+      "ciagniki_rolnicze": 106391,
+      "kombajny_zbozowe": 8552,
+      "kombajny_ziemniaczane": 5485,
+      "kombajny_buraczane": 203,
+      "silosokombajny": 177,
+      "opryskiwacze_polowe": 22898,
+      "opryskiwacze_sadownicze": 1936
+    },
+    {
+      "wojewodztwo": "opolskie",
+      "ciagniki_rolnicze": 34750,
+      "kombajny_zbozowe": 6185,
+      "kombajny_ziemniaczane": 1479,
+      "kombajny_buraczane": 673,
+      "silosokombajny": 145,
+      "opryskiwacze_polowe": 11227,
+      "opryskiwacze_sadownicze": 70
+    },
+    {
+      "wojewodztwo": "podkarpackie",
+      "ciagniki_rolnicze": 91308,
+      "kombajny_zbozowe": 6609,
+      "kombajny_ziemniaczane": 2338,
+      "kombajny_buraczane": 242,
+      "silosokombajny": 102,
+      "opryskiwacze_polowe": 22629,
+      "opryskiwacze_sadownicze": 802
+    },
+    {
+      "wojewodztwo": "podlaskie",
+      "ciagniki_rolnicze": 108087,
+      "kombajny_zbozowe": 11147,
+      "kombajny_ziemniaczane": 1728,
+      "kombajny_buraczane": 52,
+      "silosokombajny": 569,
+      "opryskiwacze_polowe": 29987,
+      "opryskiwacze_sadownicze": 213
+    },
+    {
+      "wojewodztwo": "pomorskie",
+      "ciagniki_rolnicze": 48185,
+      "kombajny_zbozowe": 8241,
+      "kombajny_ziemniaczane": 1754,
+      "kombajny_buraczane": 221,
+      "silosokombajny": 113,
+      "opryskiwacze_polowe": 12701,
+      "opryskiwacze_sadownicze": 175
+    },
+    {
+      "wojewodztwo": "warmińsko-mazurskie",
+      "ciagniki_rolnicze": 53565,
+      "kombajny_zbozowe": 7220,
+      "kombajny_ziemniaczane": 867,
+      "kombajny_buraczane": 31,
+      "silosokombajny": 207,
+      "opryskiwacze_polowe": 12582,
+      "opryskiwacze_sadownicze": 195
+    },
+    {
+      "wojewodztwo": "wielkopolskie",
+      "ciagniki_rolnicze": 154769,
+      "kombajny_zbozowe": 19396,
+      "kombajny_ziemniaczane": 6790,
+      "kombajny_buraczane": 1812,
+      "silosokombajny": 412,
+      "opryskiwacze_polowe": 49112,
+      "opryskiwacze_sadownicze": 2048
+    },
+    {
+      "wojewodztwo": "zachodniopomorskie",
+      "ciagniki_rolnicze": 29926,
+      "kombajny_zbozowe": 5861,
+      "kombajny_ziemniaczane": 1581,
+      "kombajny_buraczane": 89,
+      "silosokombajny": 61,
+      "opryskiwacze_polowe": 8125,
+      "opryskiwacze_sadownicze": 236
+    },
+    {
+      "wojewodztwo": "łódzkie",
+      "ciagniki_rolnicze": 131242,
+      "kombajny_zbozowe": 12610,
+      "kombajny_ziemniaczane": 9725,
+      "kombajny_buraczane": 565,
+      "silosokombajny": 270,
+      "opryskiwacze_polowe": 48938,
+      "opryskiwacze_sadownicze": 5711
+    },
+    {
+      "wojewodztwo": "śląskie",
+      "ciagniki_rolnicze": 45003,
+      "kombajny_zbozowe": 5387,
+      "kombajny_ziemniaczane": 2379,
+      "kombajny_buraczane": 108,
+      "silosokombajny": 153,
+      "opryskiwacze_polowe": 11398,
+      "opryskiwacze_sadownicze": 215
+    },
+    {
+      "wojewodztwo": "świętokrzyskie",
+      "ciagniki_rolnicze": 81730,
+      "kombajny_zbozowe": 8154,
+      "kombajny_ziemniaczane": 3619,
+      "kombajny_buraczane": 562,
+      "silosokombajny": 169,
+      "opryskiwacze_polowe": 31361,
+      "opryskiwacze_sadownicze": 9093
+    }
+  ],
+  "meta": {
+    "title": "Ciągniki i maszyny rolnicze w gospodarstwach według województw (PSR 2020) - Free Download",
+    "description": "Liczba ciągników rolniczych, kombajnów (zbożowych, ziemniaczanych, buraczanych), silosokombajnów i opryskiwaczy w gospodarstwach rolnych według województw — Powszechny Spis Rolny 2020. Źródło: GUS, Bank Danych Lokalnych. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ciągniki i maszyny rolnicze w gospodarstwach według województw (PSR 2020) | ListBase",
+    "seo_description": "Download Ciągniki i maszyny rolnicze w gospodarstwach według województw (PSR 2020) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat"
+    ]
+  }
+}

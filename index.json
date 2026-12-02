@@ -1,12 +1,12 @@
 {
   "lang": "pl",
-  "generated": "2026-12-02T02:30:38.423Z",
-  "total_datasets": 605,
-  "total_records": 1098244,
+  "generated": "2026-12-02T02:30:46.923Z",
+  "total_datasets": 606,
+  "total_records": 1098260,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -127,6 +127,35 @@
         "xlsx": {
           "name": "pl-chwasty-w-rolnictwie_PL.xlsx",
           "size": 16505
+        }
+      }
+    },
+    {
+      "id": "pl-ciagniki-i-maszyny-rolnicze-wojewodztwa-psr-2020",
+      "name": "Ciągniki i maszyny rolnicze w gospodarstwach według województw (PSR 2020)",
+      "category": "agriculture",
+      "record_count": 16,
+      "columns": [
+        "wojewodztwo",
+        "ciagniki_rolnicze",
+        "kombajny_zbozowe",
+        "kombajny_ziemniaczane",
+        "kombajny_buraczane",
+        "silosokombajny",
+        "opryskiwacze_polowe",
+        "opryskiwacze_sadownicze"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+      "updated": "2026-12",
+      "size": 7137,
+      "files": {
+        "csv": {
+          "name": "pl-ciagniki-i-maszyny-rolnicze-wojewodztwa-psr-2020_PL.csv",
+          "size": 1187
+        },
+        "xlsx": {
+          "name": "pl-ciagniki-i-maszyny-rolnicze-wojewodztwa-psr-2020_PL.xlsx",
+          "size": 7770
         }
       }
     },
