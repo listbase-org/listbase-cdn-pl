@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-02T02:30:46.923Z",
-  "total_datasets": 606,
-  "total_records": 1098260,
+  "generated": "2026-12-02T02:30:55.621Z",
+  "total_datasets": 607,
+  "total_records": 1098276,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -1063,6 +1063,33 @@
         "xlsx": {
           "name": "pl-rektorzy-uniwersytetu-jagiellonskiego_PL.xlsx",
           "size": 22439
+        }
+      }
+    },
+    {
+      "id": "pl-studenci-i-absolwenci-wojewodztwa",
+      "name": "Studenci i absolwenci uczelni według województw (2025)",
+      "category": "education",
+      "record_count": 16,
+      "columns": [
+        "wojewodztwo",
+        "studenci_ogolem",
+        "studenci_kobiety",
+        "absolwenci_ogolem",
+        "absolwenci_kobiety",
+        "studenci_na_ludnosc_19_24"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+      "updated": "2026-12",
+      "size": 5706,
+      "files": {
+        "csv": {
+          "name": "pl-studenci-i-absolwenci-wojewodztwa_PL.csv",
+          "size": 980
+        },
+        "xlsx": {
+          "name": "pl-studenci-i-absolwenci-wojewodztwa_PL.xlsx",
+          "size": 7574
         }
       }
     },

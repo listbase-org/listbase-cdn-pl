@@ -1,0 +1,184 @@
+{
+  "id": "pl-studenci-i-absolwenci-wojewodztwa",
+  "name": "Studenci i absolwenci uczelni według województw (2025)",
+  "title": "Studenci i absolwenci uczelni według województw (2025)",
+  "description": "Liczba studentów i absolwentów szkół wyższych (ogółem i kobiety) według województw oraz relacja liczby studentów do ludności w wieku 19–24 lata, rok 2025. Źródło: GUS, Bank Danych Lokalnych.",
+  "category": "education",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "studenci_ogolem",
+      "label": "Studenci Ogolem",
+      "type": "number"
+    },
+    {
+      "key": "studenci_kobiety",
+      "label": "Studenci Kobiety",
+      "type": "number"
+    },
+    {
+      "key": "absolwenci_ogolem",
+      "label": "Absolwenci Ogolem",
+      "type": "number"
+    },
+    {
+      "key": "absolwenci_kobiety",
+      "label": "Absolwenci Kobiety",
+      "type": "number"
+    },
+    {
+      "key": "studenci_na_ludnosc_19_24",
+      "label": "Studenci Na Ludnosc 19 24",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "wojewodztwo": "dolnośląskie",
+      "studenci_ogolem": 141570,
+      "studenci_kobiety": 80413,
+      "absolwenci_ogolem": 28683,
+      "absolwenci_kobiety": 17328,
+      "studenci_na_ludnosc_19_24": 95.4
+    },
+    {
+      "wojewodztwo": "kujawsko-pomorskie",
+      "studenci_ogolem": 58112,
+      "studenci_kobiety": 36665,
+      "absolwenci_ogolem": 13154,
+      "absolwenci_kobiety": 8952,
+      "studenci_na_ludnosc_19_24": 50.3
+    },
+    {
+      "wojewodztwo": "lubelskie",
+      "studenci_ogolem": 69636,
+      "studenci_kobiety": 41066,
+      "absolwenci_ogolem": 17099,
+      "absolwenci_kobiety": 10726,
+      "studenci_na_ludnosc_19_24": 57.8
+    },
+    {
+      "wojewodztwo": "lubuskie",
+      "studenci_ogolem": 12850,
+      "studenci_kobiety": 7274,
+      "absolwenci_ogolem": 2902,
+      "absolwenci_kobiety": 1724,
+      "studenci_na_ludnosc_19_24": 23.2
+    },
+    {
+      "wojewodztwo": "mazowieckie",
+      "studenci_ogolem": 281892,
+      "studenci_kobiety": 158300,
+      "absolwenci_ogolem": 64393,
+      "absolwenci_kobiety": 38606,
+      "studenci_na_ludnosc_19_24": 90.8
+    },
+    {
+      "wojewodztwo": "małopolskie",
+      "studenci_ogolem": 162067,
+      "studenci_kobiety": 94929,
+      "absolwenci_ogolem": 38313,
+      "absolwenci_kobiety": 23339,
+      "studenci_na_ludnosc_19_24": 80.9
+    },
+    {
+      "wojewodztwo": "opolskie",
+      "studenci_ogolem": 21766,
+      "studenci_kobiety": 12803,
+      "absolwenci_ogolem": 5251,
+      "absolwenci_kobiety": 3202,
+      "studenci_na_ludnosc_19_24": 44.4
+    },
+    {
+      "wojewodztwo": "podkarpackie",
+      "studenci_ogolem": 46432,
+      "studenci_kobiety": 26485,
+      "absolwenci_ogolem": 12719,
+      "absolwenci_kobiety": 7839,
+      "studenci_na_ludnosc_19_24": 36.8
+    },
+    {
+      "wojewodztwo": "podlaskie",
+      "studenci_ogolem": 30584,
+      "studenci_kobiety": 18563,
+      "absolwenci_ogolem": 7348,
+      "absolwenci_kobiety": 4607,
+      "studenci_na_ludnosc_19_24": 46.8
+    },
+    {
+      "wojewodztwo": "pomorskie",
+      "studenci_ogolem": 98223,
+      "studenci_kobiety": 58294,
+      "absolwenci_ogolem": 24663,
+      "absolwenci_kobiety": 15702,
+      "studenci_na_ludnosc_19_24": 70.6
+    },
+    {
+      "wojewodztwo": "warmińsko-mazurskie",
+      "studenci_ogolem": 24316,
+      "studenci_kobiety": 14242,
+      "absolwenci_ogolem": 5930,
+      "absolwenci_kobiety": 3532,
+      "studenci_na_ludnosc_19_24": 29.7
+    },
+    {
+      "wojewodztwo": "wielkopolskie",
+      "studenci_ogolem": 115844,
+      "studenci_kobiety": 68798,
+      "absolwenci_ogolem": 27078,
+      "absolwenci_kobiety": 16354,
+      "studenci_na_ludnosc_19_24": 56.6
+    },
+    {
+      "wojewodztwo": "zachodniopomorskie",
+      "studenci_ogolem": 38129,
+      "studenci_kobiety": 21636,
+      "absolwenci_ogolem": 8145,
+      "absolwenci_kobiety": 5037,
+      "studenci_na_ludnosc_19_24": 41.8
+    },
+    {
+      "wojewodztwo": "łódzkie",
+      "studenci_ogolem": 71491,
+      "studenci_kobiety": 42628,
+      "absolwenci_ogolem": 16429,
+      "absolwenci_kobiety": 10609,
+      "studenci_na_ludnosc_19_24": 55.3
+    },
+    {
+      "wojewodztwo": "śląskie",
+      "studenci_ogolem": 126590,
+      "studenci_kobiety": 73403,
+      "absolwenci_ogolem": 28638,
+      "absolwenci_kobiety": 17780,
+      "studenci_na_ludnosc_19_24": 55.4
+    },
+    {
+      "wojewodztwo": "świętokrzyskie",
+      "studenci_ogolem": 19255,
+      "studenci_kobiety": 12086,
+      "absolwenci_ogolem": 4974,
+      "absolwenci_kobiety": 3200,
+      "studenci_na_ludnosc_19_24": 29.2
+    }
+  ],
+  "meta": {
+    "title": "Studenci i absolwenci uczelni według województw (2025) - Free Download",
+    "description": "Liczba studentów i absolwentów szkół wyższych (ogółem i kobiety) według województw oraz relacja liczby studentów do ludności w wieku 19–24 lata, rok 2025. Źródło: GUS, Bank Danych Lokalnych. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Studenci i absolwenci uczelni według województw (2025) | ListBase",
+    "seo_description": "Download Studenci i absolwenci uczelni według województw (2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat"
+    ]
+  }
+}
