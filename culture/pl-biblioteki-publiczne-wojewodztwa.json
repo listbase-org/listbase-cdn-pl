@@ -1,0 +1,184 @@
+{
+  "id": "pl-biblioteki-publiczne-wojewodztwa",
+  "name": "Biblioteki publiczne według województw (2025)",
+  "title": "Biblioteki publiczne według województw (2025)",
+  "description": "Liczba bibliotek publicznych i filii, księgozbiór, czytelnicy, wypożyczenia oraz czytelnicy na 1000 ludności według województw, rok 2025. Źródło: GUS, Bank Danych Lokalnych.",
+  "category": "culture",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "biblioteki_i_filie",
+      "label": "Biblioteki I Filie",
+      "type": "number"
+    },
+    {
+      "key": "ksiegozbior_wol",
+      "label": "Ksiegozbior Wol",
+      "type": "number"
+    },
+    {
+      "key": "czytelnicy",
+      "label": "Czytelnicy",
+      "type": "number"
+    },
+    {
+      "key": "wypozyczenia_wol",
+      "label": "Wypozyczenia Wol",
+      "type": "number"
+    },
+    {
+      "key": "czytelnicy_na_1000_ludnosci",
+      "label": "Czytelnicy Na 1000 Ludnosci",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "wojewodztwo": "dolnośląskie",
+      "biblioteki_i_filie": 549,
+      "ksiegozbior_wol": 8036868,
+      "czytelnicy": 380371,
+      "wypozyczenia_wol": 6480590,
+      "czytelnicy_na_1000_ludnosci": 133
+    },
+    {
+      "wojewodztwo": "kujawsko-pomorskie",
+      "biblioteki_i_filie": 367,
+      "ksiegozbior_wol": 6752031,
+      "czytelnicy": 218295,
+      "wypozyczenia_wol": 4566472,
+      "czytelnicy_na_1000_ludnosci": 110
+    },
+    {
+      "wojewodztwo": "lubelskie",
+      "biblioteki_i_filie": 546,
+      "ksiegozbior_wol": 6528720,
+      "czytelnicy": 285816,
+      "wypozyczenia_wol": 5421094,
+      "czytelnicy_na_1000_ludnosci": 144
+    },
+    {
+      "wojewodztwo": "lubuskie",
+      "biblioteki_i_filie": 232,
+      "ksiegozbior_wol": 3777918,
+      "czytelnicy": 110852,
+      "wypozyczenia_wol": 2181575,
+      "czytelnicy_na_1000_ludnosci": 115
+    },
+    {
+      "wojewodztwo": "mazowieckie",
+      "biblioteki_i_filie": 935,
+      "ksiegozbior_wol": 17544375,
+      "czytelnicy": 933219,
+      "wypozyczenia_wol": 15675943,
+      "czytelnicy_na_1000_ludnosci": 169
+    },
+    {
+      "wojewodztwo": "małopolskie",
+      "biblioteki_i_filie": 699,
+      "ksiegozbior_wol": 11497434,
+      "czytelnicy": 661473,
+      "wypozyczenia_wol": 10485445,
+      "czytelnicy_na_1000_ludnosci": 193
+    },
+    {
+      "wojewodztwo": "opolskie",
+      "biblioteki_i_filie": 293,
+      "ksiegozbior_wol": 3661727,
+      "czytelnicy": 131901,
+      "wypozyczenia_wol": 2436936,
+      "czytelnicy_na_1000_ludnosci": 142
+    },
+    {
+      "wojewodztwo": "podkarpackie",
+      "biblioteki_i_filie": 646,
+      "ksiegozbior_wol": 8486609,
+      "czytelnicy": 288900,
+      "wypozyczenia_wol": 6313941,
+      "czytelnicy_na_1000_ludnosci": 140
+    },
+    {
+      "wojewodztwo": "podlaskie",
+      "biblioteki_i_filie": 220,
+      "ksiegozbior_wol": 4911280,
+      "czytelnicy": 135315,
+      "wypozyczenia_wol": 2825408,
+      "czytelnicy_na_1000_ludnosci": 120
+    },
+    {
+      "wojewodztwo": "pomorskie",
+      "biblioteki_i_filie": 311,
+      "ksiegozbior_wol": 4971443,
+      "czytelnicy": 347635,
+      "wypozyczenia_wol": 5106787,
+      "czytelnicy_na_1000_ludnosci": 147
+    },
+    {
+      "wojewodztwo": "warmińsko-mazurskie",
+      "biblioteki_i_filie": 275,
+      "ksiegozbior_wol": 3754835,
+      "czytelnicy": 151657,
+      "wypozyczenia_wol": 3292825,
+      "czytelnicy_na_1000_ludnosci": 113
+    },
+    {
+      "wojewodztwo": "wielkopolskie",
+      "biblioteki_i_filie": 616,
+      "ksiegozbior_wol": 11385671,
+      "czytelnicy": 451078,
+      "wypozyczenia_wol": 9968574,
+      "czytelnicy_na_1000_ludnosci": 130
+    },
+    {
+      "wojewodztwo": "zachodniopomorskie",
+      "biblioteki_i_filie": 328,
+      "ksiegozbior_wol": 5794877,
+      "czytelnicy": 177461,
+      "wypozyczenia_wol": 2954045,
+      "czytelnicy_na_1000_ludnosci": 110
+    },
+    {
+      "wojewodztwo": "łódzkie",
+      "biblioteki_i_filie": 442,
+      "ksiegozbior_wol": 7787352,
+      "czytelnicy": 341832,
+      "wypozyczenia_wol": 6295904,
+      "czytelnicy_na_1000_ludnosci": 146
+    },
+    {
+      "wojewodztwo": "śląskie",
+      "biblioteki_i_filie": 731,
+      "ksiegozbior_wol": 14801400,
+      "czytelnicy": 645521,
+      "wypozyczenia_wol": 12652393,
+      "czytelnicy_na_1000_ludnosci": 151
+    },
+    {
+      "wojewodztwo": "świętokrzyskie",
+      "biblioteki_i_filie": 248,
+      "ksiegozbior_wol": 4196515,
+      "czytelnicy": 123081,
+      "wypozyczenia_wol": 2822027,
+      "czytelnicy_na_1000_ludnosci": 107
+    }
+  ],
+  "meta": {
+    "title": "Biblioteki publiczne według województw (2025) - Free Download",
+    "description": "Liczba bibliotek publicznych i filii, księgozbiór, czytelnicy, wypożyczenia oraz czytelnicy na 1000 ludności według województw, rok 2025. Źródło: GUS, Bank Danych Lokalnych. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Biblioteki publiczne według województw (2025) | ListBase",
+    "seo_description": "Download Biblioteki publiczne według województw (2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-01T02:20:54.130Z",
-  "total_datasets": 604,
-  "total_records": 1098228,
+  "generated": "2026-12-02T02:30:38.423Z",
+  "total_datasets": 605,
+  "total_records": 1098244,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "economy",
@@ -349,6 +349,33 @@
         "xlsx": {
           "name": "pl-uczelnie-rolnicze_PL.xlsx",
           "size": 8248
+        }
+      }
+    },
+    {
+      "id": "pl-biblioteki-publiczne-wojewodztwa",
+      "name": "Biblioteki publiczne według województw (2025)",
+      "category": "culture",
+      "record_count": 16,
+      "columns": [
+        "wojewodztwo",
+        "biblioteki_i_filie",
+        "ksiegozbior_wol",
+        "czytelnicy",
+        "wypozyczenia_wol",
+        "czytelnicy_na_1000_ludnosci"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+      "updated": "2026-12",
+      "size": 5568,
+      "files": {
+        "csv": {
+          "name": "pl-biblioteki-publiczne-wojewodztwa_PL.csv",
+          "size": 1023
+        },
+        "xlsx": {
+          "name": "pl-biblioteki-publiczne-wojewodztwa_PL.xlsx",
+          "size": 7627
         }
       }
     },
