@@ -1,0 +1,336 @@
+{
+  "id": "pl-alfabet-polski-litery",
+  "name": "Alfabet polski – litery, nazwy i częstość występowania",
+  "title": "Alfabet polski – litery, nazwy i częstość występowania",
+  "description": "Wszystkie litery alfabetu polskiego (z Q, V i X występującymi tylko w zapożyczeniach) z wielką i małą literą, nazwą litery oraz częstością występowania w tekstach polskich (%). Źródło: polska Wikipedia.",
+  "category": "language",
+  "source": "https://pl.wikipedia.org/wiki/Alfabet_polski",
+  "source_url": "https://pl.wikipedia.org/wiki/Alfabet_polski",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "nr",
+      "label": "Nr",
+      "type": "number"
+    },
+    {
+      "key": "wielka_litera",
+      "label": "Wielka Litera",
+      "type": "string"
+    },
+    {
+      "key": "mala_litera",
+      "label": "Mala Litera",
+      "type": "string"
+    },
+    {
+      "key": "nazwa",
+      "label": "Nazwa",
+      "type": "string"
+    },
+    {
+      "key": "tylko_w_zapozyczeniach",
+      "label": "Tylko W Zapozyczeniach",
+      "type": "string"
+    },
+    {
+      "key": "czestosc_wystepowania_pct",
+      "label": "Czestosc Wystepowania Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "nr": 1,
+      "wielka_litera": "A",
+      "mala_litera": "a",
+      "nazwa": "a",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 8.965
+    },
+    {
+      "nr": 2,
+      "wielka_litera": "Ą",
+      "mala_litera": "ą",
+      "nazwa": "ą; a z ogonkiem",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 1.021
+    },
+    {
+      "nr": 3,
+      "wielka_litera": "B",
+      "mala_litera": "b",
+      "nazwa": "be",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 1.482
+    },
+    {
+      "nr": 4,
+      "wielka_litera": "C",
+      "mala_litera": "c",
+      "nazwa": "ce",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 3.988
+    },
+    {
+      "nr": 5,
+      "wielka_litera": "Ć",
+      "mala_litera": "ć",
+      "nazwa": "cie; ci; ce z kreską",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 0.448
+    },
+    {
+      "nr": 6,
+      "wielka_litera": "D",
+      "mala_litera": "d",
+      "nazwa": "de",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 3.293
+    },
+    {
+      "nr": 7,
+      "wielka_litera": "E",
+      "mala_litera": "e",
+      "nazwa": "e",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 7.921
+    },
+    {
+      "nr": 8,
+      "wielka_litera": "Ę",
+      "mala_litera": "ę",
+      "nazwa": "ę; e z ogonkiem",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 1.131
+    },
+    {
+      "nr": 9,
+      "wielka_litera": "F",
+      "mala_litera": "f",
+      "nazwa": "ef",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 0.312
+    },
+    {
+      "nr": 10,
+      "wielka_litera": "G",
+      "mala_litera": "g",
+      "nazwa": "gie",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 1.377
+    },
+    {
+      "nr": 11,
+      "wielka_litera": "H",
+      "mala_litera": "h",
+      "nazwa": "ha",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 1.072
+    },
+    {
+      "nr": 12,
+      "wielka_litera": "I",
+      "mala_litera": "i",
+      "nazwa": "i",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 8.286
+    },
+    {
+      "nr": 13,
+      "wielka_litera": "J",
+      "mala_litera": "j",
+      "nazwa": "jot",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 2.343
+    },
+    {
+      "nr": 14,
+      "wielka_litera": "K",
+      "mala_litera": "k",
+      "nazwa": "ka",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 3.411
+    },
+    {
+      "nr": 15,
+      "wielka_litera": "L",
+      "mala_litera": "l",
+      "nazwa": "el",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 2.136
+    },
+    {
+      "nr": 16,
+      "wielka_litera": "Ł",
+      "mala_litera": "ł",
+      "nazwa": "eł; ły",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 1.746
+    },
+    {
+      "nr": 17,
+      "wielka_litera": "M",
+      "mala_litera": "m",
+      "nazwa": "em",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 2.911
+    },
+    {
+      "nr": 18,
+      "wielka_litera": "N",
+      "mala_litera": "n",
+      "nazwa": "en",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 5.6
+    },
+    {
+      "nr": 19,
+      "wielka_litera": "Ń",
+      "mala_litera": "ń",
+      "nazwa": "eń; ni; en z kreską",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 0.185
+    },
+    {
+      "nr": 20,
+      "wielka_litera": "O",
+      "mala_litera": "o",
+      "nazwa": "o",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 7.59
+    },
+    {
+      "nr": 21,
+      "wielka_litera": "Ó",
+      "mala_litera": "ó",
+      "nazwa": "o z kreską; o kreskowane; u zamknięte",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 0.823
+    },
+    {
+      "nr": 22,
+      "wielka_litera": "P",
+      "mala_litera": "p",
+      "nazwa": "pe",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 3.101
+    },
+    {
+      "nr": 23,
+      "wielka_litera": "Q",
+      "mala_litera": "q",
+      "nazwa": "ku",
+      "tylko_w_zapozyczeniach": "tak",
+      "czestosc_wystepowania_pct": 0.003
+    },
+    {
+      "nr": 24,
+      "wielka_litera": "R",
+      "mala_litera": "r",
+      "nazwa": "er",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 4.571
+    },
+    {
+      "nr": 25,
+      "wielka_litera": "S",
+      "mala_litera": "s",
+      "nazwa": "es",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 4.263
+    },
+    {
+      "nr": 26,
+      "wielka_litera": "Ś",
+      "mala_litera": "ś",
+      "nazwa": "eś; si; es z kreską",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 0.683
+    },
+    {
+      "nr": 27,
+      "wielka_litera": "T",
+      "mala_litera": "t",
+      "nazwa": "te",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 3.966
+    },
+    {
+      "nr": 28,
+      "wielka_litera": "U",
+      "mala_litera": "u",
+      "nazwa": "u; u otwarte",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 2.347
+    },
+    {
+      "nr": 29,
+      "wielka_litera": "V",
+      "mala_litera": "v",
+      "nazwa": "fał, rzadziej: we",
+      "tylko_w_zapozyczeniach": "tak",
+      "czestosc_wystepowania_pct": 0.034
+    },
+    {
+      "nr": 30,
+      "wielka_litera": "W",
+      "mala_litera": "w",
+      "nazwa": "wu",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 4.549
+    },
+    {
+      "nr": 31,
+      "wielka_litera": "X",
+      "mala_litera": "x",
+      "nazwa": "iks",
+      "tylko_w_zapozyczeniach": "tak",
+      "czestosc_wystepowania_pct": 0.019
+    },
+    {
+      "nr": 32,
+      "wielka_litera": "Y",
+      "mala_litera": "y",
+      "nazwa": "y; igrek; ipsylon",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 3.857
+    },
+    {
+      "nr": 33,
+      "wielka_litera": "Z",
+      "mala_litera": "z",
+      "nazwa": "zet",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 5.62
+    },
+    {
+      "nr": 34,
+      "wielka_litera": "Ź",
+      "mala_litera": "ź",
+      "nazwa": "ziet; zi; zet z kreską",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 0.061
+    },
+    {
+      "nr": 35,
+      "wielka_litera": "Ż",
+      "mala_litera": "ż",
+      "nazwa": "żet; ży; zet z kropką",
+      "tylko_w_zapozyczeniach": "nie",
+      "czestosc_wystepowania_pct": 0.885
+    }
+  ],
+  "meta": {
+    "title": "Alfabet polski – litery, nazwy i częstość występowania - Free Download",
+    "description": "Wszystkie litery alfabetu polskiego (z Q, V i X występującymi tylko w zapożyczeniach) z wielką i małą literą, nazwą litery oraz częstością występowania w tekstach polskich (%). Źródło: polska Wikipedia. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Alfabet polski – litery, nazwy i częstość występowania | ListBase",
+    "seo_description": "Download Alfabet polski – litery, nazwy i częstość występowania — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Alfabet_polski"
+    ]
+  }
+}
