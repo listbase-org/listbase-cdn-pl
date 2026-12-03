@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-03T02:27:53.550Z",
-  "total_datasets": 608,
-  "total_records": 1098311,
+  "generated": "2026-12-03T02:28:02.450Z",
+  "total_datasets": 609,
+  "total_records": 1098348,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -4781,6 +4781,35 @@
         "xlsx": {
           "name": "pl-konflikty-zbrojne_PL.xlsx",
           "size": 24593
+        }
+      }
+    },
+    {
+      "id": "pl-krolowe-polski",
+      "name": "Królowe Polski",
+      "category": "history",
+      "record_count": 37,
+      "columns": [
+        "nr",
+        "imie",
+        "urodzona",
+        "zmarla",
+        "czas_panowania",
+        "rodzice",
+        "informacje",
+        "okres"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Polskie_królowe",
+      "updated": "2026-12",
+      "size": 15474,
+      "files": {
+        "csv": {
+          "name": "pl-krolowe-polski_PL.csv",
+          "size": 7834
+        },
+        "xlsx": {
+          "name": "pl-krolowe-polski_PL.xlsx",
+          "size": 11063
         }
       }
     },

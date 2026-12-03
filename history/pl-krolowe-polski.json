@@ -1,0 +1,436 @@
+{
+  "id": "pl-krolowe-polski",
+  "name": "Królowe Polski",
+  "title": "Królowe Polski",
+  "description": "Chronologiczna lista królowych Polski – żon królów i władczyń panujących – od Ody Miśnieńskiej po carowe Królestwa Polskiego, z datami urodzin i śmierci, czasem panowania, rodzicami i informacjami. Źródło: polska Wikipedia.",
+  "category": "history",
+  "source": "https://pl.wikipedia.org/wiki/Polskie_królowe",
+  "source_url": "https://pl.wikipedia.org/wiki/Polskie_królowe",
+  "updated": "2026-12",
+  "record_count": 37,
+  "columns": [
+    {
+      "key": "nr",
+      "label": "Nr",
+      "type": "number"
+    },
+    {
+      "key": "imie",
+      "label": "Imie",
+      "type": "string"
+    },
+    {
+      "key": "urodzona",
+      "label": "Urodzona",
+      "type": "string"
+    },
+    {
+      "key": "zmarla",
+      "label": "Zmarla",
+      "type": "string"
+    },
+    {
+      "key": "czas_panowania",
+      "label": "Czas Panowania",
+      "type": "string"
+    },
+    {
+      "key": "rodzice",
+      "label": "Rodzice",
+      "type": "string"
+    },
+    {
+      "key": "informacje",
+      "label": "Informacje",
+      "type": "string"
+    },
+    {
+      "key": "okres",
+      "label": "Okres",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nr": 1,
+      "imie": "Oda Miśnieńska",
+      "urodzona": "996–1002",
+      "zmarla": "po 1018 ?",
+      "czas_panowania": "1025 (?)",
+      "rodzice": "Ekkehard I / Swanhilda",
+      "informacje": "żona Bolesława I Chrobrego, według J. Długosza była pierwszą polską królową",
+      "okres": "Dynastia piastowska"
+    },
+    {
+      "nr": 2,
+      "imie": "Rycheza Lotaryńska",
+      "urodzona": "ok. 993",
+      "zmarla": "21 marca 1063, Saalfeld/Saale",
+      "czas_panowania": "1025–1034",
+      "rodzice": "Erenfried Ezo / Matylda Saksońska",
+      "informacje": "żona Mieszka II, tytułem królewskim posługiwała się do śmierci w 1063",
+      "okres": "Dynastia piastowska"
+    },
+    {
+      "nr": 3,
+      "imie": "N.N.",
+      "urodzona": "?",
+      "zmarla": "?",
+      "czas_panowania": "1076–1079",
+      "rodzice": "?",
+      "informacje": "żona Bolesława Szczodrego, w dawnej literaturze zwana za Długoszem Wiaczesławą",
+      "okres": "Dynastia piastowska"
+    },
+    {
+      "nr": 4,
+      "imie": "Małgorzata Brandenburska",
+      "urodzona": "1270 ?",
+      "zmarla": "1315, Ratzeburg",
+      "czas_panowania": "1295–1296",
+      "rodzice": "Albrecht III / Matylda Duńska",
+      "informacje": "żona Przemysła II",
+      "okres": "Dynastia piastowska"
+    },
+    {
+      "nr": 5,
+      "imie": "Ryksa Elżbieta",
+      "urodzona": "1 września 1288, Poznań",
+      "zmarla": "19 października 1335, Brno",
+      "czas_panowania": "1303–1305 i tytularna królowa: 1306–1307",
+      "rodzice": "Przemysł II / Ryksa",
+      "informacje": "żona Wacława II Czeskiego i tytularnego króla Polski Rudolfa Habsburga",
+      "okres": "Dynastia piastowska"
+    },
+    {
+      "nr": 6,
+      "imie": "Wiola Elżbieta Cieszyńska",
+      "urodzona": "ok. 1291 ?",
+      "zmarla": "21 września 1317 ?",
+      "czas_panowania": "1305–1306",
+      "rodzice": "Mieszko cieszyński / NN",
+      "informacje": "żona Wacława III, niekoronowana królowa Polski",
+      "okres": "Dynastia piastowska"
+    },
+    {
+      "nr": 7,
+      "imie": "Jadwiga Kaliska",
+      "urodzona": "ok. 1266, Kalisz",
+      "zmarla": "10 grudnia 1339, Stary Sącz",
+      "czas_panowania": "1320–1333",
+      "rodzice": "Bolesław Pobożny / Jolenta Helena Węgierska",
+      "informacje": "żona Władysława I Łokietka",
+      "okres": "Dynastia piastowska"
+    },
+    {
+      "nr": 8,
+      "imie": "Aldona Anna Litewska",
+      "urodzona": "ok. 1311–1313 ?",
+      "zmarla": "25 maja 1339, Kraków",
+      "czas_panowania": "1333–1339",
+      "rodzice": "Giedymin / Jewna",
+      "informacje": "żona Kazimierza III Wielkiego",
+      "okres": "Dynastia piastowska"
+    },
+    {
+      "nr": 9,
+      "imie": "Adelajda Heska",
+      "urodzona": "1324 ?",
+      "zmarla": "1371 ?",
+      "czas_panowania": "1341–1368",
+      "rodzice": "Henryk II Żelazny / Elżbieta Turyńska",
+      "informacje": "żona Kazimierza III Wielkiego",
+      "okres": "Dynastia piastowska"
+    },
+    {
+      "nr": 10,
+      "imie": "Jadwiga Żagańska",
+      "urodzona": "pomiędzy 1340 a 1350 ?",
+      "zmarla": "27 marca 1390, Legnica",
+      "czas_panowania": "1363–1370",
+      "rodzice": "Henryk V Żelazny Anna płocka",
+      "informacje": "konkubina/żona Kazimierza III Wielkiego (W bulli z 1368 papież wyraźnie zaznaczył, że związku z Jadwigą nie można uprawomocnić i legalną królową Polski jest Adelajda)",
+      "okres": "Dynastia piastowska"
+    },
+    {
+      "nr": 11,
+      "imie": "Elżbieta Bośniaczka",
+      "urodzona": "ok. 1340 ?",
+      "zmarla": "styczeń 1387, Nowy Gród",
+      "czas_panowania": "1370–1384",
+      "rodzice": "Stefan II Kotromanić / Elżbieta kujawska",
+      "informacje": "żona Ludwika Węgierskiego, niekoronowana królowa Polski",
+      "okres": "Dynastia andegaweńska"
+    },
+    {
+      "nr": 12,
+      "imie": "Jadwiga Andegaweńska",
+      "urodzona": "3 października 1373, Buda",
+      "zmarla": "17 lipca 1399, Kraków",
+      "czas_panowania": "1384–1399",
+      "rodzice": "Ludwik Węgierski / Elżbieta Bośniaczka",
+      "informacje": "jako król Polski, córka Ludwika Węgierskiego (jako pierwsza żona Władysława II Jagiełły)",
+      "okres": "Dynastia andegaweńska"
+    },
+    {
+      "nr": 13,
+      "imie": "Anna Cylejska",
+      "urodzona": "1380/1381 ?",
+      "zmarla": "20/21 marca 1416, Kraków",
+      "czas_panowania": "1403–1416",
+      "rodzice": "Wilhelm Cylejski / Anna Kazimierzówna",
+      "informacje": "druga żona Władysława II Jagiełły",
+      "okres": "Dynastia jagiellońska"
+    },
+    {
+      "nr": 14,
+      "imie": "Elżbieta Granowska",
+      "urodzona": "ok. 1372 ?",
+      "zmarla": "12 maja 1420, Kraków",
+      "czas_panowania": "1417–1420",
+      "rodzice": "Otton Pilecki / Jadwiga Melsztyńska",
+      "informacje": "trzecia żona Władysława II Jagiełły",
+      "okres": "Dynastia jagiellońska"
+    },
+    {
+      "nr": 15,
+      "imie": "Zofia Holszańska",
+      "urodzona": "ok. 1405 ?",
+      "zmarla": "21 września 1461, Kraków",
+      "czas_panowania": "1424–1434",
+      "rodzice": "Andrzej Holszański / Aleksandra Drucka",
+      "informacje": "czwarta żona Władysława II Jagiełły",
+      "okres": "Dynastia jagiellońska"
+    },
+    {
+      "nr": 16,
+      "imie": "Elżbieta Rakuszanka (Habsburżanka)",
+      "urodzona": "1436/1437 ?",
+      "zmarla": "30 sierpnia 1505, Kraków",
+      "czas_panowania": "1454–1492",
+      "rodzice": "Albrecht II Habsburg / Elżbieta Luksemburska",
+      "informacje": "żona Kazimierza IV Jagiellończyka",
+      "okres": "Dynastia jagiellońska"
+    },
+    {
+      "nr": 17,
+      "imie": "Helena Moskiewska",
+      "urodzona": "19 maja 1476, Moskwa",
+      "zmarla": "20 stycznia 1513, Wilno",
+      "czas_panowania": "1501–1506",
+      "rodzice": "Iwan III Srogi / Zofia Paleolog",
+      "informacje": "żona Aleksandra Jagiellończyka, niekoronowana królowa Polski, nie była koronowana ze względu na swoje prawosławie",
+      "okres": "Dynastia jagiellońska"
+    },
+    {
+      "nr": 18,
+      "imie": "Barbara Zápolya",
+      "urodzona": "między 1490 a 1496 ?",
+      "zmarla": "2 października 1515, Kraków",
+      "czas_panowania": "1512–1515",
+      "rodzice": "Stefan Zápolya / Jadwiga Cieszyńska",
+      "informacje": "pierwsza żona Zygmunta I Starego",
+      "okres": "Dynastia jagiellońska"
+    },
+    {
+      "nr": 19,
+      "imie": "Bona Sforza",
+      "urodzona": "2 lutego 1494, Vigevano",
+      "zmarla": "19 listopada 1557, Bari",
+      "czas_panowania": "1518–1557",
+      "rodzice": "Gian Galeazzo Sforza / Izabela Aragońska",
+      "informacje": "Królowa Polski, druga żona Zygmunta I Starego",
+      "okres": "Dynastia jagiellońska"
+    },
+    {
+      "nr": 20,
+      "imie": "Elżbieta Habsburżanka",
+      "urodzona": "9 lipca 1526, Linz",
+      "zmarla": "15 czerwca 1545, Wilno",
+      "czas_panowania": "1543–1545",
+      "rodzice": "Ferdynand I Habsburg / Anna Jagiellonka",
+      "informacje": "pierwsza żona Zygmunta II Augusta",
+      "okres": "Dynastia jagiellońska"
+    },
+    {
+      "nr": 21,
+      "imie": "Barbara Radziwiłłówna",
+      "urodzona": "6 grudnia 1520, Wilno",
+      "zmarla": "8 maja 1551, Kraków",
+      "czas_panowania": "1550–1551",
+      "rodzice": "Jerzy Radziwiłł / Barbara Kolanka",
+      "informacje": "druga żona Zygmunta II Augusta",
+      "okres": "Dynastia jagiellońska"
+    },
+    {
+      "nr": 22,
+      "imie": "Katarzyna Habsburżanka",
+      "urodzona": "15 września 1533, Wiedeń",
+      "zmarla": "28 lutego 1572, Linz",
+      "czas_panowania": "1553–1572",
+      "rodzice": "Ferdynand I Habsburg / Anna Jagiellonka",
+      "informacje": "trzecia żona Zygmunta II Augusta",
+      "okres": "Dynastia jagiellońska"
+    },
+    {
+      "nr": 23,
+      "imie": "Anna Jagiellonka",
+      "urodzona": "18 października 1523, Kraków",
+      "zmarla": "9 września 1596, Warszawa",
+      "czas_panowania": "1575–1586 (1596)",
+      "rodzice": "Zygmunt I Stary / Bona Sforza",
+      "informacje": "król Polski, żona Stefana Batorego",
+      "okres": "Królowie elekcyjni"
+    },
+    {
+      "nr": 24,
+      "imie": "Anna Habsburżanka",
+      "urodzona": "16 sierpnia 1573, Graz",
+      "zmarla": "10 lutego 1598, Warszawa",
+      "czas_panowania": "1592–1598",
+      "rodzice": "Karol Styryjski / Maria Anna Bawarska",
+      "informacje": "pierwsza żona Zygmunta III Wazy",
+      "okres": "Królowie elekcyjni"
+    },
+    {
+      "nr": 25,
+      "imie": "Konstancja Habsburżanka",
+      "urodzona": "24 grudnia 1588, Graz",
+      "zmarla": "10 lipca 1631, Warszawa",
+      "czas_panowania": "1605–1631",
+      "rodzice": "Karol Styryjski / Maria Anna Bawarska",
+      "informacje": "druga żona Zygmunta III Wazy",
+      "okres": "Królowie elekcyjni"
+    },
+    {
+      "nr": 26,
+      "imie": "Cecylia Renata Habsburżanka",
+      "urodzona": "16 lipca 1611, Graz",
+      "zmarla": "24 marca 1644, Wilno",
+      "czas_panowania": "1637–1644",
+      "rodzice": "Ferdynand II Habsburg / Maria Anna Wittelsbach",
+      "informacje": "pierwsza żona Władysława IV Wazy",
+      "okres": "Królowie elekcyjni"
+    },
+    {
+      "nr": 27,
+      "imie": "Ludwika Maria Gonzaga",
+      "urodzona": "18 sierpnia 1611, Nevers",
+      "zmarla": "10 maja 1667, Warszawa",
+      "czas_panowania": "1646–1648, i, 1649–1667",
+      "rodzice": "Karol I Gonzaga / Katarzyna de Guise",
+      "informacje": "druga żona Władysława IV Wazy, żona Jana Kazimierza Wazy",
+      "okres": "Królowie elekcyjni"
+    },
+    {
+      "nr": 28,
+      "imie": "Eleonora Habsburżanka",
+      "urodzona": "31 maja 1653, Wiedeń",
+      "zmarla": "17 grudnia 1697, Innsbruck",
+      "czas_panowania": "1670–1673",
+      "rodzice": "Ferdynand III Habsburg / Eleonora Gonzaga",
+      "informacje": "żona Michała Korybuta Wiśniowieckiego",
+      "okres": "Królowie elekcyjni"
+    },
+    {
+      "nr": 29,
+      "imie": "Maria Kazimiera d’Arquien",
+      "urodzona": "28 czerwca 1641, Nevers",
+      "zmarla": "30 stycznia 1716, Blois",
+      "czas_panowania": "1676–1696",
+      "rodzice": "Henryk Albert de la Grange d’Arquien / Franciszka de la Châtre",
+      "informacje": "żona Jana III Sobieskiego",
+      "okres": "Królowie elekcyjni"
+    },
+    {
+      "nr": 30,
+      "imie": "Krystyna Eberhardyna Hohenzollernówna",
+      "urodzona": "29 grudnia 1671, Bayreuth",
+      "zmarla": "5 września 1727, Pretzsch",
+      "czas_panowania": "1697–1727",
+      "rodzice": "Krystian Ernest / Zofia Luiza Wirtemberska",
+      "informacje": "żona Augusta II Mocnego, niekoronowana królowa Polski",
+      "okres": "Królowie elekcyjni"
+    },
+    {
+      "nr": 31,
+      "imie": "Katarzyna Opalińska",
+      "urodzona": "13 października 1680, Poznań",
+      "zmarla": "19 marca 1747, Lunéville",
+      "czas_panowania": "1705–1708",
+      "rodzice": "Jan Karol Opaliński / Zofia Anna Czarnkowska",
+      "informacje": "żona Stanisława Leszczyńskiego",
+      "okres": "Królowie elekcyjni"
+    },
+    {
+      "nr": 32,
+      "imie": "Maria Józefa Habsburżanka",
+      "urodzona": "8 grudnia 1699, Wiedeń",
+      "zmarla": "17 listopada 1757, Drezno",
+      "czas_panowania": "1734–1757",
+      "rodzice": "Józef I Habsburg / Wilhelmina Amalia Brunszwicka",
+      "informacje": "żona Augusta III Sasa, ostatnia królowa Rzeczypospolitej Obojga Narodów",
+      "okres": "Królowie elekcyjni"
+    },
+    {
+      "nr": 33,
+      "imie": "Elżbieta Aleksiejewna",
+      "urodzona": "24 stycznia 1779, Karlsruhe",
+      "zmarla": "16 maja 1826, Bielow",
+      "czas_panowania": "1815–1825",
+      "rodzice": "Karol Ludwik Badeński / Amalia Fryderyka Hessen-Darmstadt",
+      "informacje": "żona Aleksandra I",
+      "okres": "Dynastia Romanowów"
+    },
+    {
+      "nr": 34,
+      "imie": "Aleksandra Fiodorowna",
+      "urodzona": "13 lipca 1798, pałac Charlottenburg",
+      "zmarla": "1 listopada 1860, Carskie Sioło",
+      "czas_panowania": "1825–1831/1855",
+      "rodzice": "Fryderyk Wilhelm III / Luiza Pruska",
+      "informacje": "żona Mikołaja I; mimo detronizacji męża używała tytułu do 1855 r.",
+      "okres": "Dynastia Romanowów"
+    },
+    {
+      "nr": 35,
+      "imie": "Maria Aleksandrowna",
+      "urodzona": "8 sierpnia 1824, Darmstadt",
+      "zmarla": "3 czerwca 1880, Petersburg",
+      "czas_panowania": "1841–1880",
+      "rodzice": "Ludwik II Heski / Wilhelmina Badeńska",
+      "informacje": "żona Aleksandra II; Królowa Polski w latach 1855–1880",
+      "okres": "Dynastia Romanowów"
+    },
+    {
+      "nr": 36,
+      "imie": "Maria Fiodorowna",
+      "urodzona": "26 listopada 1847, Kopenhaga",
+      "zmarla": "13 października 1928, Klampenborg",
+      "czas_panowania": "1866–1928",
+      "rodzice": "Chrystian IX Duński / Luiza Hessen-Kassel",
+      "informacje": "żona Aleksandra III; Królowa Polski w latach 1881–1894",
+      "okres": "Dynastia Romanowów"
+    },
+    {
+      "nr": 37,
+      "imie": "Aleksandra Fiodorowna",
+      "urodzona": "6 czerwca 1872, Darmstadt",
+      "zmarla": "17 lipca 1918, Jekaterynburg",
+      "czas_panowania": "1894–1917",
+      "rodzice": "Ludwik IV Heski / Alicja Koburg",
+      "informacje": "żona Mikołaja II; Królowa Polski w latach 1894–1917",
+      "okres": "Dynastia Romanowów"
+    }
+  ],
+  "meta": {
+    "title": "Królowe Polski - Free Download",
+    "description": "Chronologiczna lista królowych Polski – żon królów i władczyń panujących – od Ody Miśnieńskiej po carowe Królestwa Polskiego, z datami urodzin i śmierci, czasem panowania, rodzicami i informacjami. Źródło: polska Wikipedia. Contains 37 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Królowe Polski | ListBase",
+    "seo_description": "Download Królowe Polski — 37 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 37 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Polskie_królowe"
+    ]
+  }
+}
