@@ -1,0 +1,352 @@
+{
+  "id": "pl-zlote-lwy-laureaci",
+  "name": "Laureaci Złotych Lwów – Festiwal Polskich Filmów Fabularnych w Gdyni",
+  "title": "Laureaci Złotych Lwów – Festiwal Polskich Filmów Fabularnych w Gdyni",
+  "description": "Lista filmów nagrodzonych Złotymi Lwami (wcześniej Złotymi Lwami Gdańskimi), główną nagrodą Festiwalu Polskich Filmów Fabularnych w Gdyni, od 1974 r., z reżyserem i informacją o nagrodzie ex aequo. Źródło: polska Wikipedia.",
+  "category": "entertainment",
+  "source": "https://pl.wikipedia.org/wiki/Złote_Lwy",
+  "source_url": "https://pl.wikipedia.org/wiki/Złote_Lwy",
+  "updated": "2026-12",
+  "record_count": 51,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "film",
+      "label": "Film",
+      "type": "string"
+    },
+    {
+      "key": "rezyseria",
+      "label": "Rezyseria",
+      "type": "string"
+    },
+    {
+      "key": "ex_aequo",
+      "label": "Ex Aequo",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 1974,
+      "film": "Potop",
+      "rezyseria": "Jerzy Hoffman",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1975,
+      "film": "Noce i dnie",
+      "rezyseria": "Jerzy Antczak",
+      "ex_aequo": "tak"
+    },
+    {
+      "rok": 1975,
+      "film": "Ziemia obiecana",
+      "rezyseria": "Andrzej Wajda",
+      "ex_aequo": "tak"
+    },
+    {
+      "rok": 1977,
+      "film": "Barwy ochronne",
+      "rezyseria": "Krzysztof Zanussi",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1978,
+      "film": "Pasja",
+      "rezyseria": "Stanisław Różewicz",
+      "ex_aequo": "tak"
+    },
+    {
+      "rok": 1978,
+      "film": "Bez znieczulenia",
+      "rezyseria": "Andrzej Wajda",
+      "ex_aequo": "tak"
+    },
+    {
+      "rok": 1979,
+      "film": "Amator",
+      "rezyseria": "Krzysztof Kieślowski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1980,
+      "film": "Paciorki jednego różańca",
+      "rezyseria": "Kazimierz Kutz",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1981,
+      "film": "Gorączka",
+      "rezyseria": "Agnieszka Holland",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1984,
+      "film": "Austeria",
+      "rezyseria": "Jerzy Kawalerowicz",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1985,
+      "film": "Kobieta w kapeluszu",
+      "rezyseria": "Stanisław Różewicz",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1986,
+      "film": "Siekierezada",
+      "rezyseria": "Witold Leszczyński",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1987,
+      "film": "Matka Królów",
+      "rezyseria": "Janusz Zaorski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1988,
+      "film": "Krótki film o miłości",
+      "rezyseria": "Krzysztof Kieślowski",
+      "ex_aequo": "tak"
+    },
+    {
+      "rok": 1988,
+      "film": "Krótki film o zabijaniu",
+      "rezyseria": "Krzysztof Kieślowski",
+      "ex_aequo": "tak"
+    },
+    {
+      "rok": 1990,
+      "film": "Ucieczka z kina „Wolność”",
+      "rezyseria": "Wojciech Marczewski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1992,
+      "film": "Wszystko, co najważniejsze...",
+      "rezyseria": "Robert Gliński",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1993,
+      "film": "Kolejność uczuć",
+      "rezyseria": "Radosław Piwowarski",
+      "ex_aequo": "tak"
+    },
+    {
+      "rok": 1993,
+      "film": "Przypadek Pekosińskiego",
+      "rezyseria": "Grzegorz Królikiewicz",
+      "ex_aequo": "tak"
+    },
+    {
+      "rok": 1994,
+      "film": "Zawrócony",
+      "rezyseria": "Kazimierz Kutz",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1995,
+      "film": "Girl Guide",
+      "rezyseria": "Juliusz Machulski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1997,
+      "film": "Historie miłosne",
+      "rezyseria": "Jerzy Stuhr",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1998,
+      "film": "Historia kina w Popielawach",
+      "rezyseria": "Jan Jakub Kolski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 1999,
+      "film": "Dług",
+      "rezyseria": "Krzysztof Krauze",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2000,
+      "film": "Życie jako śmiertelna choroba przenoszona drogą płciową",
+      "rezyseria": "Krzysztof Zanussi",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2001,
+      "film": "Cześć Tereska",
+      "rezyseria": "Robert Gliński",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2002,
+      "film": "Dzień świra",
+      "rezyseria": "Marek Koterski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2003,
+      "film": "Warszawa",
+      "rezyseria": "Dariusz Gajewski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2004,
+      "film": "Pręgi",
+      "rezyseria": "Magdalena Piekorz",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2005,
+      "film": "Komornik",
+      "rezyseria": "Feliks Falk",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2006,
+      "film": "Plac Zbawiciela",
+      "rezyseria": "Joanna Krauze de Lendorff, Krzysztof Krauze",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2007,
+      "film": "Sztuczki",
+      "rezyseria": "Andrzej Jakimowski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2008,
+      "film": "Mała Moskwa",
+      "rezyseria": "Waldemar Krzystek",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2009,
+      "film": "Rewers",
+      "rezyseria": "Borys Lankosz",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2010,
+      "film": "Różyczka",
+      "rezyseria": "Jan Kidawa-Błoński",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2011,
+      "film": "Essential Killing",
+      "rezyseria": "Jerzy Skolimowski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2012,
+      "film": "W ciemności",
+      "rezyseria": "Agnieszka Holland",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2013,
+      "film": "Ida",
+      "rezyseria": "Paweł Pawlikowski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2014,
+      "film": "Bogowie",
+      "rezyseria": "Łukasz Palkowski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2015,
+      "film": "Body/Ciało",
+      "rezyseria": "Małgorzata Szumowska",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2016,
+      "film": "Ostatnia rodzina",
+      "rezyseria": "Jan P. Matuszyński",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2017,
+      "film": "Cicha noc",
+      "rezyseria": "Piotr Domalewski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2018,
+      "film": "Zimna wojna",
+      "rezyseria": "Paweł Pawlikowski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2019,
+      "film": "Obywatel Jones",
+      "rezyseria": "Agnieszka Holland",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2020,
+      "film": "Zabij to i wyjedź z tego miasta",
+      "rezyseria": "Mariusz Wilczyński",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2021,
+      "film": "Wszystkie nasze strachy",
+      "rezyseria": "Łukasz Ronduda, Łukasz Gutt",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2022,
+      "film": "Silent Twins",
+      "rezyseria": "Agnieszka Smoczyńska",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2023,
+      "film": "Kos",
+      "rezyseria": "Paweł Maślona",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2024,
+      "film": "Zielona granica",
+      "rezyseria": "Agnieszka Holland",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2025,
+      "film": "Ministranci",
+      "rezyseria": "Piotr Domalewski",
+      "ex_aequo": "nie"
+    },
+    {
+      "rok": 2026,
+      "film": "Przez ścianę",
+      "rezyseria": "Maciej Sobieszczański",
+      "ex_aequo": "nie"
+    }
+  ],
+  "meta": {
+    "title": "Laureaci Złotych Lwów – Festiwal Polskich Filmów Fabularnych w Gdyni - Free Download",
+    "description": "Lista filmów nagrodzonych Złotymi Lwami (wcześniej Złotymi Lwami Gdańskimi), główną nagrodą Festiwalu Polskich Filmów Fabularnych w Gdyni, od 1974 r., z reżyserem i informacją o nagrodzie ex aequo. Źródło: polska Wikipedia. Contains 51 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Laureaci Złotych Lwów – Festiwal Polskich Filmów Fabularnych w Gdyni | ListBase",
+    "seo_description": "Download Laureaci Złotych Lwów – Festiwal Polskich Filmów Fabularnych w Gdyni — 51 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 51 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Złote_Lwy"
+    ]
+  }
+}
