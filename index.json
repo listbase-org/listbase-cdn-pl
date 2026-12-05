@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-05T02:29:14.156Z",
-  "total_datasets": 610,
-  "total_records": 1098365,
+  "generated": "2026-12-05T02:29:20.295Z",
+  "total_datasets": 611,
+  "total_records": 1098381,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -4647,6 +4647,33 @@
         "xlsx": {
           "name": "pl-uczelnie-medyczne_PL.xlsx",
           "size": 9359
+        }
+      }
+    },
+    {
+      "id": "pl-zespoly-ratownictwa-medycznego-wojewodztwa-2025",
+      "name": "Zespoły ratownictwa medycznego według województw (2025)",
+      "category": "health",
+      "record_count": 16,
+      "columns": [
+        "wojewodztwo",
+        "zespoly_ratownictwa_medycznego",
+        "zespoly_specjalistyczne",
+        "zespoly_podstawowe",
+        "lotnicze_zespoly",
+        "kadra_medyczna_zrm"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2405",
+      "updated": "2026-12",
+      "size": 5985,
+      "files": {
+        "csv": {
+          "name": "pl-zespoly-ratownictwa-medycznego-wojewodztwa-2025_PL.csv",
+          "size": 800
+        },
+        "xlsx": {
+          "name": "pl-zespoly-ratownictwa-medycznego-wojewodztwa-2025_PL.xlsx",
+          "size": 7430
         }
       }
     },

@@ -1,0 +1,184 @@
+{
+  "id": "pl-zespoly-ratownictwa-medycznego-wojewodztwa-2025",
+  "name": "Zespoły ratownictwa medycznego według województw (2025)",
+  "title": "Zespoły ratownictwa medycznego według województw (2025)",
+  "description": "Liczba zespołów ratownictwa medycznego (ogółem, specjalistycznych i podstawowych), lotniczych zespołów ratownictwa medycznego oraz kadry medycznej pracującej w zespołach ratownictwa medycznego w poszczególnych województwach w 2025 r. Źródło: GUS, Bank Danych Lokalnych (P2405, P2676).",
+  "category": "health",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2405",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2405",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "zespoly_ratownictwa_medycznego",
+      "label": "Zespoly Ratownictwa Medycznego",
+      "type": "number"
+    },
+    {
+      "key": "zespoly_specjalistyczne",
+      "label": "Zespoly Specjalistyczne",
+      "type": "number"
+    },
+    {
+      "key": "zespoly_podstawowe",
+      "label": "Zespoly Podstawowe",
+      "type": "number"
+    },
+    {
+      "key": "lotnicze_zespoly",
+      "label": "Lotnicze Zespoly",
+      "type": "number"
+    },
+    {
+      "key": "kadra_medyczna_zrm",
+      "label": "Kadra Medyczna Zrm",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "wojewodztwo": "mazowieckie",
+      "zespoly_ratownictwa_medycznego": 221,
+      "zespoly_specjalistyczne": 35,
+      "zespoly_podstawowe": 186,
+      "lotnicze_zespoly": 3,
+      "kadra_medyczna_zrm": 2736
+    },
+    {
+      "wojewodztwo": "śląskie",
+      "zespoly_ratownictwa_medycznego": 174,
+      "zespoly_specjalistyczne": 16,
+      "zespoly_podstawowe": 158,
+      "lotnicze_zespoly": 1,
+      "kadra_medyczna_zrm": 2396
+    },
+    {
+      "wojewodztwo": "małopolskie",
+      "zespoly_ratownictwa_medycznego": 143,
+      "zespoly_specjalistyczne": 14,
+      "zespoly_podstawowe": 129,
+      "lotnicze_zespoly": 1,
+      "kadra_medyczna_zrm": 1763
+    },
+    {
+      "wojewodztwo": "wielkopolskie",
+      "zespoly_ratownictwa_medycznego": 134,
+      "zespoly_specjalistyczne": 17,
+      "zespoly_podstawowe": 117,
+      "lotnicze_zespoly": 2,
+      "kadra_medyczna_zrm": 1750
+    },
+    {
+      "wojewodztwo": "dolnośląskie",
+      "zespoly_ratownictwa_medycznego": 120,
+      "zespoly_specjalistyczne": 12,
+      "zespoly_podstawowe": 108,
+      "lotnicze_zespoly": 1,
+      "kadra_medyczna_zrm": 1405
+    },
+    {
+      "wojewodztwo": "pomorskie",
+      "zespoly_ratownictwa_medycznego": 111,
+      "zespoly_specjalistyczne": 13,
+      "zespoly_podstawowe": 98,
+      "lotnicze_zespoly": 1,
+      "kadra_medyczna_zrm": 1154
+    },
+    {
+      "wojewodztwo": "łódzkie",
+      "zespoly_ratownictwa_medycznego": 107,
+      "zespoly_specjalistyczne": 15,
+      "zespoly_podstawowe": 92,
+      "lotnicze_zespoly": 1,
+      "kadra_medyczna_zrm": 1270
+    },
+    {
+      "wojewodztwo": "podkarpackie",
+      "zespoly_ratownictwa_medycznego": 104,
+      "zespoly_specjalistyczne": 14,
+      "zespoly_podstawowe": 90,
+      "lotnicze_zespoly": 1,
+      "kadra_medyczna_zrm": 1521
+    },
+    {
+      "wojewodztwo": "lubelskie",
+      "zespoly_ratownictwa_medycznego": 101,
+      "zespoly_specjalistyczne": 14,
+      "zespoly_podstawowe": 87,
+      "lotnicze_zespoly": 1,
+      "kadra_medyczna_zrm": 1258
+    },
+    {
+      "wojewodztwo": "kujawsko-pomorskie",
+      "zespoly_ratownictwa_medycznego": 98,
+      "zespoly_specjalistyczne": 12,
+      "zespoly_podstawowe": 86,
+      "lotnicze_zespoly": 1,
+      "kadra_medyczna_zrm": 1089
+    },
+    {
+      "wojewodztwo": "warmińsko-mazurskie",
+      "zespoly_ratownictwa_medycznego": 86,
+      "zespoly_specjalistyczne": 8,
+      "zespoly_podstawowe": 78,
+      "lotnicze_zespoly": 1,
+      "kadra_medyczna_zrm": 991
+    },
+    {
+      "wojewodztwo": "zachodniopomorskie",
+      "zespoly_ratownictwa_medycznego": 84,
+      "zespoly_specjalistyczne": 15,
+      "zespoly_podstawowe": 69,
+      "lotnicze_zespoly": 1,
+      "kadra_medyczna_zrm": 1046
+    },
+    {
+      "wojewodztwo": "podlaskie",
+      "zespoly_ratownictwa_medycznego": 63,
+      "zespoly_specjalistyczne": 13,
+      "zespoly_podstawowe": 50,
+      "lotnicze_zespoly": 2,
+      "kadra_medyczna_zrm": 782
+    },
+    {
+      "wojewodztwo": "lubuskie",
+      "zespoly_ratownictwa_medycznego": 55,
+      "zespoly_specjalistyczne": 8,
+      "zespoly_podstawowe": 47,
+      "lotnicze_zespoly": 2,
+      "kadra_medyczna_zrm": 519
+    },
+    {
+      "wojewodztwo": "świętokrzyskie",
+      "zespoly_ratownictwa_medycznego": 50,
+      "zespoly_specjalistyczne": 8,
+      "zespoly_podstawowe": 42,
+      "lotnicze_zespoly": 1,
+      "kadra_medyczna_zrm": 566
+    },
+    {
+      "wojewodztwo": "opolskie",
+      "zespoly_ratownictwa_medycznego": 48,
+      "zespoly_specjalistyczne": 6,
+      "zespoly_podstawowe": 42,
+      "lotnicze_zespoly": 1,
+      "kadra_medyczna_zrm": 561
+    }
+  ],
+  "meta": {
+    "title": "Zespoły ratownictwa medycznego według województw (2025) - Free Download",
+    "description": "Liczba zespołów ratownictwa medycznego (ogółem, specjalistycznych i podstawowych), lotniczych zespołów ratownictwa medycznego oraz kadry medycznej pracującej w zespołach ratownictwa medycznego w poszczególnych województwach w 2025 r. Źródło: GUS, Bank Danych Lokalnych (P2405, P2676). Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Zespoły ratownictwa medycznego według województw (2025) | ListBase",
+    "seo_description": "Download Zespoły ratownictwa medycznego według województw (2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2405"
+    ]
+  }
+}
