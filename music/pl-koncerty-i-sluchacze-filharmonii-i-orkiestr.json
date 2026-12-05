@@ -1,0 +1,170 @@
+{
+  "id": "pl-koncerty-i-sluchacze-filharmonii-i-orkiestr",
+  "name": "Koncerty i słuchacze filharmonii i orkiestr w Polsce (2009–2025)",
+  "title": "Koncerty i słuchacze filharmonii i orkiestr w Polsce (2009–2025)",
+  "description": "Liczba koncertów (w stałej sali) i liczba słuchaczy w filharmoniach oraz orkiestrach symfonicznych i kameralnych w Polsce w poszczególnych latach (od 2018 r. GUS stosuje dla orkiestr jedną kategorię „orkiestra”). Źródło: GUS, Bank Danych Lokalnych, temat „Instytucje muzyczne” (P2875).",
+  "category": "music",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2875",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2875",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "koncerty_filharmonie",
+      "label": "Koncerty Filharmonie",
+      "type": "number"
+    },
+    {
+      "key": "sluchacze_filharmonie",
+      "label": "Sluchacze Filharmonie",
+      "type": "number"
+    },
+    {
+      "key": "koncerty_orkiestry",
+      "label": "Koncerty Orkiestry",
+      "type": "number"
+    },
+    {
+      "key": "sluchacze_orkiestry",
+      "label": "Sluchacze Orkiestry",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 2009,
+      "koncerty_filharmonie": 2674,
+      "sluchacze_filharmonie": 915363,
+      "koncerty_orkiestry": 270,
+      "sluchacze_orkiestry": 96059
+    },
+    {
+      "rok": 2010,
+      "koncerty_filharmonie": 2523,
+      "sluchacze_filharmonie": 834301,
+      "koncerty_orkiestry": 283,
+      "sluchacze_orkiestry": 77902
+    },
+    {
+      "rok": 2011,
+      "koncerty_filharmonie": 2434,
+      "sluchacze_filharmonie": 897730,
+      "koncerty_orkiestry": 393,
+      "sluchacze_orkiestry": 95895
+    },
+    {
+      "rok": 2012,
+      "koncerty_filharmonie": 2767,
+      "sluchacze_filharmonie": 979600,
+      "koncerty_orkiestry": 368,
+      "sluchacze_orkiestry": 92912
+    },
+    {
+      "rok": 2013,
+      "koncerty_filharmonie": 2893,
+      "sluchacze_filharmonie": 919105,
+      "koncerty_orkiestry": 435,
+      "sluchacze_orkiestry": 91122
+    },
+    {
+      "rok": 2014,
+      "koncerty_filharmonie": 3238,
+      "sluchacze_filharmonie": 1029300,
+      "koncerty_orkiestry": 583,
+      "sluchacze_orkiestry": 139050
+    },
+    {
+      "rok": 2015,
+      "koncerty_filharmonie": 3036,
+      "sluchacze_filharmonie": 1111791,
+      "koncerty_orkiestry": 712,
+      "sluchacze_orkiestry": 293689
+    },
+    {
+      "rok": 2016,
+      "koncerty_filharmonie": 3242,
+      "sluchacze_filharmonie": 1192142,
+      "koncerty_orkiestry": 715,
+      "sluchacze_orkiestry": 318028
+    },
+    {
+      "rok": 2017,
+      "koncerty_filharmonie": 3033,
+      "sluchacze_filharmonie": 1230221,
+      "koncerty_orkiestry": 743,
+      "sluchacze_orkiestry": 328847
+    },
+    {
+      "rok": 2018,
+      "koncerty_filharmonie": 3367,
+      "sluchacze_filharmonie": 1306122,
+      "koncerty_orkiestry": 700,
+      "sluchacze_orkiestry": 380168
+    },
+    {
+      "rok": 2019,
+      "koncerty_filharmonie": 3119,
+      "sluchacze_filharmonie": 1271896,
+      "koncerty_orkiestry": 614,
+      "sluchacze_orkiestry": 239096
+    },
+    {
+      "rok": 2020,
+      "koncerty_filharmonie": 1475,
+      "sluchacze_filharmonie": 442952,
+      "koncerty_orkiestry": 285,
+      "sluchacze_orkiestry": 97049
+    },
+    {
+      "rok": 2021,
+      "koncerty_filharmonie": 1779,
+      "sluchacze_filharmonie": 463246,
+      "koncerty_orkiestry": 259,
+      "sluchacze_orkiestry": 83850
+    },
+    {
+      "rok": 2022,
+      "koncerty_filharmonie": 3289,
+      "sluchacze_filharmonie": 937662,
+      "koncerty_orkiestry": 459,
+      "sluchacze_orkiestry": 225671
+    },
+    {
+      "rok": 2023,
+      "koncerty_filharmonie": 3538,
+      "sluchacze_filharmonie": 1180070,
+      "koncerty_orkiestry": 635,
+      "sluchacze_orkiestry": 221966
+    },
+    {
+      "rok": 2024,
+      "koncerty_filharmonie": 3667,
+      "sluchacze_filharmonie": 1166703,
+      "koncerty_orkiestry": 575,
+      "sluchacze_orkiestry": 218733
+    },
+    {
+      "rok": 2025,
+      "koncerty_filharmonie": 5022,
+      "sluchacze_filharmonie": 1160669,
+      "koncerty_orkiestry": 592,
+      "sluchacze_orkiestry": 210896
+    }
+  ],
+  "meta": {
+    "title": "Koncerty i słuchacze filharmonii i orkiestr w Polsce (2009–2025) - Free Download",
+    "description": "Liczba koncertów (w stałej sali) i liczba słuchaczy w filharmoniach oraz orkiestrach symfonicznych i kameralnych w Polsce w poszczególnych latach (od 2018 r. GUS stosuje dla orkiestr jedną kategorię „orkiestra”). Źródło: GUS, Bank Danych Lokalnych, temat „Instytucje muzyczne” (P2875). Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Koncerty i słuchacze filharmonii i orkiestr w Polsce (2009–2025) | ListBase",
+    "seo_description": "Download Koncerty i słuchacze filharmonii i orkiestr w Polsce (2009–2025) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2875"
+    ]
+  }
+}

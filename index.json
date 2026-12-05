@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-03T02:28:02.450Z",
-  "total_datasets": 609,
-  "total_records": 1098348,
+  "generated": "2026-12-05T02:29:14.156Z",
+  "total_datasets": 610,
+  "total_records": 1098365,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -5695,6 +5695,32 @@
         "xlsx": {
           "name": "pl-gale-fryderykow_PL.xlsx",
           "size": 9854
+        }
+      }
+    },
+    {
+      "id": "pl-koncerty-i-sluchacze-filharmonii-i-orkiestr",
+      "name": "Koncerty i słuchacze filharmonii i orkiestr w Polsce (2009–2025)",
+      "category": "music",
+      "record_count": 17,
+      "columns": [
+        "rok",
+        "koncerty_filharmonie",
+        "sluchacze_filharmonie",
+        "koncerty_orkiestry",
+        "sluchacze_orkiestry"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2875",
+      "updated": "2026-12",
+      "size": 5279,
+      "files": {
+        "csv": {
+          "name": "pl-koncerty-i-sluchacze-filharmonii-i-orkiestr_PL.csv",
+          "size": 746
+        },
+        "xlsx": {
+          "name": "pl-koncerty-i-sluchacze-filharmonii-i-orkiestr_PL.xlsx",
+          "size": 7344
         }
       }
     },
