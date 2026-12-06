@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-06T02:33:19.458Z",
-  "total_datasets": 613,
-  "total_records": 1098511,
+  "generated": "2026-12-06T02:33:27.932Z",
+  "total_datasets": 614,
+  "total_records": 1098525,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "math",
@@ -5263,6 +5263,33 @@
         "xlsx": {
           "name": "pl-systemy-pisma_PL.xlsx",
           "size": 10696
+        }
+      }
+    },
+    {
+      "id": "pl-kodeksy-obowiazujace-w-prawie-polskim",
+      "name": "Kodeksy obowiązujące w prawie polskim",
+      "category": "law",
+      "record_count": 14,
+      "columns": [
+        "nazwa",
+        "rodzaj_prawa",
+        "data_uchwalenia",
+        "rok_uchwalenia",
+        "tekst_jednolity",
+        "zakres"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Kodeks_(zbiór_praw)",
+      "updated": "2026-12",
+      "size": 7077,
+      "files": {
+        "csv": {
+          "name": "pl-kodeksy-obowiazujace-w-prawie-polskim_PL.csv",
+          "size": 3121
+        },
+        "xlsx": {
+          "name": "pl-kodeksy-obowiazujace-w-prawie-polskim_PL.xlsx",
+          "size": 8306
         }
       }
     },

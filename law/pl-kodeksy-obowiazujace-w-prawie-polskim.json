@@ -1,0 +1,168 @@
+{
+  "id": "pl-kodeksy-obowiazujace-w-prawie-polskim",
+  "name": "Kodeksy obowiązujące w prawie polskim",
+  "title": "Kodeksy obowiązujące w prawie polskim",
+  "description": "Lista kodeksów obowiązujących w polskim systemie prawnym: nazwa, rodzaj (prawo materialne, proceduralne lub oba), data uchwalenia ustawy, aktualny tekst jednolity w Dzienniku Ustaw oraz zakres regulacji. Źródło: polska Wikipedia.",
+  "category": "law",
+  "source": "https://pl.wikipedia.org/wiki/Kodeks_(zbiór_praw)",
+  "source_url": "https://pl.wikipedia.org/wiki/Kodeks_(zbiór_praw)",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "nazwa",
+      "label": "Nazwa",
+      "type": "string"
+    },
+    {
+      "key": "rodzaj_prawa",
+      "label": "Rodzaj Prawa",
+      "type": "string"
+    },
+    {
+      "key": "data_uchwalenia",
+      "label": "Data Uchwalenia",
+      "type": "string"
+    },
+    {
+      "key": "rok_uchwalenia",
+      "label": "Rok Uchwalenia",
+      "type": "number"
+    },
+    {
+      "key": "tekst_jednolity",
+      "label": "Tekst Jednolity",
+      "type": "string"
+    },
+    {
+      "key": "zakres",
+      "label": "Zakres",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nazwa": "Kodeks cywilny",
+      "rodzaj_prawa": "materialne",
+      "data_uchwalenia": "23 kwietnia 1964",
+      "rok_uchwalenia": 1964,
+      "tekst_jednolity": "Dz. U. z 2026 r. poz. 795",
+      "zakres": "normuje zagadnienia ogólne prawa cywilnego, własność i inne prawa rzeczowe, zobowiązania oraz spadki"
+    },
+    {
+      "nazwa": "Kodeks karny",
+      "rodzaj_prawa": "materialne",
+      "data_uchwalenia": "6 czerwca 1997",
+      "rok_uchwalenia": 1997,
+      "tekst_jednolity": "Dz. U. z 2026 r. poz. 1342",
+      "zakres": "reguluje zasady obowiązywania ustawy karnej oraz zasady odpowiedzialności (wina, sprawstwo, podżeganie, pomocnictwo, przygotowanie, usiłowanie, katalog kar i środków karnych, kompensacyjnych oraz zabezpieczających, jak również przepisy dotyczące ich stosowania)"
+    },
+    {
+      "nazwa": "Kodeks morski",
+      "rodzaj_prawa": "materialne",
+      "data_uchwalenia": "18 września 2001",
+      "rok_uchwalenia": 2001,
+      "tekst_jednolity": "Dz. U. z 2022 r. poz. 1510",
+      "zakres": "reguluje stosunki prawne związane z żeglugą morską"
+    },
+    {
+      "nazwa": "Kodeks pracy",
+      "rodzaj_prawa": "materialne",
+      "data_uchwalenia": "26 czerwca 1974",
+      "rok_uchwalenia": 1974,
+      "tekst_jednolity": "Dz. U. z 2026 r. poz. 1245",
+      "zakres": "reguluje prawa i obowiązki objęte stosunkiem pracy w odniesieniu do wszystkich pracowników, bez względu na podstawę prawną ich zatrudnienia (w niektórych przypadkach tylko w zakresie nieuregulowanym przez ustawodawstwo szczególne)"
+    },
+    {
+      "nazwa": "Kodeks rodzinny i opiekuńczy",
+      "rodzaj_prawa": "materialne",
+      "data_uchwalenia": "25 lutego 1964",
+      "rok_uchwalenia": 1964,
+      "tekst_jednolity": "Dz. U. z 2026 r. poz. 236",
+      "zakres": "reguluje zagadnienia małżeństwa, pokrewieństwa, powinowactwa, opieki i kurateli"
+    },
+    {
+      "nazwa": "Kodeks spółek handlowych",
+      "rodzaj_prawa": "materialne",
+      "data_uchwalenia": "15 września 2000",
+      "rok_uchwalenia": 2000,
+      "tekst_jednolity": "Dz. U. z 2024 r. poz. 18",
+      "zakres": "zawiera regulacje dotyczące spółek handlowych"
+    },
+    {
+      "nazwa": "Kodeks wykroczeń",
+      "rodzaj_prawa": "materialne",
+      "data_uchwalenia": "20 maja 1971",
+      "rok_uchwalenia": 1971,
+      "tekst_jednolity": "Dz. U. z 2026 r. poz. 1372",
+      "zakres": "reguluje podstawowe zasady odpowiedzialności oraz zasady wymiaru kar i środków karnych za czyny zabronione, niebędące jednak przestępstwami"
+    },
+    {
+      "nazwa": "Kodeks karny wykonawczy",
+      "rodzaj_prawa": "proceduralne",
+      "data_uchwalenia": "6 czerwca 1997",
+      "rok_uchwalenia": 1997,
+      "tekst_jednolity": "Dz. U. z 2026 r. poz. 1307",
+      "zakres": "reguluje zasady i tryb wykonywania kar, środków karnych, środków kompensacyjnych, przepadku, aresztu tymczasowego, środków zabezpieczających"
+    },
+    {
+      "nazwa": "Kodeks postępowania administracyjnego",
+      "rodzaj_prawa": "proceduralne",
+      "data_uchwalenia": "14 czerwca 1960",
+      "rok_uchwalenia": 1960,
+      "tekst_jednolity": "Dz. U. z 2025 r. poz. 1691",
+      "zakres": "reguluje postępowanie przed organami administracyjnymi w związku z wydawaniem decyzji administracyjnych oraz zaświadczeń, jak również rozstrzyganie sporów o właściwość"
+    },
+    {
+      "nazwa": "Kodeks postępowania cywilnego",
+      "rodzaj_prawa": "proceduralne",
+      "data_uchwalenia": "17 listopada 1964",
+      "rok_uchwalenia": 1964,
+      "tekst_jednolity": "Dz. U. z 2026 r. poz. 468",
+      "zakres": "reguluje właściwości sądów oraz tryb postępowania przed nimi w sprawach cywilnych"
+    },
+    {
+      "nazwa": "Kodeks postępowania karnego",
+      "rodzaj_prawa": "proceduralne",
+      "data_uchwalenia": "6 czerwca 1997",
+      "rok_uchwalenia": 1997,
+      "tekst_jednolity": "Dz. U. z 2026 r. poz. 490",
+      "zakres": "reguluje właściwości sądów oraz tryb postępowania przed nimi w sprawach karnych"
+    },
+    {
+      "nazwa": "Kodeks postępowania w sprawach o wykroczenia",
+      "rodzaj_prawa": "proceduralne",
+      "data_uchwalenia": "24 sierpnia 2001",
+      "rok_uchwalenia": 2001,
+      "tekst_jednolity": "Dz. U. z 2026 r. poz. 1336",
+      "zakres": "reguluje tryb postępowania przed sądami w sprawach o wykroczenia"
+    },
+    {
+      "nazwa": "Kodeks karny skarbowy",
+      "rodzaj_prawa": "materialne i proceduralne",
+      "data_uchwalenia": "10 września 1999",
+      "rok_uchwalenia": 1999,
+      "tekst_jednolity": "Dz. U. z 2025 r. poz. 633",
+      "zakres": "obejmuje prawo karne-skarbowe (sprawy o wykroczenia i przestępstwa skarbowe)"
+    },
+    {
+      "nazwa": "Kodeks wyborczy",
+      "rodzaj_prawa": "materialne i proceduralne",
+      "data_uchwalenia": "5 stycznia 2011",
+      "rok_uchwalenia": 2011,
+      "tekst_jednolity": "Dz. U. z 2026 r. poz. 1261",
+      "zakres": "reguluje kwestię przeprowadzania wyborów i warunków ich ważności"
+    }
+  ],
+  "meta": {
+    "title": "Kodeksy obowiązujące w prawie polskim - Free Download",
+    "description": "Lista kodeksów obowiązujących w polskim systemie prawnym: nazwa, rodzaj (prawo materialne, proceduralne lub oba), data uchwalenia ustawy, aktualny tekst jednolity w Dzienniku Ustaw oraz zakres regulacji. Źródło: polska Wikipedia. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kodeksy obowiązujące w prawie polskim | ListBase",
+    "seo_description": "Download Kodeksy obowiązujące w prawie polskim — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Kodeks_(zbiór_praw)"
+    ]
+  }
+}
