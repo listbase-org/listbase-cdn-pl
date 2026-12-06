@@ -1,0 +1,112 @@
+{
+  "id": "pl-wybory-do-parlamentu-europejskiego-2024-wyniki",
+  "name": "Wybory do Parlamentu Europejskiego w Polsce 2024 – wyniki komitetów",
+  "title": "Wybory do Parlamentu Europejskiego w Polsce 2024 – wyniki komitetów",
+  "description": "Ogólnokrajowe wyniki wyborów do Parlamentu Europejskiego w Polsce z 9 czerwca 2024 r.: liczba i odsetek głosów oraz liczba mandatów zdobytych przez poszczególne komitety wyborcze (frekwencja 40,65%). Źródło: polska Wikipedia (na podstawie danych PKW).",
+  "category": "politics",
+  "source": "https://pl.wikipedia.org/wiki/Wybory_do_Parlamentu_Europejskiego_w_Polsce_w_2024_roku",
+  "source_url": "https://pl.wikipedia.org/wiki/Wybory_do_Parlamentu_Europejskiego_w_Polsce_w_2024_roku",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "komitet_wyborczy",
+      "label": "Komitet Wyborczy",
+      "type": "string"
+    },
+    {
+      "key": "liczba_glosow",
+      "label": "Liczba Glosow",
+      "type": "number"
+    },
+    {
+      "key": "procent_glosow",
+      "label": "Procent Glosow",
+      "type": "number"
+    },
+    {
+      "key": "mandaty",
+      "label": "Mandaty",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "komitet_wyborczy": "KKW Koalicja Obywatelska",
+      "liczba_glosow": 4359443,
+      "procent_glosow": 37.06,
+      "mandaty": 21
+    },
+    {
+      "komitet_wyborczy": "Prawo i Sprawiedliwość",
+      "liczba_glosow": 4253169,
+      "procent_glosow": 36.16,
+      "mandaty": 20
+    },
+    {
+      "komitet_wyborczy": "Konfederacja Wolność i Niepodległość",
+      "liczba_glosow": 1420287,
+      "procent_glosow": 12.08,
+      "mandaty": 6
+    },
+    {
+      "komitet_wyborczy": "KKW Trzecia Droga Polska 2050 Szymona Hołowni – Polskie Stronnictwo Ludowe",
+      "liczba_glosow": 813238,
+      "procent_glosow": 6.91,
+      "mandaty": 3
+    },
+    {
+      "komitet_wyborczy": "KKW Lewica",
+      "liczba_glosow": 741071,
+      "procent_glosow": 6.3,
+      "mandaty": 3
+    },
+    {
+      "komitet_wyborczy": "KWW Bezpartyjni Samorządowcy – Normalna Polska w Normalnej Europie",
+      "liczba_glosow": 108926,
+      "procent_glosow": 0.93,
+      "mandaty": 0
+    },
+    {
+      "komitet_wyborczy": "PolEXIT",
+      "liczba_glosow": 29195,
+      "procent_glosow": 0.25,
+      "mandaty": 0
+    },
+    {
+      "komitet_wyborczy": "Normalny Kraj",
+      "liczba_glosow": 20308,
+      "procent_glosow": 0.17,
+      "mandaty": 0
+    },
+    {
+      "komitet_wyborczy": "Polska Liberalna Strajk Przedsiębiorców",
+      "liczba_glosow": 9453,
+      "procent_glosow": 0.08,
+      "mandaty": 0
+    },
+    {
+      "komitet_wyborczy": "Ruch Naprawy Polski",
+      "liczba_glosow": 4737,
+      "procent_glosow": 0.04,
+      "mandaty": 0
+    },
+    {
+      "komitet_wyborczy": "KWW Głos Silnej Polski",
+      "liczba_glosow": 2167,
+      "procent_glosow": 0.02,
+      "mandaty": 0
+    }
+  ],
+  "meta": {
+    "title": "Wybory do Parlamentu Europejskiego w Polsce 2024 – wyniki komitetów - Free Download",
+    "description": "Ogólnokrajowe wyniki wyborów do Parlamentu Europejskiego w Polsce z 9 czerwca 2024 r.: liczba i odsetek głosów oraz liczba mandatów zdobytych przez poszczególne komitety wyborcze (frekwencja 40,65%). Źródło: polska Wikipedia (na podstawie danych PKW). Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Wybory do Parlamentu Europejskiego w Polsce 2024 – wyniki komitetów | ListBase",
+    "seo_description": "Download Wybory do Parlamentu Europejskiego w Polsce 2024 – wyniki komitetów — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Wybory_do_Parlamentu_Europejskiego_w_Polsce_w_2024_roku"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-06T02:33:27.932Z",
-  "total_datasets": 614,
-  "total_records": 1098525,
+  "generated": "2026-12-06T02:33:36.353Z",
+  "total_datasets": 615,
+  "total_records": 1098536,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "reference",
@@ -6067,6 +6067,31 @@
         "xlsx": {
           "name": "pl-prezydenci_PL.xlsx",
           "size": 9461
+        }
+      }
+    },
+    {
+      "id": "pl-wybory-do-parlamentu-europejskiego-2024-wyniki",
+      "name": "Wybory do Parlamentu Europejskiego w Polsce 2024 – wyniki komitetów",
+      "category": "politics",
+      "record_count": 11,
+      "columns": [
+        "komitet_wyborczy",
+        "liczba_glosow",
+        "procent_glosow",
+        "mandaty"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Wybory_do_Parlamentu_Europejskiego_w_Polsce_w_2024_roku",
+      "updated": "2026-12",
+      "size": 3887,
+      "files": {
+        "csv": {
+          "name": "pl-wybory-do-parlamentu-europejskiego-2024-wyniki_PL.csv",
+          "size": 664
+        },
+        "xlsx": {
+          "name": "pl-wybory-do-parlamentu-europejskiego-2024-wyniki_PL.xlsx",
+          "size": 7269
         }
       }
     },
