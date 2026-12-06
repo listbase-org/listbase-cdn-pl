@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-05T02:29:30.088Z",
-  "total_datasets": 612,
-  "total_records": 1098432,
+  "generated": "2026-12-06T02:33:19.458Z",
+  "total_datasets": 613,
+  "total_records": 1098511,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -14628,6 +14628,31 @@
         "xlsx": {
           "name": "pl-czarne-trasy-narciarskie_PL.xlsx",
           "size": 8787
+        }
+      }
+    },
+    {
+      "id": "pl-druzynowe-mistrzostwa-polski-na-zuzlu-medalisci",
+      "name": "Drużynowe mistrzostwa Polski na żużlu – medaliści (1948–2026)",
+      "category": "sports",
+      "record_count": 79,
+      "columns": [
+        "sezon",
+        "zloty_medal",
+        "srebrny_medal",
+        "brazowy_medal"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Drużynowe_mistrzostwa_Polski_na_żużlu",
+      "updated": "2026-12",
+      "size": 14709,
+      "files": {
+        "csv": {
+          "name": "pl-druzynowe-mistrzostwa-polski-na-zuzlu-medalisci_PL.csv",
+          "size": 5259
+        },
+        "xlsx": {
+          "name": "pl-druzynowe-mistrzostwa-polski-na-zuzlu-medalisci_PL.xlsx",
+          "size": 8741
         }
       }
     },

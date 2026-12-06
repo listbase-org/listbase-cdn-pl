@@ -1,0 +1,520 @@
+{
+  "id": "pl-druzynowe-mistrzostwa-polski-na-zuzlu-medalisci",
+  "name": "Drużynowe mistrzostwa Polski na żużlu – medaliści (1948–2026)",
+  "title": "Drużynowe mistrzostwa Polski na żużlu – medaliści (1948–2026)",
+  "description": "Kluby, które zdobyły złoty, srebrny i brązowy medal drużynowych mistrzostw Polski na żużlu w kolejnych sezonach od 1948 roku. Źródło: polska Wikipedia.",
+  "category": "sports",
+  "source": "https://pl.wikipedia.org/wiki/Drużynowe_mistrzostwa_Polski_na_żużlu",
+  "source_url": "https://pl.wikipedia.org/wiki/Drużynowe_mistrzostwa_Polski_na_żużlu",
+  "updated": "2026-12",
+  "record_count": 79,
+  "columns": [
+    {
+      "key": "sezon",
+      "label": "Sezon",
+      "type": "number"
+    },
+    {
+      "key": "zloty_medal",
+      "label": "Zloty Medal",
+      "type": "string"
+    },
+    {
+      "key": "srebrny_medal",
+      "label": "Srebrny Medal",
+      "type": "string"
+    },
+    {
+      "key": "brazowy_medal",
+      "label": "Brazowy Medal",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sezon": 1948,
+      "zloty_medal": "PKM Warszawa",
+      "srebrny_medal": "LKM Leszno",
+      "brazowy_medal": "Olimpia Grudziądz"
+    },
+    {
+      "sezon": 1949,
+      "zloty_medal": "LKM-Unia Leszno",
+      "srebrny_medal": "KM-Stal Ostrów Wielkopolski",
+      "brazowy_medal": "Skra-Związkowiec Warszawa"
+    },
+    {
+      "sezon": 1950,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "Budowlani Rybnik",
+      "brazowy_medal": "Stal Ostrów Wielkopolski"
+    },
+    {
+      "sezon": 1951,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "Gwardia Bydgoszcz",
+      "brazowy_medal": "Górnik Rybnik"
+    },
+    {
+      "sezon": 1952,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "CWKS Wrocław",
+      "brazowy_medal": "Spójnia Wrocław"
+    },
+    {
+      "sezon": 1953,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "Gwardia Bydgoszcz",
+      "brazowy_medal": "Spójnia Wrocław"
+    },
+    {
+      "sezon": 1954,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "Spójnia Wrocław",
+      "brazowy_medal": "KKS Kolejarz Rawicz"
+    },
+    {
+      "sezon": 1955,
+      "zloty_medal": "Gwardia Bydgoszcz",
+      "srebrny_medal": "KKS Kolejarz Rawicz",
+      "brazowy_medal": "Sparta Wrocław"
+    },
+    {
+      "sezon": 1956,
+      "zloty_medal": "Górnik Rybnik",
+      "srebrny_medal": "Ślęza Wrocław",
+      "brazowy_medal": "Gwardia Bydgoszcz"
+    },
+    {
+      "sezon": 1957,
+      "zloty_medal": "Górnik Rybnik",
+      "srebrny_medal": "Sparta Wrocław",
+      "brazowy_medal": "Polonia Bydgoszcz"
+    },
+    {
+      "sezon": 1958,
+      "zloty_medal": "Górnik Rybnik",
+      "srebrny_medal": "Sparta Wrocław",
+      "brazowy_medal": "Unia Leszno"
+    },
+    {
+      "sezon": 1959,
+      "zloty_medal": "Włókniarz Częstochowa",
+      "srebrny_medal": "Górnik Rybnik",
+      "brazowy_medal": "Legia Warszawa"
+    },
+    {
+      "sezon": 1960,
+      "zloty_medal": "ZKS Stal Rzeszów",
+      "srebrny_medal": "Legia Gdańsk",
+      "brazowy_medal": "Polonia Bydgoszcz"
+    },
+    {
+      "sezon": 1961,
+      "zloty_medal": "ZKS Stal Rzeszów",
+      "srebrny_medal": "Górnik Rybnik",
+      "brazowy_medal": "Polonia Bydgoszcz"
+    },
+    {
+      "sezon": 1962,
+      "zloty_medal": "Górnik Rybnik",
+      "srebrny_medal": "ZKS Stal Rzeszów",
+      "brazowy_medal": "Unia Leszno"
+    },
+    {
+      "sezon": 1963,
+      "zloty_medal": "Górnik Rybnik",
+      "srebrny_medal": "ZKS Stal Rzeszów",
+      "brazowy_medal": "Sparta Wrocław"
+    },
+    {
+      "sezon": 1964,
+      "zloty_medal": "Górnik Rybnik",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "Polonia Bydgoszcz"
+    },
+    {
+      "sezon": 1965,
+      "zloty_medal": "KS ROW Rybnik",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "GKS Wybrzeże Gdańsk"
+    },
+    {
+      "sezon": 1966,
+      "zloty_medal": "KS ROW Rybnik",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "ZKS Stal Rzeszów"
+    },
+    {
+      "sezon": 1967,
+      "zloty_medal": "KS ROW Rybnik",
+      "srebrny_medal": "GKS Wybrzeże Gdańsk",
+      "brazowy_medal": "Sparta Wrocław"
+    },
+    {
+      "sezon": 1968,
+      "zloty_medal": "KS ROW Rybnik",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "Sparta Wrocław"
+    },
+    {
+      "sezon": 1969,
+      "zloty_medal": "Stal Gorzów Wielkopolski",
+      "srebrny_medal": "KS Śląsk Świętochłowice",
+      "brazowy_medal": "KS ROW Rybnik"
+    },
+    {
+      "sezon": 1970,
+      "zloty_medal": "KS ROW Rybnik",
+      "srebrny_medal": "KS Śląsk Świętochłowice",
+      "brazowy_medal": "KS Kolejarz Opole"
+    },
+    {
+      "sezon": 1971,
+      "zloty_medal": "Polonia Bydgoszcz",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "KS ROW Rybnik"
+    },
+    {
+      "sezon": 1972,
+      "zloty_medal": "KS ROW Rybnik",
+      "srebrny_medal": "Polonia Bydgoszcz",
+      "brazowy_medal": "KS Śląsk Świętochłowice"
+    },
+    {
+      "sezon": 1973,
+      "zloty_medal": "Stal Gorzów Wielkopolski",
+      "srebrny_medal": "KS Śląsk Świętochłowice",
+      "brazowy_medal": "Falubaz Zielona Góra"
+    },
+    {
+      "sezon": 1974,
+      "zloty_medal": "Włókniarz Częstochowa",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "KS ROW Rybnik"
+    },
+    {
+      "sezon": 1975,
+      "zloty_medal": "Stal Gorzów Wielkopolski",
+      "srebrny_medal": "Włókniarz Częstochowa",
+      "brazowy_medal": "Unia Leszno"
+    },
+    {
+      "sezon": 1976,
+      "zloty_medal": "Stal Gorzów Wielkopolski",
+      "srebrny_medal": "Włókniarz Częstochowa",
+      "brazowy_medal": "Unia Leszno"
+    },
+    {
+      "sezon": 1977,
+      "zloty_medal": "Stal Gorzów Wielkopolski",
+      "srebrny_medal": "Unia Leszno",
+      "brazowy_medal": "Włókniarz Częstochowa"
+    },
+    {
+      "sezon": 1978,
+      "zloty_medal": "Stal Gorzów Wielkopolski",
+      "srebrny_medal": "GKS Wybrzeże Gdańsk",
+      "brazowy_medal": "Włókniarz Częstochowa"
+    },
+    {
+      "sezon": 1979,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "Falubaz Zielona Góra"
+    },
+    {
+      "sezon": 1980,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "KS ROW Rybnik",
+      "brazowy_medal": "SKS Start Gniezno"
+    },
+    {
+      "sezon": 1981,
+      "zloty_medal": "Falubaz Zielona Góra",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "Unia Leszno"
+    },
+    {
+      "sezon": 1982,
+      "zloty_medal": "Falubaz Zielona Góra",
+      "srebrny_medal": "Unia Leszno",
+      "brazowy_medal": "Stal Gorzów Wielkopolski"
+    },
+    {
+      "sezon": 1983,
+      "zloty_medal": "Stal Gorzów Wielkopolski",
+      "srebrny_medal": "Unia Leszno",
+      "brazowy_medal": "Apator Toruń"
+    },
+    {
+      "sezon": 1984,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "Falubaz Zielona Góra"
+    },
+    {
+      "sezon": 1985,
+      "zloty_medal": "Falubaz Zielona Góra",
+      "srebrny_medal": "GKS Wybrzeże Gdańsk",
+      "brazowy_medal": "Unia Leszno"
+    },
+    {
+      "sezon": 1986,
+      "zloty_medal": "Apator Toruń",
+      "srebrny_medal": "Polonia Bydgoszcz",
+      "brazowy_medal": "Unia Leszno"
+    },
+    {
+      "sezon": 1987,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "Polonia Bydgoszcz",
+      "brazowy_medal": "Stal Gorzów Wielkopolski"
+    },
+    {
+      "sezon": 1988,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "KS ROW Rybnik",
+      "brazowy_medal": "Polonia Bydgoszcz"
+    },
+    {
+      "sezon": 1989,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "Falubaz Zielona Góra",
+      "brazowy_medal": "KS ROW Rybnik"
+    },
+    {
+      "sezon": 1990,
+      "zloty_medal": "Apator Toruń",
+      "srebrny_medal": "KS ROW Rybnik",
+      "brazowy_medal": "Polonia Bydgoszcz"
+    },
+    {
+      "sezon": 1991,
+      "zloty_medal": "Morawski Zielona Góra",
+      "srebrny_medal": "RKS Motor Lublin",
+      "brazowy_medal": "Apator Toruń"
+    },
+    {
+      "sezon": 1992,
+      "zloty_medal": "Polonia Bydgoszcz",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "Apator Toruń"
+    },
+    {
+      "sezon": 1993,
+      "zloty_medal": "WTS Wrocław",
+      "srebrny_medal": "Polonia Bydgoszcz",
+      "brazowy_medal": "Apator Toruń"
+    },
+    {
+      "sezon": 1994,
+      "zloty_medal": "WTS Wrocław",
+      "srebrny_medal": "Unia Tarnów",
+      "brazowy_medal": "Apator Toruń"
+    },
+    {
+      "sezon": 1995,
+      "zloty_medal": "WTS Wrocław",
+      "srebrny_medal": "Apator Toruń",
+      "brazowy_medal": "Polonia Bydgoszcz"
+    },
+    {
+      "sezon": 1996,
+      "zloty_medal": "Włókniarz Częstochowa",
+      "srebrny_medal": "Apator Toruń",
+      "brazowy_medal": "TS Polonia Piła"
+    },
+    {
+      "sezon": 1997,
+      "zloty_medal": "Polonia Bydgoszcz",
+      "srebrny_medal": "Pergo Gorzów Wielkopolski",
+      "brazowy_medal": "TS Polonia Piła"
+    },
+    {
+      "sezon": 1998,
+      "zloty_medal": "Polonia Bydgoszcz",
+      "srebrny_medal": "TS Polonia Piła",
+      "brazowy_medal": "ZKS Stal Rzeszów"
+    },
+    {
+      "sezon": 1999,
+      "zloty_medal": "TS Polonia Piła",
+      "srebrny_medal": "WTS Wrocław",
+      "brazowy_medal": "GKS Wybrzeże Gdańsk"
+    },
+    {
+      "sezon": 2000,
+      "zloty_medal": "Polonia Bydgoszcz",
+      "srebrny_medal": "TS Polonia Piła",
+      "brazowy_medal": "Pergo Gorzów Wielkopolski"
+    },
+    {
+      "sezon": 2001,
+      "zloty_medal": "Apator Toruń",
+      "srebrny_medal": "WTS Wrocław",
+      "brazowy_medal": "Polonia Bydgoszcz"
+    },
+    {
+      "sezon": 2002,
+      "zloty_medal": "Polonia Bydgoszcz",
+      "srebrny_medal": "Unia Leszno",
+      "brazowy_medal": "WTS Wrocław"
+    },
+    {
+      "sezon": 2003,
+      "zloty_medal": "Włókniarz Częstochowa",
+      "srebrny_medal": "Apator Toruń",
+      "brazowy_medal": "Polonia Bydgoszcz"
+    },
+    {
+      "sezon": 2004,
+      "zloty_medal": "Unia Tarnów",
+      "srebrny_medal": "WTS Wrocław",
+      "brazowy_medal": "Włókniarz Częstochowa"
+    },
+    {
+      "sezon": 2005,
+      "zloty_medal": "Unia Tarnów",
+      "srebrny_medal": "Polonia Bydgoszcz",
+      "brazowy_medal": "Włókniarz Częstochowa"
+    },
+    {
+      "sezon": 2006,
+      "zloty_medal": "WTS Wrocław",
+      "srebrny_medal": "Włókniarz Częstochowa",
+      "brazowy_medal": "Polonia Bydgoszcz"
+    },
+    {
+      "sezon": 2007,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "Unibax Toruń",
+      "brazowy_medal": "WTS Wrocław"
+    },
+    {
+      "sezon": 2008,
+      "zloty_medal": "Unibax Toruń",
+      "srebrny_medal": "Unia Leszno",
+      "brazowy_medal": "ZKŻ Zielona Góra"
+    },
+    {
+      "sezon": 2009,
+      "zloty_medal": "ZKŻ Zielona Góra",
+      "srebrny_medal": "Unibax Toruń",
+      "brazowy_medal": "Włókniarz Częstochowa"
+    },
+    {
+      "sezon": 2010,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "ZKŻ Zielona Góra",
+      "brazowy_medal": "Unibax Toruń"
+    },
+    {
+      "sezon": 2011,
+      "zloty_medal": "ZKŻ Zielona Góra",
+      "srebrny_medal": "Unia Leszno",
+      "brazowy_medal": "Stal Gorzów Wielkopolski"
+    },
+    {
+      "sezon": 2012,
+      "zloty_medal": "Unia Tarnów",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "Unibax Toruń"
+    },
+    {
+      "sezon": 2013,
+      "zloty_medal": "ZKŻ Zielona Góra",
+      "srebrny_medal": "Unibax Toruń",
+      "brazowy_medal": "Unia Tarnów"
+    },
+    {
+      "sezon": 2014,
+      "zloty_medal": "Stal Gorzów Wielkopolski",
+      "srebrny_medal": "Unia Leszno",
+      "brazowy_medal": "Unia Tarnów"
+    },
+    {
+      "sezon": 2015,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "WTS Wrocław",
+      "brazowy_medal": "Unia Tarnów"
+    },
+    {
+      "sezon": 2016,
+      "zloty_medal": "Stal Gorzów Wielkopolski",
+      "srebrny_medal": "KS Toruń",
+      "brazowy_medal": "ZKŻ Zielona Góra"
+    },
+    {
+      "sezon": 2017,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "WTS Wrocław",
+      "brazowy_medal": "Stal Gorzów Wielkopolski"
+    },
+    {
+      "sezon": 2018,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "WTS Wrocław"
+    },
+    {
+      "sezon": 2019,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "WTS Wrocław",
+      "brazowy_medal": "Włókniarz Częstochowa"
+    },
+    {
+      "sezon": 2020,
+      "zloty_medal": "Unia Leszno",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "WTS Wrocław"
+    },
+    {
+      "sezon": 2021,
+      "zloty_medal": "WTS Wrocław",
+      "srebrny_medal": "Speedway Lublin",
+      "brazowy_medal": "Stal Gorzów Wielkopolski"
+    },
+    {
+      "sezon": 2022,
+      "zloty_medal": "Speedway Lublin",
+      "srebrny_medal": "Stal Gorzów Wielkopolski",
+      "brazowy_medal": "Włókniarz Częstochowa"
+    },
+    {
+      "sezon": 2023,
+      "zloty_medal": "Speedway Lublin",
+      "srebrny_medal": "WTS Wrocław",
+      "brazowy_medal": "KS Toruń"
+    },
+    {
+      "sezon": 2024,
+      "zloty_medal": "Speedway Lublin",
+      "srebrny_medal": "WTS Wrocław",
+      "brazowy_medal": "KS Toruń"
+    },
+    {
+      "sezon": 2025,
+      "zloty_medal": "KS Toruń",
+      "srebrny_medal": "Speedway Lublin",
+      "brazowy_medal": "WTS Wrocław"
+    },
+    {
+      "sezon": 2026,
+      "zloty_medal": "KS Toruń",
+      "srebrny_medal": "WTS Wrocław",
+      "brazowy_medal": "Speedway Lublin"
+    }
+  ],
+  "meta": {
+    "title": "Drużynowe mistrzostwa Polski na żużlu – medaliści (1948–2026) - Free Download",
+    "description": "Kluby, które zdobyły złoty, srebrny i brązowy medal drużynowych mistrzostw Polski na żużlu w kolejnych sezonach od 1948 roku. Źródło: polska Wikipedia. Contains 79 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Drużynowe mistrzostwa Polski na żużlu – medaliści (1948–2026) | ListBase",
+    "seo_description": "Download Drużynowe mistrzostwa Polski na żużlu – medaliści (1948–2026) — 79 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 79 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Drużynowe_mistrzostwa_Polski_na_żużlu"
+    ]
+  }
+}
