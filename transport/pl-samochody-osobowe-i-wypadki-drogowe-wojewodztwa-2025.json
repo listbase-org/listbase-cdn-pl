@@ -1,0 +1,163 @@
+{
+  "id": "pl-samochody-osobowe-i-wypadki-drogowe-wojewodztwa-2025",
+  "name": "Samochody osobowe na 1000 ludności i wypadki drogowe według województw (2025)",
+  "title": "Samochody osobowe na 1000 ludności i wypadki drogowe według województw (2025)",
+  "description": "Liczba zarejestrowanych samochodów osobowych na 1000 ludności w 2025 r. oraz liczba wypadków drogowych na 100 tys. ludności w latach 2015, 2020 i 2025 w poszczególnych województwach. Źródło: GUS, Bank Danych Lokalnych.",
+  "category": "transport",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "samochody_osobowe_na_1000_ludnosci_2025",
+      "label": "Samochody Osobowe Na 1000 Ludnosci 2025",
+      "type": "number"
+    },
+    {
+      "key": "wypadki_drogowe_na_100_tys_ludnosci_2025",
+      "label": "Wypadki Drogowe Na 100 Tys Ludnosci 2025",
+      "type": "number"
+    },
+    {
+      "key": "wypadki_drogowe_na_100_tys_ludnosci_2020",
+      "label": "Wypadki Drogowe Na 100 Tys Ludnosci 2020",
+      "type": "number"
+    },
+    {
+      "key": "wypadki_drogowe_na_100_tys_ludnosci_2015",
+      "label": "Wypadki Drogowe Na 100 Tys Ludnosci 2015",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "wojewodztwo": "dolnośląskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 663.7,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 68.6,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 54.1,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 78.5
+    },
+    {
+      "wojewodztwo": "kujawsko-pomorskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 632.6,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 40.4,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 40.6,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 48.3
+    },
+    {
+      "wojewodztwo": "lubelskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 668.3,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 41.1,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 45.1,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 58.4
+    },
+    {
+      "wojewodztwo": "lubuskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 713.3,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 44.8,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 60.9,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 62.7
+    },
+    {
+      "wojewodztwo": "łódzkie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 665.6,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 89.9,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 100.4,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 159.8
+    },
+    {
+      "wojewodztwo": "małopolskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 606.8,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 70.7,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 65.9,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 113.9
+    },
+    {
+      "wojewodztwo": "mazowieckie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 719.8,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 53.1,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 53.6,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 75
+    },
+    {
+      "wojewodztwo": "opolskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 662.8,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 51.6,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 50.8,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 71.1
+    },
+    {
+      "wojewodztwo": "podkarpackie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 617.7,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 46.5,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 55.5,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 80.1
+    },
+    {
+      "wojewodztwo": "podlaskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 588,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 31.3,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 37.1,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 58
+    },
+    {
+      "wojewodztwo": "pomorskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 622.9,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 64.6,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 78.4,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 116.1
+    },
+    {
+      "wojewodztwo": "śląskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 621,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 40.3,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 53.8,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 82.8
+    },
+    {
+      "wojewodztwo": "świętokrzyskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 621.9,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 53.5,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 69,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 107.4
+    },
+    {
+      "wojewodztwo": "warmińsko-mazurskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 608.3,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 56.8,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 74.8,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 106.4
+    },
+    {
+      "wojewodztwo": "wielkopolskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 698.3,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 65,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 80.4,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 63.2
+    },
+    {
+      "wojewodztwo": "zachodniopomorskie",
+      "samochody_osobowe_na_1000_ludnosci_2025": 617.5,
+      "wypadki_drogowe_na_100_tys_ludnosci_2025": 49.3,
+      "wypadki_drogowe_na_100_tys_ludnosci_2020": 55.6,
+      "wypadki_drogowe_na_100_tys_ludnosci_2015": 75.7
+    }
+  ],
+  "meta": {
+    "title": "Samochody osobowe na 1000 ludności i wypadki drogowe według województw (2025) - Free Download",
+    "description": "Liczba zarejestrowanych samochodów osobowych na 1000 ludności w 2025 r. oraz liczba wypadków drogowych na 100 tys. ludności w latach 2015, 2020 i 2025 w poszczególnych województwach. Źródło: GUS, Bank Danych Lokalnych. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Samochody osobowe na 1000 ludności i wypadki drogowe według województw (2025) | ListBase",
+    "seo_description": "Download Samochody osobowe na 1000 ludności i wypadki drogowe według województw (2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-07T02:31:59.420Z",
-  "total_datasets": 616,
-  "total_records": 1098552,
+  "generated": "2026-12-07T02:32:07.891Z",
+  "total_datasets": 617,
+  "total_records": 1098568,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "units",
@@ -16300,6 +16300,32 @@
         "xlsx": {
           "name": "pl-porty-i-przystanie-morskie_PL.xlsx",
           "size": 10679
+        }
+      }
+    },
+    {
+      "id": "pl-samochody-osobowe-i-wypadki-drogowe-wojewodztwa-2025",
+      "name": "Samochody osobowe na 1000 ludności i wypadki drogowe według województw (2025)",
+      "category": "transport",
+      "record_count": 16,
+      "columns": [
+        "wojewodztwo",
+        "samochody_osobowe_na_1000_ludnosci_2025",
+        "wypadki_drogowe_na_100_tys_ludnosci_2025",
+        "wypadki_drogowe_na_100_tys_ludnosci_2020",
+        "wypadki_drogowe_na_100_tys_ludnosci_2015"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+      "updated": "2026-12",
+      "size": 6738,
+      "files": {
+        "csv": {
+          "name": "pl-samochody-osobowe-i-wypadki-drogowe-wojewodztwa-2025_PL.csv",
+          "size": 888
+        },
+        "xlsx": {
+          "name": "pl-samochody-osobowe-i-wypadki-drogowe-wojewodztwa-2025_PL.xlsx",
+          "size": 7393
         }
       }
     },
