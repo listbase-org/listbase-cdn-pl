@@ -1,0 +1,163 @@
+{
+  "id": "pl-pomoc-spoleczna-i-obciazenie-demograficzne-wojewodztwa-2025",
+  "name": "Beneficjenci pomocy społecznej i obciążenie demograficzne według województw (2015 i 2025)",
+  "title": "Beneficjenci pomocy społecznej i obciążenie demograficzne według województw (2015 i 2025)",
+  "description": "Liczba beneficjentów środowiskowej pomocy społecznej na 10 tys. ludności oraz wskaźnik obciążenia demograficznego (ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym) w województwach w latach 2015 i 2025. Źródło: GUS, Bank Danych Lokalnych.",
+  "category": "society",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "beneficjenci_pomocy_spolecznej_na_10_tys_2025",
+      "label": "Beneficjenci Pomocy Spolecznej Na 10 Tys 2025",
+      "type": "number"
+    },
+    {
+      "key": "beneficjenci_pomocy_spolecznej_na_10_tys_2015",
+      "label": "Beneficjenci Pomocy Spolecznej Na 10 Tys 2015",
+      "type": "number"
+    },
+    {
+      "key": "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025",
+      "label": "Ludnosc Nieprodukcyjna Na 100 Produkcyjnych 2025",
+      "type": "number"
+    },
+    {
+      "key": "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015",
+      "label": "Ludnosc Nieprodukcyjna Na 100 Produkcyjnych 2015",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "wojewodztwo": "dolnośląskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 232,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 520,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 71.4,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 59.3
+    },
+    {
+      "wojewodztwo": "kujawsko-pomorskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 462,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 966,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 72.2,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 59.4
+    },
+    {
+      "wojewodztwo": "lubelskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 340,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 858,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 73.9,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 61.1
+    },
+    {
+      "wojewodztwo": "lubuskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 365,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 814,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 72.3,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 58.4
+    },
+    {
+      "wojewodztwo": "łódzkie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 315,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 704,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 76.2,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 62.9
+    },
+    {
+      "wojewodztwo": "małopolskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 264,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 611,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 69.1,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 60.1
+    },
+    {
+      "wojewodztwo": "mazowieckie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 255,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 604,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 70.5,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 62.9
+    },
+    {
+      "wojewodztwo": "opolskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 274,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 561,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 71.4,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 56.7
+    },
+    {
+      "wojewodztwo": "podkarpackie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 394,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 976,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 70.3,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 58.1
+    },
+    {
+      "wojewodztwo": "podlaskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 424,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 898,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 72.9,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 58.4
+    },
+    {
+      "wojewodztwo": "pomorskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 338,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 739,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 70.1,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 60.7
+    },
+    {
+      "wojewodztwo": "śląskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 222,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 485,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 73.9,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 59.9
+    },
+    {
+      "wojewodztwo": "świętokrzyskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 420,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 946,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 76.1,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 61
+    },
+    {
+      "wojewodztwo": "warmińsko-mazurskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 541,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 1188,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 71.3,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 56.9
+    },
+    {
+      "wojewodztwo": "wielkopolskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 312,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 635,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 70.4,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 59.7
+    },
+    {
+      "wojewodztwo": "zachodniopomorskie",
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2025": 331,
+      "beneficjenci_pomocy_spolecznej_na_10_tys_2015": 766,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025": 72.8,
+      "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015": 58.4
+    }
+  ],
+  "meta": {
+    "title": "Beneficjenci pomocy społecznej i obciążenie demograficzne według województw (2015 i 2025) - Free Download",
+    "description": "Liczba beneficjentów środowiskowej pomocy społecznej na 10 tys. ludności oraz wskaźnik obciążenia demograficznego (ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym) w województwach w latach 2015 i 2025. Źródło: GUS, Bank Danych Lokalnych. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Beneficjenci pomocy społecznej i obciążenie demograficzne według województw (2015 i 2025) | ListBase",
+    "seo_description": "Download Beneficjenci pomocy społecznej i obciążenie demograficzne według województw (2015 i 2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat"
+    ]
+  }
+}

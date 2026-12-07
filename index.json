@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-06T02:33:36.353Z",
-  "total_datasets": 615,
-  "total_records": 1098536,
+  "generated": "2026-12-07T02:31:59.420Z",
+  "total_datasets": 616,
+  "total_records": 1098552,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -14508,6 +14508,32 @@
         "xlsx": {
           "name": "pl-najstarsi-ludzie_PL.xlsx",
           "size": 11200
+        }
+      }
+    },
+    {
+      "id": "pl-pomoc-spoleczna-i-obciazenie-demograficzne-wojewodztwa-2025",
+      "name": "Beneficjenci pomocy społecznej i obciążenie demograficzne według województw (2015 i 2025)",
+      "category": "society",
+      "record_count": 16,
+      "columns": [
+        "wojewodztwo",
+        "beneficjenci_pomocy_spolecznej_na_10_tys_2025",
+        "beneficjenci_pomocy_spolecznej_na_10_tys_2015",
+        "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2025",
+        "ludnosc_nieprodukcyjna_na_100_produkcyjnych_2015"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+      "updated": "2026-12",
+      "size": 7338,
+      "files": {
+        "csv": {
+          "name": "pl-pomoc-spoleczna-i-obciazenie-demograficzne-wojewodztwa-2025_PL.csv",
+          "size": 872
+        },
+        "xlsx": {
+          "name": "pl-pomoc-spoleczna-i-obciazenie-demograficzne-wojewodztwa-2025_PL.xlsx",
+          "size": 7398
         }
       }
     },
