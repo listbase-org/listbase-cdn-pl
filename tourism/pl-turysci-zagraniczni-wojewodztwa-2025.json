@@ -1,0 +1,163 @@
+{
+  "id": "pl-turysci-zagraniczni-wojewodztwa-2025",
+  "name": "Turyści zagraniczni w obiektach noclegowych według województw (2015–2025)",
+  "title": "Turyści zagraniczni w obiektach noclegowych według województw (2015–2025)",
+  "description": "Liczba turystów zagranicznych (nierezydentów) korzystających z turystycznych obiektów noclegowych w poszczególnych województwach w latach 2015, 2024 i 2025 oraz liczba miejsc noclegowych (stan w lipcu 2025). Źródło: GUS, Bank Danych Lokalnych.",
+  "category": "tourism",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "turysci_zagraniczni_2025",
+      "label": "Turysci Zagraniczni 2025",
+      "type": "number"
+    },
+    {
+      "key": "turysci_zagraniczni_2024",
+      "label": "Turysci Zagraniczni 2024",
+      "type": "number"
+    },
+    {
+      "key": "turysci_zagraniczni_2015",
+      "label": "Turysci Zagraniczni 2015",
+      "type": "number"
+    },
+    {
+      "key": "miejsca_noclegowe_lipiec_2025",
+      "label": "Miejsca Noclegowe Lipiec 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "wojewodztwo": "małopolskie",
+      "turysci_zagraniczni_2025": 2249048,
+      "turysci_zagraniczni_2024": 2038071,
+      "turysci_zagraniczni_2015": 1218093,
+      "miejsca_noclegowe_lipiec_2025": 113475
+    },
+    {
+      "wojewodztwo": "mazowieckie",
+      "turysci_zagraniczni_2025": 2181096,
+      "turysci_zagraniczni_2024": 1863813,
+      "turysci_zagraniczni_2015": 1258234,
+      "miejsca_noclegowe_lipiec_2025": 79779
+    },
+    {
+      "wojewodztwo": "dolnośląskie",
+      "turysci_zagraniczni_2025": 964256,
+      "turysci_zagraniczni_2024": 792886,
+      "turysci_zagraniczni_2015": 500637,
+      "miejsca_noclegowe_lipiec_2025": 90291
+    },
+    {
+      "wojewodztwo": "zachodniopomorskie",
+      "turysci_zagraniczni_2025": 899753,
+      "turysci_zagraniczni_2024": 868594,
+      "turysci_zagraniczni_2015": 577099,
+      "miejsca_noclegowe_lipiec_2025": 159410
+    },
+    {
+      "wojewodztwo": "pomorskie",
+      "turysci_zagraniczni_2025": 800906,
+      "turysci_zagraniczni_2024": 681991,
+      "turysci_zagraniczni_2015": 451860,
+      "miejsca_noclegowe_lipiec_2025": 121085
+    },
+    {
+      "wojewodztwo": "śląskie",
+      "turysci_zagraniczni_2025": 402900,
+      "turysci_zagraniczni_2024": 372920,
+      "turysci_zagraniczni_2015": 328606,
+      "miejsca_noclegowe_lipiec_2025": 49828
+    },
+    {
+      "wojewodztwo": "wielkopolskie",
+      "turysci_zagraniczni_2025": 317126,
+      "turysci_zagraniczni_2024": 284604,
+      "turysci_zagraniczni_2015": 281094,
+      "miejsca_noclegowe_lipiec_2025": 42023
+    },
+    {
+      "wojewodztwo": "łódzkie",
+      "turysci_zagraniczni_2025": 170901,
+      "turysci_zagraniczni_2024": 155043,
+      "turysci_zagraniczni_2015": 199712,
+      "miejsca_noclegowe_lipiec_2025": 25270
+    },
+    {
+      "wojewodztwo": "lubelskie",
+      "turysci_zagraniczni_2025": 167069,
+      "turysci_zagraniczni_2024": 146177,
+      "turysci_zagraniczni_2015": 112055,
+      "miejsca_noclegowe_lipiec_2025": 27540
+    },
+    {
+      "wojewodztwo": "podkarpackie",
+      "turysci_zagraniczni_2025": 157502,
+      "turysci_zagraniczni_2024": 153428,
+      "turysci_zagraniczni_2015": 120427,
+      "miejsca_noclegowe_lipiec_2025": 36266
+    },
+    {
+      "wojewodztwo": "lubuskie",
+      "turysci_zagraniczni_2025": 156804,
+      "turysci_zagraniczni_2024": 156868,
+      "turysci_zagraniczni_2015": 153841,
+      "miejsca_noclegowe_lipiec_2025": 17583
+    },
+    {
+      "wojewodztwo": "kujawsko-pomorskie",
+      "turysci_zagraniczni_2025": 111219,
+      "turysci_zagraniczni_2024": 99380,
+      "turysci_zagraniczni_2015": 105118,
+      "miejsca_noclegowe_lipiec_2025": 35118
+    },
+    {
+      "wojewodztwo": "warmińsko-mazurskie",
+      "turysci_zagraniczni_2025": 104981,
+      "turysci_zagraniczni_2024": 102652,
+      "turysci_zagraniczni_2015": 157602,
+      "miejsca_noclegowe_lipiec_2025": 44503
+    },
+    {
+      "wojewodztwo": "podlaskie",
+      "turysci_zagraniczni_2025": 100868,
+      "turysci_zagraniczni_2024": 86423,
+      "turysci_zagraniczni_2015": 157816,
+      "miejsca_noclegowe_lipiec_2025": 16545
+    },
+    {
+      "wojewodztwo": "opolskie",
+      "turysci_zagraniczni_2025": 39128,
+      "turysci_zagraniczni_2024": 37289,
+      "turysci_zagraniczni_2015": 39378,
+      "miejsca_noclegowe_lipiec_2025": 9405
+    },
+    {
+      "wojewodztwo": "świętokrzyskie",
+      "turysci_zagraniczni_2025": 34010,
+      "turysci_zagraniczni_2024": 35379,
+      "turysci_zagraniczni_2015": 27998,
+      "miejsca_noclegowe_lipiec_2025": 19037
+    }
+  ],
+  "meta": {
+    "title": "Turyści zagraniczni w obiektach noclegowych według województw (2015–2025) - Free Download",
+    "description": "Liczba turystów zagranicznych (nierezydentów) korzystających z turystycznych obiektów noclegowych w poszczególnych województwach w latach 2015, 2024 i 2025 oraz liczba miejsc noclegowych (stan w lipcu 2025). Źródło: GUS, Bank Danych Lokalnych. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Turyści zagraniczni w obiektach noclegowych według województw (2015–2025) | ListBase",
+    "seo_description": "Download Turyści zagraniczni w obiektach noclegowych według województw (2015–2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat"
+    ]
+  }
+}

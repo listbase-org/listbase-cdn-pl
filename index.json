@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-07T02:32:07.891Z",
-  "total_datasets": 617,
-  "total_records": 1098568,
+  "generated": "2026-12-07T02:32:16.623Z",
+  "total_datasets": 618,
+  "total_records": 1098584,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -16111,6 +16111,32 @@
         "xlsx": {
           "name": "pl-turysci-korzystajacy-z-noclegow-na-1000-ludnosci-wojewodztwa_PL.xlsx",
           "size": 8403
+        }
+      }
+    },
+    {
+      "id": "pl-turysci-zagraniczni-wojewodztwa-2025",
+      "name": "Turyści zagraniczni w obiektach noclegowych według województw (2015–2025)",
+      "category": "tourism",
+      "record_count": 16,
+      "columns": [
+        "wojewodztwo",
+        "turysci_zagraniczni_2025",
+        "turysci_zagraniczni_2024",
+        "turysci_zagraniczni_2015",
+        "miejsca_noclegowe_lipiec_2025"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+      "updated": "2026-12",
+      "size": 5818,
+      "files": {
+        "csv": {
+          "name": "pl-turysci-zagraniczni-wojewodztwa-2025_PL.csv",
+          "size": 932
+        },
+        "xlsx": {
+          "name": "pl-turysci-zagraniczni-wojewodztwa-2025_PL.xlsx",
+          "size": 7475
         }
       }
     },
