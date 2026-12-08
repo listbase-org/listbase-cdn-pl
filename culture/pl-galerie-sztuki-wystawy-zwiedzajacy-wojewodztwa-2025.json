@@ -1,0 +1,184 @@
+{
+  "id": "pl-galerie-sztuki-wystawy-zwiedzajacy-wojewodztwa-2025",
+  "name": "Galerie sztuki, wystawy i zwiedzający według województw (2025)",
+  "title": "Galerie sztuki, wystawy i zwiedzający według województw (2025)",
+  "description": "Liczba galerii sztuki (ogółem, w sektorze publicznym i prywatnym), zorganizowanych wystaw w kraju oraz zwiedzających wystawy w 2025 r. według województw. Źródło: GUS, Bank Danych Lokalnych (temat P2153 – obiekty działalności wystawienniczej).",
+  "category": "culture",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2153",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2153",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "galerie_ogolem",
+      "label": "Galerie Ogolem",
+      "type": "number"
+    },
+    {
+      "key": "galerie_publiczne",
+      "label": "Galerie Publiczne",
+      "type": "number"
+    },
+    {
+      "key": "galerie_prywatne",
+      "label": "Galerie Prywatne",
+      "type": "number"
+    },
+    {
+      "key": "wystawy_w_kraju",
+      "label": "Wystawy W Kraju",
+      "type": "number"
+    },
+    {
+      "key": "zwiedzajacy_w_kraju",
+      "label": "Zwiedzajacy W Kraju",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "wojewodztwo": "dolnośląskie",
+      "galerie_ogolem": 24,
+      "galerie_publiczne": 13,
+      "galerie_prywatne": 11,
+      "wystawy_w_kraju": 497,
+      "zwiedzajacy_w_kraju": 183002
+    },
+    {
+      "wojewodztwo": "kujawsko-pomorskie",
+      "galerie_ogolem": 16,
+      "galerie_publiczne": 13,
+      "galerie_prywatne": 3,
+      "wystawy_w_kraju": 216,
+      "zwiedzajacy_w_kraju": 290628
+    },
+    {
+      "wojewodztwo": "lubelskie",
+      "galerie_ogolem": 8,
+      "galerie_publiczne": 4,
+      "galerie_prywatne": 4,
+      "wystawy_w_kraju": 101,
+      "zwiedzajacy_w_kraju": 64434
+    },
+    {
+      "wojewodztwo": "lubuskie",
+      "galerie_ogolem": 4,
+      "galerie_publiczne": 3,
+      "galerie_prywatne": 1,
+      "wystawy_w_kraju": 48,
+      "zwiedzajacy_w_kraju": 26499
+    },
+    {
+      "wojewodztwo": "mazowieckie",
+      "galerie_ogolem": 53,
+      "galerie_publiczne": 25,
+      "galerie_prywatne": 28,
+      "wystawy_w_kraju": 604,
+      "zwiedzajacy_w_kraju": 1363694
+    },
+    {
+      "wojewodztwo": "małopolskie",
+      "galerie_ogolem": 56,
+      "galerie_publiczne": 31,
+      "galerie_prywatne": 25,
+      "wystawy_w_kraju": 561,
+      "zwiedzajacy_w_kraju": 2512807
+    },
+    {
+      "wojewodztwo": "opolskie",
+      "galerie_ogolem": 2,
+      "galerie_publiczne": 1,
+      "galerie_prywatne": 1,
+      "wystawy_w_kraju": 52,
+      "zwiedzajacy_w_kraju": 125525
+    },
+    {
+      "wojewodztwo": "podkarpackie",
+      "galerie_ogolem": 6,
+      "galerie_publiczne": 6,
+      "galerie_prywatne": 0,
+      "wystawy_w_kraju": 154,
+      "zwiedzajacy_w_kraju": 137390
+    },
+    {
+      "wojewodztwo": "podlaskie",
+      "galerie_ogolem": 11,
+      "galerie_publiczne": 11,
+      "galerie_prywatne": 0,
+      "wystawy_w_kraju": 108,
+      "zwiedzajacy_w_kraju": 71076
+    },
+    {
+      "wojewodztwo": "pomorskie",
+      "galerie_ogolem": 26,
+      "galerie_publiczne": 15,
+      "galerie_prywatne": 11,
+      "wystawy_w_kraju": 263,
+      "zwiedzajacy_w_kraju": 245725
+    },
+    {
+      "wojewodztwo": "warmińsko-mazurskie",
+      "galerie_ogolem": 6,
+      "galerie_publiczne": 6,
+      "galerie_prywatne": 0,
+      "wystawy_w_kraju": 73,
+      "zwiedzajacy_w_kraju": 112033
+    },
+    {
+      "wojewodztwo": "wielkopolskie",
+      "galerie_ogolem": 19,
+      "galerie_publiczne": 12,
+      "galerie_prywatne": 7,
+      "wystawy_w_kraju": 413,
+      "zwiedzajacy_w_kraju": 585227
+    },
+    {
+      "wojewodztwo": "zachodniopomorskie",
+      "galerie_ogolem": 10,
+      "galerie_publiczne": 6,
+      "galerie_prywatne": 4,
+      "wystawy_w_kraju": 207,
+      "zwiedzajacy_w_kraju": 67127
+    },
+    {
+      "wojewodztwo": "łódzkie",
+      "galerie_ogolem": 34,
+      "galerie_publiczne": 27,
+      "galerie_prywatne": 7,
+      "wystawy_w_kraju": 329,
+      "zwiedzajacy_w_kraju": 187169
+    },
+    {
+      "wojewodztwo": "śląskie",
+      "galerie_ogolem": 37,
+      "galerie_publiczne": 30,
+      "galerie_prywatne": 7,
+      "wystawy_w_kraju": 459,
+      "zwiedzajacy_w_kraju": 356639
+    },
+    {
+      "wojewodztwo": "świętokrzyskie",
+      "galerie_ogolem": 9,
+      "galerie_publiczne": 8,
+      "galerie_prywatne": 1,
+      "wystawy_w_kraju": 87,
+      "zwiedzajacy_w_kraju": 40228
+    }
+  ],
+  "meta": {
+    "title": "Galerie sztuki, wystawy i zwiedzający według województw (2025) - Free Download",
+    "description": "Liczba galerii sztuki (ogółem, w sektorze publicznym i prywatnym), zorganizowanych wystaw w kraju oraz zwiedzających wystawy w 2025 r. według województw. Źródło: GUS, Bank Danych Lokalnych (temat P2153 – obiekty działalności wystawienniczej). Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Galerie sztuki, wystawy i zwiedzający według województw (2025) | ListBase",
+    "seo_description": "Download Galerie sztuki, wystawy i zwiedzający według województw (2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2153"
+    ]
+  }
+}

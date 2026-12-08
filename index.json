@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-07T02:32:16.623Z",
-  "total_datasets": 618,
-  "total_records": 1098584,
+  "generated": "2026-12-08T02:37:21.015Z",
+  "total_datasets": 619,
+  "total_records": 1098600,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "economy",
@@ -405,6 +405,33 @@
         "xlsx": {
           "name": "pl-biblioteki-publiczne-wojewodztwa_PL.xlsx",
           "size": 7627
+        }
+      }
+    },
+    {
+      "id": "pl-galerie-sztuki-wystawy-zwiedzajacy-wojewodztwa-2025",
+      "name": "Galerie sztuki, wystawy i zwiedzający według województw (2025)",
+      "category": "culture",
+      "record_count": 16,
+      "columns": [
+        "wojewodztwo",
+        "galerie_ogolem",
+        "galerie_publiczne",
+        "galerie_prywatne",
+        "wystawy_w_kraju",
+        "zwiedzajacy_w_kraju"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2153",
+      "updated": "2026-12",
+      "size": 5534,
+      "files": {
+        "csv": {
+          "name": "pl-galerie-sztuki-wystawy-zwiedzajacy-wojewodztwa-2025_PL.csv",
+          "size": 803
+        },
+        "xlsx": {
+          "name": "pl-galerie-sztuki-wystawy-zwiedzajacy-wojewodztwa-2025_PL.xlsx",
+          "size": 7439
         }
       }
     },
