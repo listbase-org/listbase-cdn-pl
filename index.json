@@ -1,12 +1,12 @@
 {
   "lang": "pl",
-  "generated": "2026-12-08T02:37:21.015Z",
-  "total_datasets": 619,
-  "total_records": 1098600,
+  "generated": "2026-12-08T02:37:29.576Z",
+  "total_datasets": 620,
+  "total_records": 1098617,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -351,6 +351,40 @@
         "xlsx": {
           "name": "pl-produkty-chnp-chog_PL.xlsx",
           "size": 8240
+        }
+      }
+    },
+    {
+      "id": "pl-przecietne-ceny-skupu-produktow-rolnych-2015-2025",
+      "name": "Przeciętne ceny skupu produktów rolnych w Polsce 2015–2025",
+      "category": "agriculture",
+      "record_count": 17,
+      "columns": [
+        "produkt",
+        "jednostka",
+        "cena_2015",
+        "cena_2016",
+        "cena_2017",
+        "cena_2018",
+        "cena_2019",
+        "cena_2020",
+        "cena_2021",
+        "cena_2022",
+        "cena_2023",
+        "cena_2024",
+        "cena_2025"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P1458",
+      "updated": "2026-12",
+      "size": 9095,
+      "files": {
+        "csv": {
+          "name": "pl-przecietne-ceny-skupu-produktow-rolnych-2015-2025_PL.csv",
+          "size": 2260
+        },
+        "xlsx": {
+          "name": "pl-przecietne-ceny-skupu-produktow-rolnych-2015-2025_PL.xlsx",
+          "size": 8338
         }
       }
     },
