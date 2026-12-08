@@ -1,0 +1,2711 @@
+{
+  "id": "pl-stopa-bezrobocia-wedlug-powiatow-2025",
+  "name": "Stopa bezrobocia rejestrowanego według powiatów (2025)",
+  "title": "Stopa bezrobocia rejestrowanego według powiatów (2025)",
+  "description": "Stopa bezrobocia rejestrowanego (stan na koniec roku, %) we wszystkich powiatach Polski w 2025 r., z porównaniem do 2024 i 2015 r. Źródło: GUS, Bank Danych Lokalnych (zmienna 60270).",
+  "category": "economy",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2392",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2392",
+  "updated": "2026-12",
+  "record_count": 380,
+  "columns": [
+    {
+      "key": "powiat",
+      "label": "Powiat",
+      "type": "string"
+    },
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "stopa_bezrobocia_2025_pct",
+      "label": "Stopa Bezrobocia 2025 Pct",
+      "type": "number"
+    },
+    {
+      "key": "stopa_bezrobocia_2024_pct",
+      "label": "Stopa Bezrobocia 2024 Pct",
+      "type": "number"
+    },
+    {
+      "key": "stopa_bezrobocia_2015_pct",
+      "label": "Stopa Bezrobocia 2015 Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "powiat": "bolesławiecki",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 3.9,
+      "stopa_bezrobocia_2024_pct": 3.1,
+      "stopa_bezrobocia_2015_pct": 7.6
+    },
+    {
+      "powiat": "dzierżoniowski",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 7.5,
+      "stopa_bezrobocia_2024_pct": 6.2,
+      "stopa_bezrobocia_2015_pct": 11.9
+    },
+    {
+      "powiat": "górowski",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 15.9,
+      "stopa_bezrobocia_2024_pct": 14.5,
+      "stopa_bezrobocia_2015_pct": 22.2
+    },
+    {
+      "powiat": "głogowski",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 7.5,
+      "stopa_bezrobocia_2024_pct": 6.7,
+      "stopa_bezrobocia_2015_pct": 12.5
+    },
+    {
+      "powiat": "jaworski",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 10.8,
+      "stopa_bezrobocia_2024_pct": 9.8,
+      "stopa_bezrobocia_2015_pct": 17.3
+    },
+    {
+      "powiat": "kamiennogórski",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 8.4,
+      "stopa_bezrobocia_2024_pct": 7.5,
+      "stopa_bezrobocia_2015_pct": 11.6
+    },
+    {
+      "powiat": "karkonoski",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 8.7,
+      "stopa_bezrobocia_2024_pct": 8.4,
+      "stopa_bezrobocia_2015_pct": 12.9
+    },
+    {
+      "powiat": "kłodzki",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 13.4,
+      "stopa_bezrobocia_2024_pct": 12.9,
+      "stopa_bezrobocia_2015_pct": 19.9
+    },
+    {
+      "powiat": "legnicki",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 7.9,
+      "stopa_bezrobocia_2024_pct": 7.2,
+      "stopa_bezrobocia_2015_pct": 14.8
+    },
+    {
+      "powiat": "lubański",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 7.7,
+      "stopa_bezrobocia_2024_pct": 7.1,
+      "stopa_bezrobocia_2015_pct": 14.2
+    },
+    {
+      "powiat": "lubiński",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 5,
+      "stopa_bezrobocia_2024_pct": 3.9,
+      "stopa_bezrobocia_2015_pct": 7
+    },
+    {
+      "powiat": "lwówecki",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 9.8,
+      "stopa_bezrobocia_2024_pct": 8.8,
+      "stopa_bezrobocia_2015_pct": 19.4
+    },
+    {
+      "powiat": "m. Jelenia Góra",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 4.5,
+      "stopa_bezrobocia_2024_pct": 4.2,
+      "stopa_bezrobocia_2015_pct": 5.7
+    },
+    {
+      "powiat": "m. Legnica",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 5.6,
+      "stopa_bezrobocia_2024_pct": 4.9,
+      "stopa_bezrobocia_2015_pct": 7.1
+    },
+    {
+      "powiat": "m. Wałbrzych od 2013",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 5.8,
+      "stopa_bezrobocia_2024_pct": 5.2,
+      "stopa_bezrobocia_2015_pct": 10.4
+    },
+    {
+      "powiat": "m. Wrocław",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 2.3,
+      "stopa_bezrobocia_2024_pct": 1.7,
+      "stopa_bezrobocia_2015_pct": 3.3
+    },
+    {
+      "powiat": "milicki",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 7.3,
+      "stopa_bezrobocia_2024_pct": 6.1,
+      "stopa_bezrobocia_2015_pct": 12
+    },
+    {
+      "powiat": "oleśnicki",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 7,
+      "stopa_bezrobocia_2024_pct": 5.9,
+      "stopa_bezrobocia_2015_pct": 9.8
+    },
+    {
+      "powiat": "oławski",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 5,
+      "stopa_bezrobocia_2024_pct": 4.3,
+      "stopa_bezrobocia_2015_pct": 7.8
+    },
+    {
+      "powiat": "polkowicki",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 4.5,
+      "stopa_bezrobocia_2024_pct": 4.2,
+      "stopa_bezrobocia_2015_pct": 6.3
+    },
+    {
+      "powiat": "strzeliński",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 12.1,
+      "stopa_bezrobocia_2024_pct": 10.7,
+      "stopa_bezrobocia_2015_pct": 13.3
+    },
+    {
+      "powiat": "trzebnicki",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 6,
+      "stopa_bezrobocia_2024_pct": 5.1,
+      "stopa_bezrobocia_2015_pct": 9
+    },
+    {
+      "powiat": "wałbrzyski",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 10.8,
+      "stopa_bezrobocia_2024_pct": 11.8,
+      "stopa_bezrobocia_2015_pct": 22.4
+    },
+    {
+      "powiat": "wołowski",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 11,
+      "stopa_bezrobocia_2024_pct": 10.3,
+      "stopa_bezrobocia_2015_pct": 15
+    },
+    {
+      "powiat": "wrocławski",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 2,
+      "stopa_bezrobocia_2024_pct": 1.5,
+      "stopa_bezrobocia_2015_pct": 3.4
+    },
+    {
+      "powiat": "zgorzelecki",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 5.5,
+      "stopa_bezrobocia_2024_pct": 5.2,
+      "stopa_bezrobocia_2015_pct": 9
+    },
+    {
+      "powiat": "ząbkowicki",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 11.4,
+      "stopa_bezrobocia_2024_pct": 10.4,
+      "stopa_bezrobocia_2015_pct": 14.9
+    },
+    {
+      "powiat": "złotoryjski",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 14.3,
+      "stopa_bezrobocia_2024_pct": 14,
+      "stopa_bezrobocia_2015_pct": 21.2
+    },
+    {
+      "powiat": "średzki",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 5.5,
+      "stopa_bezrobocia_2024_pct": 5,
+      "stopa_bezrobocia_2015_pct": 8.2
+    },
+    {
+      "powiat": "świdnicki",
+      "wojewodztwo": "dolnośląskie",
+      "stopa_bezrobocia_2025_pct": 7.2,
+      "stopa_bezrobocia_2024_pct": 6.4,
+      "stopa_bezrobocia_2015_pct": 9.9
+    },
+    {
+      "powiat": "aleksandrowski",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 11.8,
+      "stopa_bezrobocia_2024_pct": 10.2,
+      "stopa_bezrobocia_2015_pct": 18.9
+    },
+    {
+      "powiat": "brodnicki",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 7.5,
+      "stopa_bezrobocia_2024_pct": 6.8,
+      "stopa_bezrobocia_2015_pct": 11.4
+    },
+    {
+      "powiat": "bydgoski",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 3.4,
+      "stopa_bezrobocia_2024_pct": 3.3,
+      "stopa_bezrobocia_2015_pct": 8.9
+    },
+    {
+      "powiat": "chełmiński",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 13.1,
+      "stopa_bezrobocia_2024_pct": 12.5,
+      "stopa_bezrobocia_2015_pct": 17.5
+    },
+    {
+      "powiat": "golubsko-dobrzyński",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 11.1,
+      "stopa_bezrobocia_2024_pct": 10.6,
+      "stopa_bezrobocia_2015_pct": 16.7
+    },
+    {
+      "powiat": "grudziądzki",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 11.1,
+      "stopa_bezrobocia_2024_pct": 11.1,
+      "stopa_bezrobocia_2015_pct": 16.5
+    },
+    {
+      "powiat": "inowrocławski",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 11.9,
+      "stopa_bezrobocia_2024_pct": 10.7,
+      "stopa_bezrobocia_2015_pct": 18.2
+    },
+    {
+      "powiat": "lipnowski",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 14.3,
+      "stopa_bezrobocia_2024_pct": 13.3,
+      "stopa_bezrobocia_2015_pct": 20.3
+    },
+    {
+      "powiat": "m. Bydgoszcz",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 2.5,
+      "stopa_bezrobocia_2024_pct": 2.3,
+      "stopa_bezrobocia_2015_pct": 5.4
+    },
+    {
+      "powiat": "m. Grudziądz",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 10.1,
+      "stopa_bezrobocia_2024_pct": 9.6,
+      "stopa_bezrobocia_2015_pct": 14.2
+    },
+    {
+      "powiat": "m. Toruń",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 3.9,
+      "stopa_bezrobocia_2024_pct": 3.3,
+      "stopa_bezrobocia_2015_pct": 6.9
+    },
+    {
+      "powiat": "m. Włocławek",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 9.5,
+      "stopa_bezrobocia_2024_pct": 8.5,
+      "stopa_bezrobocia_2015_pct": 16.9
+    },
+    {
+      "powiat": "mogileński",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 10,
+      "stopa_bezrobocia_2024_pct": 9.6,
+      "stopa_bezrobocia_2015_pct": 15.8
+    },
+    {
+      "powiat": "nakielski",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 10.4,
+      "stopa_bezrobocia_2024_pct": 10.2,
+      "stopa_bezrobocia_2015_pct": 17.5
+    },
+    {
+      "powiat": "radziejowski",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 15.2,
+      "stopa_bezrobocia_2024_pct": 15.1,
+      "stopa_bezrobocia_2015_pct": 21.7
+    },
+    {
+      "powiat": "rypiński",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 10.6,
+      "stopa_bezrobocia_2024_pct": 10,
+      "stopa_bezrobocia_2015_pct": 15.7
+    },
+    {
+      "powiat": "sępoleński",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 11.2,
+      "stopa_bezrobocia_2024_pct": 11.1,
+      "stopa_bezrobocia_2015_pct": 19.3
+    },
+    {
+      "powiat": "toruński",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 8.7,
+      "stopa_bezrobocia_2024_pct": 8.3,
+      "stopa_bezrobocia_2015_pct": 15.9
+    },
+    {
+      "powiat": "tucholski",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 11.2,
+      "stopa_bezrobocia_2024_pct": 10.9,
+      "stopa_bezrobocia_2015_pct": 16.8
+    },
+    {
+      "powiat": "wąbrzeski",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 11.1,
+      "stopa_bezrobocia_2024_pct": 11.1,
+      "stopa_bezrobocia_2015_pct": 17.9
+    },
+    {
+      "powiat": "włocławski",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 14.6,
+      "stopa_bezrobocia_2024_pct": 14,
+      "stopa_bezrobocia_2015_pct": 23.3
+    },
+    {
+      "powiat": "świecki",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 6.9,
+      "stopa_bezrobocia_2024_pct": 6.5,
+      "stopa_bezrobocia_2015_pct": 12.3
+    },
+    {
+      "powiat": "żniński",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "stopa_bezrobocia_2025_pct": 10.4,
+      "stopa_bezrobocia_2024_pct": 9.3,
+      "stopa_bezrobocia_2015_pct": 17
+    },
+    {
+      "powiat": "bialski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 9.8,
+      "stopa_bezrobocia_2024_pct": 9.3,
+      "stopa_bezrobocia_2015_pct": 12.9
+    },
+    {
+      "powiat": "biłgorajski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 6.8,
+      "stopa_bezrobocia_2024_pct": 6,
+      "stopa_bezrobocia_2015_pct": 8
+    },
+    {
+      "powiat": "chełmski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 13.4,
+      "stopa_bezrobocia_2024_pct": 12.5,
+      "stopa_bezrobocia_2015_pct": 16.9
+    },
+    {
+      "powiat": "hrubieszowski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 16.3,
+      "stopa_bezrobocia_2024_pct": 15.6,
+      "stopa_bezrobocia_2015_pct": 17.7
+    },
+    {
+      "powiat": "janowski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 12,
+      "stopa_bezrobocia_2024_pct": 11.6,
+      "stopa_bezrobocia_2015_pct": 12.2
+    },
+    {
+      "powiat": "krasnostawski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 14,
+      "stopa_bezrobocia_2024_pct": 13.4,
+      "stopa_bezrobocia_2015_pct": 15.1
+    },
+    {
+      "powiat": "kraśnicki",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 11.6,
+      "stopa_bezrobocia_2024_pct": 10.4,
+      "stopa_bezrobocia_2015_pct": 13
+    },
+    {
+      "powiat": "lubartowski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 12.3,
+      "stopa_bezrobocia_2024_pct": 11.4,
+      "stopa_bezrobocia_2015_pct": 14.1
+    },
+    {
+      "powiat": "lubelski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 6.3,
+      "stopa_bezrobocia_2024_pct": 5.5,
+      "stopa_bezrobocia_2015_pct": 10
+    },
+    {
+      "powiat": "m. Biała Podlaska",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 8.2,
+      "stopa_bezrobocia_2024_pct": 7.2,
+      "stopa_bezrobocia_2015_pct": 13.7
+    },
+    {
+      "powiat": "m. Chełm",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 9.5,
+      "stopa_bezrobocia_2024_pct": 8.5,
+      "stopa_bezrobocia_2015_pct": 14.7
+    },
+    {
+      "powiat": "m. Lublin",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 4.5,
+      "stopa_bezrobocia_2024_pct": 4,
+      "stopa_bezrobocia_2015_pct": 7.9
+    },
+    {
+      "powiat": "m. Zamość",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 8.8,
+      "stopa_bezrobocia_2024_pct": 8,
+      "stopa_bezrobocia_2015_pct": 14
+    },
+    {
+      "powiat": "opolski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 10.5,
+      "stopa_bezrobocia_2024_pct": 9.6,
+      "stopa_bezrobocia_2015_pct": 13
+    },
+    {
+      "powiat": "parczewski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 8.9,
+      "stopa_bezrobocia_2024_pct": 8.2,
+      "stopa_bezrobocia_2015_pct": 12.2
+    },
+    {
+      "powiat": "puławski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 6.5,
+      "stopa_bezrobocia_2024_pct": 5.7,
+      "stopa_bezrobocia_2015_pct": 8.9
+    },
+    {
+      "powiat": "radzyński",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 8,
+      "stopa_bezrobocia_2024_pct": 6.9,
+      "stopa_bezrobocia_2015_pct": 12.8
+    },
+    {
+      "powiat": "rycki",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 7.5,
+      "stopa_bezrobocia_2024_pct": 6.8,
+      "stopa_bezrobocia_2015_pct": 12.5
+    },
+    {
+      "powiat": "tomaszowski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 9.8,
+      "stopa_bezrobocia_2024_pct": 8.8,
+      "stopa_bezrobocia_2015_pct": 12.5
+    },
+    {
+      "powiat": "włodawski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 17.8,
+      "stopa_bezrobocia_2024_pct": 15.3,
+      "stopa_bezrobocia_2015_pct": 20.8
+    },
+    {
+      "powiat": "zamojski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 11.4,
+      "stopa_bezrobocia_2024_pct": 10.8,
+      "stopa_bezrobocia_2015_pct": 13.9
+    },
+    {
+      "powiat": "łukowski",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 4.2,
+      "stopa_bezrobocia_2024_pct": 3.9,
+      "stopa_bezrobocia_2015_pct": 8.9
+    },
+    {
+      "powiat": "łęczyński",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 5.9,
+      "stopa_bezrobocia_2024_pct": 5.3,
+      "stopa_bezrobocia_2015_pct": 8.3
+    },
+    {
+      "powiat": "świdnicki",
+      "wojewodztwo": "lubelskie",
+      "stopa_bezrobocia_2025_pct": 7.9,
+      "stopa_bezrobocia_2024_pct": 7,
+      "stopa_bezrobocia_2015_pct": 14.3
+    },
+    {
+      "powiat": "gorzowski",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 4.7,
+      "stopa_bezrobocia_2024_pct": 3.6,
+      "stopa_bezrobocia_2015_pct": 8.1
+    },
+    {
+      "powiat": "krośnieński",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 7.6,
+      "stopa_bezrobocia_2024_pct": 5.7,
+      "stopa_bezrobocia_2015_pct": 17
+    },
+    {
+      "powiat": "m. Gorzów Wielkopolski",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 4,
+      "stopa_bezrobocia_2024_pct": 2.4,
+      "stopa_bezrobocia_2015_pct": 5.1
+    },
+    {
+      "powiat": "m. Zielona Góra",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 3.9,
+      "stopa_bezrobocia_2024_pct": 2.9,
+      "stopa_bezrobocia_2015_pct": 6.3
+    },
+    {
+      "powiat": "międzyrzecki",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 8.1,
+      "stopa_bezrobocia_2024_pct": 7.3,
+      "stopa_bezrobocia_2015_pct": 15.9
+    },
+    {
+      "powiat": "nowosolski",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 7.6,
+      "stopa_bezrobocia_2024_pct": 6.1,
+      "stopa_bezrobocia_2015_pct": 17.9
+    },
+    {
+      "powiat": "strzelecko-drezdenecki",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 11.8,
+      "stopa_bezrobocia_2024_pct": 10.1,
+      "stopa_bezrobocia_2015_pct": 17.6
+    },
+    {
+      "powiat": "sulęciński",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 5.6,
+      "stopa_bezrobocia_2024_pct": 4.5,
+      "stopa_bezrobocia_2015_pct": 11.7
+    },
+    {
+      "powiat": "słubicki",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 3.3,
+      "stopa_bezrobocia_2024_pct": 2.4,
+      "stopa_bezrobocia_2015_pct": 6.3
+    },
+    {
+      "powiat": "wschowski",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 8.6,
+      "stopa_bezrobocia_2024_pct": 7.7,
+      "stopa_bezrobocia_2015_pct": 12.1
+    },
+    {
+      "powiat": "zielonogórski",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 7.4,
+      "stopa_bezrobocia_2024_pct": 6.6,
+      "stopa_bezrobocia_2015_pct": 11.1
+    },
+    {
+      "powiat": "świebodziński",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 3.4,
+      "stopa_bezrobocia_2024_pct": 2.3,
+      "stopa_bezrobocia_2015_pct": 9
+    },
+    {
+      "powiat": "żagański",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 6.4,
+      "stopa_bezrobocia_2024_pct": 5.3,
+      "stopa_bezrobocia_2015_pct": 17.9
+    },
+    {
+      "powiat": "żarski",
+      "wojewodztwo": "lubuskie",
+      "stopa_bezrobocia_2025_pct": 6.3,
+      "stopa_bezrobocia_2024_pct": 5.3,
+      "stopa_bezrobocia_2015_pct": 9.7
+    },
+    {
+      "powiat": "białobrzeski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 8,
+      "stopa_bezrobocia_2024_pct": 7.8,
+      "stopa_bezrobocia_2015_pct": 10.9
+    },
+    {
+      "powiat": "ciechanowski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 8.3,
+      "stopa_bezrobocia_2024_pct": 8.3,
+      "stopa_bezrobocia_2015_pct": 15.2
+    },
+    {
+      "powiat": "garwoliński",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 9.1,
+      "stopa_bezrobocia_2024_pct": 8.6,
+      "stopa_bezrobocia_2015_pct": 13.3
+    },
+    {
+      "powiat": "gostyniński",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 12.2,
+      "stopa_bezrobocia_2024_pct": 11.2,
+      "stopa_bezrobocia_2015_pct": 18.7
+    },
+    {
+      "powiat": "grodziski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 3.2,
+      "stopa_bezrobocia_2024_pct": 2.5,
+      "stopa_bezrobocia_2015_pct": 5.6
+    },
+    {
+      "powiat": "grójecki",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 3.2,
+      "stopa_bezrobocia_2024_pct": 2.6,
+      "stopa_bezrobocia_2015_pct": 4.5
+    },
+    {
+      "powiat": "kozienicki",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 9.5,
+      "stopa_bezrobocia_2024_pct": 9.5,
+      "stopa_bezrobocia_2015_pct": 13.9
+    },
+    {
+      "powiat": "legionowski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 6.5,
+      "stopa_bezrobocia_2024_pct": 5.5,
+      "stopa_bezrobocia_2015_pct": 12.4
+    },
+    {
+      "powiat": "lipski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 12.9,
+      "stopa_bezrobocia_2024_pct": 12.9,
+      "stopa_bezrobocia_2015_pct": 13.7
+    },
+    {
+      "powiat": "m. Ostrołęka",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 7.5,
+      "stopa_bezrobocia_2024_pct": 6.9,
+      "stopa_bezrobocia_2015_pct": 13.3
+    },
+    {
+      "powiat": "m. Płock",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 5.3,
+      "stopa_bezrobocia_2024_pct": 5,
+      "stopa_bezrobocia_2015_pct": 10.3
+    },
+    {
+      "powiat": "m. Radom",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 10.2,
+      "stopa_bezrobocia_2024_pct": 9.6,
+      "stopa_bezrobocia_2015_pct": 18.4
+    },
+    {
+      "powiat": "m. Siedlce",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 4.3,
+      "stopa_bezrobocia_2024_pct": 3.6,
+      "stopa_bezrobocia_2015_pct": 7.9
+    },
+    {
+      "powiat": "m. st. Warszawa",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 1.5,
+      "stopa_bezrobocia_2024_pct": 1.4,
+      "stopa_bezrobocia_2015_pct": 3.3
+    },
+    {
+      "powiat": "makowski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 16.1,
+      "stopa_bezrobocia_2024_pct": 16,
+      "stopa_bezrobocia_2015_pct": 20.7
+    },
+    {
+      "powiat": "miński",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 4.7,
+      "stopa_bezrobocia_2024_pct": 4.2,
+      "stopa_bezrobocia_2015_pct": 8.7
+    },
+    {
+      "powiat": "mławski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 6.9,
+      "stopa_bezrobocia_2024_pct": 6.1,
+      "stopa_bezrobocia_2015_pct": 12.2
+    },
+    {
+      "powiat": "nowodworski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 6,
+      "stopa_bezrobocia_2024_pct": 5.2,
+      "stopa_bezrobocia_2015_pct": 9.9
+    },
+    {
+      "powiat": "ostrowski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 8.9,
+      "stopa_bezrobocia_2024_pct": 8.6,
+      "stopa_bezrobocia_2015_pct": 12.5
+    },
+    {
+      "powiat": "ostrołęcki",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 9.3,
+      "stopa_bezrobocia_2024_pct": 8.9,
+      "stopa_bezrobocia_2015_pct": 15.2
+    },
+    {
+      "powiat": "otwocki",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 4.1,
+      "stopa_bezrobocia_2024_pct": 3.3,
+      "stopa_bezrobocia_2015_pct": 6.7
+    },
+    {
+      "powiat": "piaseczyński",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 3.7,
+      "stopa_bezrobocia_2024_pct": 3.4,
+      "stopa_bezrobocia_2015_pct": 6.3
+    },
+    {
+      "powiat": "pruszkowski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 2.6,
+      "stopa_bezrobocia_2024_pct": 2.1,
+      "stopa_bezrobocia_2015_pct": 6.2
+    },
+    {
+      "powiat": "przasnyski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 10,
+      "stopa_bezrobocia_2024_pct": 9.2,
+      "stopa_bezrobocia_2015_pct": 13.8
+    },
+    {
+      "powiat": "przysuski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 18.3,
+      "stopa_bezrobocia_2024_pct": 18,
+      "stopa_bezrobocia_2015_pct": 23.7
+    },
+    {
+      "powiat": "pułtuski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 14.3,
+      "stopa_bezrobocia_2024_pct": 13.2,
+      "stopa_bezrobocia_2015_pct": 20.1
+    },
+    {
+      "powiat": "płocki",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 10.3,
+      "stopa_bezrobocia_2024_pct": 9.7,
+      "stopa_bezrobocia_2015_pct": 16.9
+    },
+    {
+      "powiat": "płoński",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 10.2,
+      "stopa_bezrobocia_2024_pct": 9.5,
+      "stopa_bezrobocia_2015_pct": 14.4
+    },
+    {
+      "powiat": "radomski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 16.8,
+      "stopa_bezrobocia_2024_pct": 16.1,
+      "stopa_bezrobocia_2015_pct": 25.1
+    },
+    {
+      "powiat": "siedlecki",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 5.5,
+      "stopa_bezrobocia_2024_pct": 4.9,
+      "stopa_bezrobocia_2015_pct": 8.7
+    },
+    {
+      "powiat": "sierpecki",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 12.5,
+      "stopa_bezrobocia_2024_pct": 11.8,
+      "stopa_bezrobocia_2015_pct": 20.6
+    },
+    {
+      "powiat": "sochaczewski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 3.4,
+      "stopa_bezrobocia_2024_pct": 2.7,
+      "stopa_bezrobocia_2015_pct": 8.7
+    },
+    {
+      "powiat": "sokołowski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 5.5,
+      "stopa_bezrobocia_2024_pct": 5.3,
+      "stopa_bezrobocia_2015_pct": 9.4
+    },
+    {
+      "powiat": "szydłowiecki",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 22.1,
+      "stopa_bezrobocia_2024_pct": 23.5,
+      "stopa_bezrobocia_2015_pct": 30.8
+    },
+    {
+      "powiat": "warszawski zachodni",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 1.9,
+      "stopa_bezrobocia_2024_pct": 1.6,
+      "stopa_bezrobocia_2015_pct": 4.3
+    },
+    {
+      "powiat": "wołomiński",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 6.3,
+      "stopa_bezrobocia_2024_pct": 5.1,
+      "stopa_bezrobocia_2015_pct": 13.2
+    },
+    {
+      "powiat": "wyszkowski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 4.4,
+      "stopa_bezrobocia_2024_pct": 3.4,
+      "stopa_bezrobocia_2015_pct": 8.3
+    },
+    {
+      "powiat": "węgrowski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 5.5,
+      "stopa_bezrobocia_2024_pct": 5,
+      "stopa_bezrobocia_2015_pct": 11.3
+    },
+    {
+      "powiat": "zwoleński",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 12.8,
+      "stopa_bezrobocia_2024_pct": 12.8,
+      "stopa_bezrobocia_2015_pct": 18.8
+    },
+    {
+      "powiat": "łosicki",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 5.5,
+      "stopa_bezrobocia_2024_pct": 5,
+      "stopa_bezrobocia_2015_pct": 10.1
+    },
+    {
+      "powiat": "żuromiński",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 14.6,
+      "stopa_bezrobocia_2024_pct": 13.6,
+      "stopa_bezrobocia_2015_pct": 19.7
+    },
+    {
+      "powiat": "żyrardowski",
+      "wojewodztwo": "mazowieckie",
+      "stopa_bezrobocia_2025_pct": 8.9,
+      "stopa_bezrobocia_2024_pct": 8.6,
+      "stopa_bezrobocia_2015_pct": 13.9
+    },
+    {
+      "powiat": "bocheński",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 3,
+      "stopa_bezrobocia_2024_pct": 2.4,
+      "stopa_bezrobocia_2015_pct": 7
+    },
+    {
+      "powiat": "brzeski",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 5.5,
+      "stopa_bezrobocia_2024_pct": 5,
+      "stopa_bezrobocia_2015_pct": 10.3
+    },
+    {
+      "powiat": "chrzanowski",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 7,
+      "stopa_bezrobocia_2024_pct": 6.3,
+      "stopa_bezrobocia_2015_pct": 11.9
+    },
+    {
+      "powiat": "dąbrowski",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 12,
+      "stopa_bezrobocia_2024_pct": 11.3,
+      "stopa_bezrobocia_2015_pct": 16.1
+    },
+    {
+      "powiat": "gorlicki",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 7.3,
+      "stopa_bezrobocia_2024_pct": 6.3,
+      "stopa_bezrobocia_2015_pct": 11.3
+    },
+    {
+      "powiat": "krakowski",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 4.4,
+      "stopa_bezrobocia_2024_pct": 4.2,
+      "stopa_bezrobocia_2015_pct": 6.5
+    },
+    {
+      "powiat": "limanowski",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 7.7,
+      "stopa_bezrobocia_2024_pct": 7,
+      "stopa_bezrobocia_2015_pct": 13.5
+    },
+    {
+      "powiat": "m. Kraków",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 2.5,
+      "stopa_bezrobocia_2024_pct": 2,
+      "stopa_bezrobocia_2015_pct": 4.4
+    },
+    {
+      "powiat": "m. Nowy Sącz",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 4.2,
+      "stopa_bezrobocia_2024_pct": 3.5,
+      "stopa_bezrobocia_2015_pct": 7.6
+    },
+    {
+      "powiat": "m. Tarnów",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 5,
+      "stopa_bezrobocia_2024_pct": 4.2,
+      "stopa_bezrobocia_2015_pct": 8.2
+    },
+    {
+      "powiat": "miechowski",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 6,
+      "stopa_bezrobocia_2024_pct": 5.2,
+      "stopa_bezrobocia_2015_pct": 8.8
+    },
+    {
+      "powiat": "myślenicki",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 3.8,
+      "stopa_bezrobocia_2024_pct": 3.1,
+      "stopa_bezrobocia_2015_pct": 7.5
+    },
+    {
+      "powiat": "nowosądecki",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 8.2,
+      "stopa_bezrobocia_2024_pct": 7.7,
+      "stopa_bezrobocia_2015_pct": 13.6
+    },
+    {
+      "powiat": "nowotarski",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 5.4,
+      "stopa_bezrobocia_2024_pct": 4.8,
+      "stopa_bezrobocia_2015_pct": 10.7
+    },
+    {
+      "powiat": "olkuski",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 7,
+      "stopa_bezrobocia_2024_pct": 6.7,
+      "stopa_bezrobocia_2015_pct": 12.3
+    },
+    {
+      "powiat": "oświęcimski",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 5.5,
+      "stopa_bezrobocia_2024_pct": 4.7,
+      "stopa_bezrobocia_2015_pct": 9.5
+    },
+    {
+      "powiat": "proszowicki",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 6.8,
+      "stopa_bezrobocia_2024_pct": 5.4,
+      "stopa_bezrobocia_2015_pct": 9.4
+    },
+    {
+      "powiat": "suski",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 5.1,
+      "stopa_bezrobocia_2024_pct": 4.4,
+      "stopa_bezrobocia_2015_pct": 8
+    },
+    {
+      "powiat": "tarnowski",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 7.6,
+      "stopa_bezrobocia_2024_pct": 6.8,
+      "stopa_bezrobocia_2015_pct": 11.6
+    },
+    {
+      "powiat": "tatrzański",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 9,
+      "stopa_bezrobocia_2024_pct": 8,
+      "stopa_bezrobocia_2015_pct": 12.9
+    },
+    {
+      "powiat": "wadowicki",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 6.3,
+      "stopa_bezrobocia_2024_pct": 5.6,
+      "stopa_bezrobocia_2015_pct": 8.7
+    },
+    {
+      "powiat": "wielicki",
+      "wojewodztwo": "małopolskie",
+      "stopa_bezrobocia_2025_pct": 4.2,
+      "stopa_bezrobocia_2024_pct": 3.4,
+      "stopa_bezrobocia_2015_pct": 7.6
+    },
+    {
+      "powiat": "brzeski",
+      "wojewodztwo": "opolskie",
+      "stopa_bezrobocia_2025_pct": 8.6,
+      "stopa_bezrobocia_2024_pct": 8.2,
+      "stopa_bezrobocia_2015_pct": 13.8
+    },
+    {
+      "powiat": "głubczycki",
+      "wojewodztwo": "opolskie",
+      "stopa_bezrobocia_2025_pct": 11.8,
+      "stopa_bezrobocia_2024_pct": 10.6,
+      "stopa_bezrobocia_2015_pct": 14.1
+    },
+    {
+      "powiat": "kluczborski",
+      "wojewodztwo": "opolskie",
+      "stopa_bezrobocia_2025_pct": 6.7,
+      "stopa_bezrobocia_2024_pct": 6.7,
+      "stopa_bezrobocia_2015_pct": 10.7
+    },
+    {
+      "powiat": "krapkowicki",
+      "wojewodztwo": "opolskie",
+      "stopa_bezrobocia_2025_pct": 5.2,
+      "stopa_bezrobocia_2024_pct": 4.6,
+      "stopa_bezrobocia_2015_pct": 7.9
+    },
+    {
+      "powiat": "kędzierzyńsko-kozielski",
+      "wojewodztwo": "opolskie",
+      "stopa_bezrobocia_2025_pct": 7.4,
+      "stopa_bezrobocia_2024_pct": 6.5,
+      "stopa_bezrobocia_2015_pct": 11.8
+    },
+    {
+      "powiat": "m. Opole",
+      "wojewodztwo": "opolskie",
+      "stopa_bezrobocia_2025_pct": 3.2,
+      "stopa_bezrobocia_2024_pct": 2.9,
+      "stopa_bezrobocia_2015_pct": 5.3
+    },
+    {
+      "powiat": "namysłowski",
+      "wojewodztwo": "opolskie",
+      "stopa_bezrobocia_2025_pct": 9.5,
+      "stopa_bezrobocia_2024_pct": 9.2,
+      "stopa_bezrobocia_2015_pct": 12.4
+    },
+    {
+      "powiat": "nyski",
+      "wojewodztwo": "opolskie",
+      "stopa_bezrobocia_2025_pct": 8,
+      "stopa_bezrobocia_2024_pct": 7.1,
+      "stopa_bezrobocia_2015_pct": 14.3
+    },
+    {
+      "powiat": "oleski",
+      "wojewodztwo": "opolskie",
+      "stopa_bezrobocia_2025_pct": 5.2,
+      "stopa_bezrobocia_2024_pct": 4.7,
+      "stopa_bezrobocia_2015_pct": 7.4
+    },
+    {
+      "powiat": "opolski",
+      "wojewodztwo": "opolskie",
+      "stopa_bezrobocia_2025_pct": 6.1,
+      "stopa_bezrobocia_2024_pct": 5.6,
+      "stopa_bezrobocia_2015_pct": 10.2
+    },
+    {
+      "powiat": "prudnicki",
+      "wojewodztwo": "opolskie",
+      "stopa_bezrobocia_2025_pct": 10.5,
+      "stopa_bezrobocia_2024_pct": 9.8,
+      "stopa_bezrobocia_2015_pct": 15.2
+    },
+    {
+      "powiat": "strzelecki",
+      "wojewodztwo": "opolskie",
+      "stopa_bezrobocia_2025_pct": 5.2,
+      "stopa_bezrobocia_2024_pct": 5,
+      "stopa_bezrobocia_2015_pct": 7.4
+    },
+    {
+      "powiat": "bieszczadzki",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 16,
+      "stopa_bezrobocia_2024_pct": 16.2,
+      "stopa_bezrobocia_2015_pct": 20.5
+    },
+    {
+      "powiat": "brzozowski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 20.5,
+      "stopa_bezrobocia_2024_pct": 20.8,
+      "stopa_bezrobocia_2015_pct": 20.7
+    },
+    {
+      "powiat": "dębicki",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 5.4,
+      "stopa_bezrobocia_2024_pct": 4.3,
+      "stopa_bezrobocia_2015_pct": 11
+    },
+    {
+      "powiat": "jarosławski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 11.7,
+      "stopa_bezrobocia_2024_pct": 11.2,
+      "stopa_bezrobocia_2015_pct": 15.7
+    },
+    {
+      "powiat": "jasielski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 13.6,
+      "stopa_bezrobocia_2024_pct": 13,
+      "stopa_bezrobocia_2015_pct": 15.2
+    },
+    {
+      "powiat": "kolbuszowski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 8.9,
+      "stopa_bezrobocia_2024_pct": 8.1,
+      "stopa_bezrobocia_2015_pct": 13.3
+    },
+    {
+      "powiat": "krośnieński",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 9.9,
+      "stopa_bezrobocia_2024_pct": 9,
+      "stopa_bezrobocia_2015_pct": 13.8
+    },
+    {
+      "powiat": "leski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 19.7,
+      "stopa_bezrobocia_2024_pct": 19.3,
+      "stopa_bezrobocia_2015_pct": 20.9
+    },
+    {
+      "powiat": "leżajski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 14.1,
+      "stopa_bezrobocia_2024_pct": 14,
+      "stopa_bezrobocia_2015_pct": 17.4
+    },
+    {
+      "powiat": "lubaczowski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 10.6,
+      "stopa_bezrobocia_2024_pct": 10.1,
+      "stopa_bezrobocia_2015_pct": 13.8
+    },
+    {
+      "powiat": "m. Krosno",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 3.8,
+      "stopa_bezrobocia_2024_pct": 3.1,
+      "stopa_bezrobocia_2015_pct": 5.9
+    },
+    {
+      "powiat": "m. Przemyśl",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 10.5,
+      "stopa_bezrobocia_2024_pct": 10.1,
+      "stopa_bezrobocia_2015_pct": 14.9
+    },
+    {
+      "powiat": "m. Rzeszów",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 4.3,
+      "stopa_bezrobocia_2024_pct": 4,
+      "stopa_bezrobocia_2015_pct": 7.3
+    },
+    {
+      "powiat": "m. Tarnobrzeg",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 7.7,
+      "stopa_bezrobocia_2024_pct": 6.7,
+      "stopa_bezrobocia_2015_pct": 13.3
+    },
+    {
+      "powiat": "mielecki",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 6,
+      "stopa_bezrobocia_2024_pct": 5.3,
+      "stopa_bezrobocia_2015_pct": 11
+    },
+    {
+      "powiat": "niżański",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 16.4,
+      "stopa_bezrobocia_2024_pct": 16.2,
+      "stopa_bezrobocia_2015_pct": 19.8
+    },
+    {
+      "powiat": "przemyski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 16.3,
+      "stopa_bezrobocia_2024_pct": 15.9,
+      "stopa_bezrobocia_2015_pct": 17.9
+    },
+    {
+      "powiat": "przeworski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 14.3,
+      "stopa_bezrobocia_2024_pct": 13.3,
+      "stopa_bezrobocia_2015_pct": 16.9
+    },
+    {
+      "powiat": "ropczycko-sędziszowski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 11.7,
+      "stopa_bezrobocia_2024_pct": 10.8,
+      "stopa_bezrobocia_2015_pct": 17
+    },
+    {
+      "powiat": "rzeszowski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 8,
+      "stopa_bezrobocia_2024_pct": 7.3,
+      "stopa_bezrobocia_2015_pct": 12.8
+    },
+    {
+      "powiat": "sanocki",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 9.5,
+      "stopa_bezrobocia_2024_pct": 8.9,
+      "stopa_bezrobocia_2015_pct": 9.9
+    },
+    {
+      "powiat": "stalowowolski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 6.2,
+      "stopa_bezrobocia_2024_pct": 5.3,
+      "stopa_bezrobocia_2015_pct": 9.6
+    },
+    {
+      "powiat": "strzyżowski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 17.7,
+      "stopa_bezrobocia_2024_pct": 17.3,
+      "stopa_bezrobocia_2015_pct": 20.2
+    },
+    {
+      "powiat": "tarnobrzeski",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 8.4,
+      "stopa_bezrobocia_2024_pct": 7.4,
+      "stopa_bezrobocia_2015_pct": 11.1
+    },
+    {
+      "powiat": "łańcucki",
+      "wojewodztwo": "podkarpackie",
+      "stopa_bezrobocia_2025_pct": 9.8,
+      "stopa_bezrobocia_2024_pct": 9.4,
+      "stopa_bezrobocia_2015_pct": 15
+    },
+    {
+      "powiat": "augustowski",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 10.5,
+      "stopa_bezrobocia_2024_pct": 10.4,
+      "stopa_bezrobocia_2015_pct": 15.6
+    },
+    {
+      "powiat": "białostocki",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 7.8,
+      "stopa_bezrobocia_2024_pct": 7.3,
+      "stopa_bezrobocia_2015_pct": 14.3
+    },
+    {
+      "powiat": "bielski",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 5.2,
+      "stopa_bezrobocia_2024_pct": 4.9,
+      "stopa_bezrobocia_2015_pct": 7.6
+    },
+    {
+      "powiat": "grajewski",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 11.1,
+      "stopa_bezrobocia_2024_pct": 11.4,
+      "stopa_bezrobocia_2015_pct": 18.1
+    },
+    {
+      "powiat": "hajnowski",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 9,
+      "stopa_bezrobocia_2024_pct": 8.7,
+      "stopa_bezrobocia_2015_pct": 10.2
+    },
+    {
+      "powiat": "kolneński",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 13.7,
+      "stopa_bezrobocia_2024_pct": 14.1,
+      "stopa_bezrobocia_2015_pct": 16.8
+    },
+    {
+      "powiat": "m. Białystok",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 5.7,
+      "stopa_bezrobocia_2024_pct": 5,
+      "stopa_bezrobocia_2015_pct": 10.5
+    },
+    {
+      "powiat": "m. Suwałki",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 6.4,
+      "stopa_bezrobocia_2024_pct": 5.6,
+      "stopa_bezrobocia_2015_pct": 8.5
+    },
+    {
+      "powiat": "m. Łomża",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 7.7,
+      "stopa_bezrobocia_2024_pct": 6.7,
+      "stopa_bezrobocia_2015_pct": 13.4
+    },
+    {
+      "powiat": "moniecki",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 7.3,
+      "stopa_bezrobocia_2024_pct": 7.1,
+      "stopa_bezrobocia_2015_pct": 12.1
+    },
+    {
+      "powiat": "sejneński",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 12.2,
+      "stopa_bezrobocia_2024_pct": 12.9,
+      "stopa_bezrobocia_2015_pct": 16.7
+    },
+    {
+      "powiat": "siemiatycki",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 6.5,
+      "stopa_bezrobocia_2024_pct": 6.4,
+      "stopa_bezrobocia_2015_pct": 10
+    },
+    {
+      "powiat": "sokólski",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 11.5,
+      "stopa_bezrobocia_2024_pct": 10.9,
+      "stopa_bezrobocia_2015_pct": 15
+    },
+    {
+      "powiat": "suwalski",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 5.9,
+      "stopa_bezrobocia_2024_pct": 5.5,
+      "stopa_bezrobocia_2015_pct": 7.1
+    },
+    {
+      "powiat": "wysokomazowiecki",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 7,
+      "stopa_bezrobocia_2024_pct": 7.1,
+      "stopa_bezrobocia_2015_pct": 7.7
+    },
+    {
+      "powiat": "zambrowski",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 7.3,
+      "stopa_bezrobocia_2024_pct": 6.5,
+      "stopa_bezrobocia_2015_pct": 12
+    },
+    {
+      "powiat": "łomżyński",
+      "wojewodztwo": "podlaskie",
+      "stopa_bezrobocia_2025_pct": 5.9,
+      "stopa_bezrobocia_2024_pct": 5.1,
+      "stopa_bezrobocia_2015_pct": 11.5
+    },
+    {
+      "powiat": "bytowski",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 9.4,
+      "stopa_bezrobocia_2024_pct": 8.6,
+      "stopa_bezrobocia_2015_pct": 17.6
+    },
+    {
+      "powiat": "chojnicki",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 9.5,
+      "stopa_bezrobocia_2024_pct": 8.5,
+      "stopa_bezrobocia_2015_pct": 14.4
+    },
+    {
+      "powiat": "człuchowski",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 11,
+      "stopa_bezrobocia_2024_pct": 9.9,
+      "stopa_bezrobocia_2015_pct": 18.8
+    },
+    {
+      "powiat": "gdański",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 4.2,
+      "stopa_bezrobocia_2024_pct": 3.6,
+      "stopa_bezrobocia_2015_pct": 6.1
+    },
+    {
+      "powiat": "kartuski",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 3.3,
+      "stopa_bezrobocia_2024_pct": 2.4,
+      "stopa_bezrobocia_2015_pct": 5.4
+    },
+    {
+      "powiat": "kościerski",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 8.3,
+      "stopa_bezrobocia_2024_pct": 7.2,
+      "stopa_bezrobocia_2015_pct": 10.5
+    },
+    {
+      "powiat": "kwidzyński",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 8.2,
+      "stopa_bezrobocia_2024_pct": 7.6,
+      "stopa_bezrobocia_2015_pct": 9.1
+    },
+    {
+      "powiat": "lęborski",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 10.3,
+      "stopa_bezrobocia_2024_pct": 10.1,
+      "stopa_bezrobocia_2015_pct": 14.7
+    },
+    {
+      "powiat": "m. Gdańsk",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 3,
+      "stopa_bezrobocia_2024_pct": 2.5,
+      "stopa_bezrobocia_2015_pct": 4
+    },
+    {
+      "powiat": "m. Gdynia",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 2.8,
+      "stopa_bezrobocia_2024_pct": 2.3,
+      "stopa_bezrobocia_2015_pct": 4.9
+    },
+    {
+      "powiat": "m. Sopot",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 2.3,
+      "stopa_bezrobocia_2024_pct": 2.1,
+      "stopa_bezrobocia_2015_pct": 3.4
+    },
+    {
+      "powiat": "m. Słupsk",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 5,
+      "stopa_bezrobocia_2024_pct": 4,
+      "stopa_bezrobocia_2015_pct": 7.9
+    },
+    {
+      "powiat": "malborski",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 10.1,
+      "stopa_bezrobocia_2024_pct": 8.5,
+      "stopa_bezrobocia_2015_pct": 19.5
+    },
+    {
+      "powiat": "nowodworski",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 12,
+      "stopa_bezrobocia_2024_pct": 10.7,
+      "stopa_bezrobocia_2015_pct": 23.4
+    },
+    {
+      "powiat": "pucki",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 6.6,
+      "stopa_bezrobocia_2024_pct": 5.5,
+      "stopa_bezrobocia_2015_pct": 12
+    },
+    {
+      "powiat": "starogardzki",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 6.7,
+      "stopa_bezrobocia_2024_pct": 5.7,
+      "stopa_bezrobocia_2015_pct": 11.4
+    },
+    {
+      "powiat": "sztumski",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 5.8,
+      "stopa_bezrobocia_2024_pct": 4.9,
+      "stopa_bezrobocia_2015_pct": 16.3
+    },
+    {
+      "powiat": "słupski",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 7.5,
+      "stopa_bezrobocia_2024_pct": 7.5,
+      "stopa_bezrobocia_2015_pct": 15.4
+    },
+    {
+      "powiat": "tczewski",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 6.3,
+      "stopa_bezrobocia_2024_pct": 5.8,
+      "stopa_bezrobocia_2015_pct": 9.1
+    },
+    {
+      "powiat": "wejherowski",
+      "wojewodztwo": "pomorskie",
+      "stopa_bezrobocia_2025_pct": 6.5,
+      "stopa_bezrobocia_2024_pct": 5.5,
+      "stopa_bezrobocia_2015_pct": 11.9
+    },
+    {
+      "powiat": "bartoszycki",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 17.5,
+      "stopa_bezrobocia_2024_pct": 16.7,
+      "stopa_bezrobocia_2015_pct": 24.4
+    },
+    {
+      "powiat": "braniewski",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 16.3,
+      "stopa_bezrobocia_2024_pct": 15,
+      "stopa_bezrobocia_2015_pct": 27.2
+    },
+    {
+      "powiat": "działdowski",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 13.7,
+      "stopa_bezrobocia_2024_pct": 12.5,
+      "stopa_bezrobocia_2015_pct": 20.8
+    },
+    {
+      "powiat": "elbląski",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 13.6,
+      "stopa_bezrobocia_2024_pct": 12.7,
+      "stopa_bezrobocia_2015_pct": 22.9
+    },
+    {
+      "powiat": "ełcki",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 10.9,
+      "stopa_bezrobocia_2024_pct": 10.7,
+      "stopa_bezrobocia_2015_pct": 19.1
+    },
+    {
+      "powiat": "giżycki",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 10.6,
+      "stopa_bezrobocia_2024_pct": 9.1,
+      "stopa_bezrobocia_2015_pct": 16
+    },
+    {
+      "powiat": "gołdapski",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 8.5,
+      "stopa_bezrobocia_2024_pct": 8,
+      "stopa_bezrobocia_2015_pct": 19.1
+    },
+    {
+      "powiat": "iławski",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 5.4,
+      "stopa_bezrobocia_2024_pct": 4.2,
+      "stopa_bezrobocia_2015_pct": 7.3
+    },
+    {
+      "powiat": "kętrzyński",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 17.6,
+      "stopa_bezrobocia_2024_pct": 17,
+      "stopa_bezrobocia_2015_pct": 27.4
+    },
+    {
+      "powiat": "lidzbarski",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 12.7,
+      "stopa_bezrobocia_2024_pct": 11.3,
+      "stopa_bezrobocia_2015_pct": 22.2
+    },
+    {
+      "powiat": "m. Elbląg",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 7.9,
+      "stopa_bezrobocia_2024_pct": 6.5,
+      "stopa_bezrobocia_2015_pct": 12.9
+    },
+    {
+      "powiat": "m. Olsztyn",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 2.7,
+      "stopa_bezrobocia_2024_pct": 2,
+      "stopa_bezrobocia_2015_pct": 5.8
+    },
+    {
+      "powiat": "mrągowski",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 10.1,
+      "stopa_bezrobocia_2024_pct": 8.2,
+      "stopa_bezrobocia_2015_pct": 17.5
+    },
+    {
+      "powiat": "nidzicki",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 8.5,
+      "stopa_bezrobocia_2024_pct": 6.9,
+      "stopa_bezrobocia_2015_pct": 14.8
+    },
+    {
+      "powiat": "nowomiejski",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 12.2,
+      "stopa_bezrobocia_2024_pct": 10.5,
+      "stopa_bezrobocia_2015_pct": 14.6
+    },
+    {
+      "powiat": "olecki",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 13.5,
+      "stopa_bezrobocia_2024_pct": 12.7,
+      "stopa_bezrobocia_2015_pct": 18.5
+    },
+    {
+      "powiat": "olsztyński",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 6.8,
+      "stopa_bezrobocia_2024_pct": 6.2,
+      "stopa_bezrobocia_2015_pct": 17.5
+    },
+    {
+      "powiat": "ostródzki",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 10.2,
+      "stopa_bezrobocia_2024_pct": 9.4,
+      "stopa_bezrobocia_2015_pct": 16.4
+    },
+    {
+      "powiat": "piski",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 13.6,
+      "stopa_bezrobocia_2024_pct": 12.8,
+      "stopa_bezrobocia_2015_pct": 26.8
+    },
+    {
+      "powiat": "szczycieński",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 11.1,
+      "stopa_bezrobocia_2024_pct": 9.5,
+      "stopa_bezrobocia_2015_pct": 17.3
+    },
+    {
+      "powiat": "węgorzewski",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "stopa_bezrobocia_2025_pct": 13.2,
+      "stopa_bezrobocia_2024_pct": 13,
+      "stopa_bezrobocia_2015_pct": 24.6
+    },
+    {
+      "powiat": "chodzieski",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 7.9,
+      "stopa_bezrobocia_2024_pct": 7.6,
+      "stopa_bezrobocia_2015_pct": 11.2
+    },
+    {
+      "powiat": "czarnkowsko-trzcianecki",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 6.4,
+      "stopa_bezrobocia_2024_pct": 5,
+      "stopa_bezrobocia_2015_pct": 8.3
+    },
+    {
+      "powiat": "gnieźnieński",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 5.3,
+      "stopa_bezrobocia_2024_pct": 4.5,
+      "stopa_bezrobocia_2015_pct": 9.5
+    },
+    {
+      "powiat": "gostyński",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 5,
+      "stopa_bezrobocia_2024_pct": 4.9,
+      "stopa_bezrobocia_2015_pct": 8.3
+    },
+    {
+      "powiat": "grodziski",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 5,
+      "stopa_bezrobocia_2024_pct": 4.6,
+      "stopa_bezrobocia_2015_pct": 6.3
+    },
+    {
+      "powiat": "jarociński",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 5.7,
+      "stopa_bezrobocia_2024_pct": 4.6,
+      "stopa_bezrobocia_2015_pct": 8.9
+    },
+    {
+      "powiat": "kaliski",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 4.1,
+      "stopa_bezrobocia_2024_pct": 3.5,
+      "stopa_bezrobocia_2015_pct": 5.2
+    },
+    {
+      "powiat": "kolski",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 4.8,
+      "stopa_bezrobocia_2024_pct": 3.8,
+      "stopa_bezrobocia_2015_pct": 12.8
+    },
+    {
+      "powiat": "koniński",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 9.6,
+      "stopa_bezrobocia_2024_pct": 8.5,
+      "stopa_bezrobocia_2015_pct": 15
+    },
+    {
+      "powiat": "kościański",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 3.5,
+      "stopa_bezrobocia_2024_pct": 3.1,
+      "stopa_bezrobocia_2015_pct": 5.8
+    },
+    {
+      "powiat": "krotoszyński",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 3.2,
+      "stopa_bezrobocia_2024_pct": 2.7,
+      "stopa_bezrobocia_2015_pct": 5.8
+    },
+    {
+      "powiat": "kępiński",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 1.6,
+      "stopa_bezrobocia_2024_pct": 1.5,
+      "stopa_bezrobocia_2015_pct": 2.6
+    },
+    {
+      "powiat": "leszczyński",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 3.4,
+      "stopa_bezrobocia_2024_pct": 2.6,
+      "stopa_bezrobocia_2015_pct": 5.1
+    },
+    {
+      "powiat": "m. Kalisz",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 4.3,
+      "stopa_bezrobocia_2024_pct": 3.7,
+      "stopa_bezrobocia_2015_pct": 5.5
+    },
+    {
+      "powiat": "m. Konin",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 7,
+      "stopa_bezrobocia_2024_pct": 5.9,
+      "stopa_bezrobocia_2015_pct": 11.2
+    },
+    {
+      "powiat": "m. Leszno",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 3.7,
+      "stopa_bezrobocia_2024_pct": 3.1,
+      "stopa_bezrobocia_2015_pct": 5.6
+    },
+    {
+      "powiat": "m. Poznań",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 1.4,
+      "stopa_bezrobocia_2024_pct": 1,
+      "stopa_bezrobocia_2015_pct": 2.4
+    },
+    {
+      "powiat": "międzychodzki",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 5.8,
+      "stopa_bezrobocia_2024_pct": 5,
+      "stopa_bezrobocia_2015_pct": 7.2
+    },
+    {
+      "powiat": "nowotomyski",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 2.9,
+      "stopa_bezrobocia_2024_pct": 2.2,
+      "stopa_bezrobocia_2015_pct": 3.9
+    },
+    {
+      "powiat": "obornicki",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 4.2,
+      "stopa_bezrobocia_2024_pct": 3.2,
+      "stopa_bezrobocia_2015_pct": 6.7
+    },
+    {
+      "powiat": "ostrowski",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 3.8,
+      "stopa_bezrobocia_2024_pct": 2.9,
+      "stopa_bezrobocia_2015_pct": 5.9
+    },
+    {
+      "powiat": "ostrzeszowski",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 4.2,
+      "stopa_bezrobocia_2024_pct": 3.6,
+      "stopa_bezrobocia_2015_pct": 6.8
+    },
+    {
+      "powiat": "pilski",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 5.6,
+      "stopa_bezrobocia_2024_pct": 4.7,
+      "stopa_bezrobocia_2015_pct": 8
+    },
+    {
+      "powiat": "pleszewski",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 4.3,
+      "stopa_bezrobocia_2024_pct": 3.5,
+      "stopa_bezrobocia_2015_pct": 6.8
+    },
+    {
+      "powiat": "poznański",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 1.2,
+      "stopa_bezrobocia_2024_pct": 1,
+      "stopa_bezrobocia_2015_pct": 2.7
+    },
+    {
+      "powiat": "rawicki",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 4.1,
+      "stopa_bezrobocia_2024_pct": 3.5,
+      "stopa_bezrobocia_2015_pct": 7
+    },
+    {
+      "powiat": "szamotulski",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 4,
+      "stopa_bezrobocia_2024_pct": 3.5,
+      "stopa_bezrobocia_2015_pct": 5.9
+    },
+    {
+      "powiat": "słupecki",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 7.9,
+      "stopa_bezrobocia_2024_pct": 7.3,
+      "stopa_bezrobocia_2015_pct": 11.3
+    },
+    {
+      "powiat": "turecki",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 5,
+      "stopa_bezrobocia_2024_pct": 3.7,
+      "stopa_bezrobocia_2015_pct": 7
+    },
+    {
+      "powiat": "wolsztyński",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 2.3,
+      "stopa_bezrobocia_2024_pct": 1.5,
+      "stopa_bezrobocia_2015_pct": 3.9
+    },
+    {
+      "powiat": "wrzesiński",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 3.9,
+      "stopa_bezrobocia_2024_pct": 3.4,
+      "stopa_bezrobocia_2015_pct": 9.3
+    },
+    {
+      "powiat": "wągrowiecki",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 6.4,
+      "stopa_bezrobocia_2024_pct": 5.4,
+      "stopa_bezrobocia_2015_pct": 10.6
+    },
+    {
+      "powiat": "złotowski",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 5.3,
+      "stopa_bezrobocia_2024_pct": 4.4,
+      "stopa_bezrobocia_2015_pct": 12.1
+    },
+    {
+      "powiat": "średzki",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 6.5,
+      "stopa_bezrobocia_2024_pct": 5.5,
+      "stopa_bezrobocia_2015_pct": 10.9
+    },
+    {
+      "powiat": "śremski",
+      "wojewodztwo": "wielkopolskie",
+      "stopa_bezrobocia_2025_pct": 3.4,
+      "stopa_bezrobocia_2024_pct": 2.9,
+      "stopa_bezrobocia_2015_pct": 5.5
+    },
+    {
+      "powiat": "białogardzki",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 17.4,
+      "stopa_bezrobocia_2024_pct": 16.6,
+      "stopa_bezrobocia_2015_pct": 25.5
+    },
+    {
+      "powiat": "choszczeński",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 16.9,
+      "stopa_bezrobocia_2024_pct": 16.2,
+      "stopa_bezrobocia_2015_pct": 23.4
+    },
+    {
+      "powiat": "drawski",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 12.6,
+      "stopa_bezrobocia_2024_pct": 11.5,
+      "stopa_bezrobocia_2015_pct": 21.7
+    },
+    {
+      "powiat": "goleniowski",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 5.3,
+      "stopa_bezrobocia_2024_pct": 4.3,
+      "stopa_bezrobocia_2015_pct": 9
+    },
+    {
+      "powiat": "gryficki",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 10.2,
+      "stopa_bezrobocia_2024_pct": 8.7,
+      "stopa_bezrobocia_2015_pct": 21.3
+    },
+    {
+      "powiat": "gryfiński",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 7.3,
+      "stopa_bezrobocia_2024_pct": 6.7,
+      "stopa_bezrobocia_2015_pct": 15.8
+    },
+    {
+      "powiat": "kamieński",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 13.8,
+      "stopa_bezrobocia_2024_pct": 13.3,
+      "stopa_bezrobocia_2015_pct": 19.6
+    },
+    {
+      "powiat": "koszaliński",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 12.1,
+      "stopa_bezrobocia_2024_pct": 11.1,
+      "stopa_bezrobocia_2015_pct": 21.1
+    },
+    {
+      "powiat": "kołobrzeski",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 3.5,
+      "stopa_bezrobocia_2024_pct": 2.3,
+      "stopa_bezrobocia_2015_pct": 8.9
+    },
+    {
+      "powiat": "m. Koszalin",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 5.4,
+      "stopa_bezrobocia_2024_pct": 4.6,
+      "stopa_bezrobocia_2015_pct": 8.4
+    },
+    {
+      "powiat": "m. Szczecin",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 3.9,
+      "stopa_bezrobocia_2024_pct": 3.3,
+      "stopa_bezrobocia_2015_pct": 6.8
+    },
+    {
+      "powiat": "m. Świnoujście",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 5.3,
+      "stopa_bezrobocia_2024_pct": 4.5,
+      "stopa_bezrobocia_2015_pct": 7
+    },
+    {
+      "powiat": "myśliborski",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 8.5,
+      "stopa_bezrobocia_2024_pct": 7,
+      "stopa_bezrobocia_2015_pct": 12.1
+    },
+    {
+      "powiat": "policki",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 4.1,
+      "stopa_bezrobocia_2024_pct": 3.5,
+      "stopa_bezrobocia_2015_pct": 9.1
+    },
+    {
+      "powiat": "pyrzycki",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 11.6,
+      "stopa_bezrobocia_2024_pct": 11,
+      "stopa_bezrobocia_2015_pct": 20.4
+    },
+    {
+      "powiat": "stargardzki",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 8.2,
+      "stopa_bezrobocia_2024_pct": 7.1,
+      "stopa_bezrobocia_2015_pct": 14.4
+    },
+    {
+      "powiat": "szczecinecki",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 14,
+      "stopa_bezrobocia_2024_pct": 13.4,
+      "stopa_bezrobocia_2015_pct": 22.2
+    },
+    {
+      "powiat": "sławieński",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 15.9,
+      "stopa_bezrobocia_2024_pct": 14,
+      "stopa_bezrobocia_2015_pct": 20
+    },
+    {
+      "powiat": "wałecki",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 11,
+      "stopa_bezrobocia_2024_pct": 9.8,
+      "stopa_bezrobocia_2015_pct": 14.8
+    },
+    {
+      "powiat": "łobeski",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 15.4,
+      "stopa_bezrobocia_2024_pct": 15,
+      "stopa_bezrobocia_2015_pct": 23.9
+    },
+    {
+      "powiat": "świdwiński",
+      "wojewodztwo": "zachodniopomorskie",
+      "stopa_bezrobocia_2025_pct": 15.1,
+      "stopa_bezrobocia_2024_pct": 13.6,
+      "stopa_bezrobocia_2015_pct": 21.7
+    },
+    {
+      "powiat": "bełchatowski",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 5.2,
+      "stopa_bezrobocia_2024_pct": 4.6,
+      "stopa_bezrobocia_2015_pct": 8.8
+    },
+    {
+      "powiat": "brzeziński",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 8,
+      "stopa_bezrobocia_2024_pct": 6.9,
+      "stopa_bezrobocia_2015_pct": 12.5
+    },
+    {
+      "powiat": "kutnowski",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 8.1,
+      "stopa_bezrobocia_2024_pct": 7.8,
+      "stopa_bezrobocia_2015_pct": 14.2
+    },
+    {
+      "powiat": "m. Piotrków Trybunalski",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 6,
+      "stopa_bezrobocia_2024_pct": 5.5,
+      "stopa_bezrobocia_2015_pct": 9.3
+    },
+    {
+      "powiat": "m. Skierniewice",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 4.6,
+      "stopa_bezrobocia_2024_pct": 4.4,
+      "stopa_bezrobocia_2015_pct": 9.1
+    },
+    {
+      "powiat": "m. Łódź",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 5.5,
+      "stopa_bezrobocia_2024_pct": 4.5,
+      "stopa_bezrobocia_2015_pct": 9.5
+    },
+    {
+      "powiat": "opoczyński",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 9.7,
+      "stopa_bezrobocia_2024_pct": 8.6,
+      "stopa_bezrobocia_2015_pct": 10
+    },
+    {
+      "powiat": "pabianicki",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 6.6,
+      "stopa_bezrobocia_2024_pct": 5.9,
+      "stopa_bezrobocia_2015_pct": 11.4
+    },
+    {
+      "powiat": "pajęczański",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 8.7,
+      "stopa_bezrobocia_2024_pct": 8,
+      "stopa_bezrobocia_2015_pct": 9.6
+    },
+    {
+      "powiat": "piotrkowski",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 7,
+      "stopa_bezrobocia_2024_pct": 6.6,
+      "stopa_bezrobocia_2015_pct": 9.8
+    },
+    {
+      "powiat": "poddębicki",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 7.7,
+      "stopa_bezrobocia_2024_pct": 7,
+      "stopa_bezrobocia_2015_pct": 11.4
+    },
+    {
+      "powiat": "radomszczański",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 6,
+      "stopa_bezrobocia_2024_pct": 4.9,
+      "stopa_bezrobocia_2015_pct": 11.2
+    },
+    {
+      "powiat": "rawski",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 3.3,
+      "stopa_bezrobocia_2024_pct": 2.9,
+      "stopa_bezrobocia_2015_pct": 6.7
+    },
+    {
+      "powiat": "sieradzki",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 6.3,
+      "stopa_bezrobocia_2024_pct": 5.2,
+      "stopa_bezrobocia_2015_pct": 10.6
+    },
+    {
+      "powiat": "skierniewicki",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 4.4,
+      "stopa_bezrobocia_2024_pct": 4,
+      "stopa_bezrobocia_2015_pct": 6.5
+    },
+    {
+      "powiat": "tomaszowski",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 8.9,
+      "stopa_bezrobocia_2024_pct": 8.1,
+      "stopa_bezrobocia_2015_pct": 11.6
+    },
+    {
+      "powiat": "wieluński",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 6.7,
+      "stopa_bezrobocia_2024_pct": 5.7,
+      "stopa_bezrobocia_2015_pct": 10
+    },
+    {
+      "powiat": "wieruszowski",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 4.8,
+      "stopa_bezrobocia_2024_pct": 4.7,
+      "stopa_bezrobocia_2015_pct": 7.6
+    },
+    {
+      "powiat": "zduńskowolski",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 8.1,
+      "stopa_bezrobocia_2024_pct": 7.1,
+      "stopa_bezrobocia_2015_pct": 12.6
+    },
+    {
+      "powiat": "zgierski",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 6.4,
+      "stopa_bezrobocia_2024_pct": 5.5,
+      "stopa_bezrobocia_2015_pct": 12.6
+    },
+    {
+      "powiat": "łaski",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 9.4,
+      "stopa_bezrobocia_2024_pct": 8,
+      "stopa_bezrobocia_2015_pct": 13.2
+    },
+    {
+      "powiat": "łowicki",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 5.6,
+      "stopa_bezrobocia_2024_pct": 4.6,
+      "stopa_bezrobocia_2015_pct": 8.5
+    },
+    {
+      "powiat": "łódzki wschodni",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 6.1,
+      "stopa_bezrobocia_2024_pct": 5.4,
+      "stopa_bezrobocia_2015_pct": 10.1
+    },
+    {
+      "powiat": "łęczycki",
+      "wojewodztwo": "łódzkie",
+      "stopa_bezrobocia_2025_pct": 6.4,
+      "stopa_bezrobocia_2024_pct": 5.4,
+      "stopa_bezrobocia_2015_pct": 12.3
+    },
+    {
+      "powiat": "bielski",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 3.5,
+      "stopa_bezrobocia_2024_pct": 3.2,
+      "stopa_bezrobocia_2015_pct": 7.2
+    },
+    {
+      "powiat": "bieruńsko-lędziński",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 1.9,
+      "stopa_bezrobocia_2024_pct": 1.4,
+      "stopa_bezrobocia_2015_pct": 4
+    },
+    {
+      "powiat": "będziński",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 6.4,
+      "stopa_bezrobocia_2024_pct": 5.4,
+      "stopa_bezrobocia_2015_pct": 13.1
+    },
+    {
+      "powiat": "cieszyński",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 5,
+      "stopa_bezrobocia_2024_pct": 4.8,
+      "stopa_bezrobocia_2015_pct": 7.4
+    },
+    {
+      "powiat": "częstochowski",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 7.4,
+      "stopa_bezrobocia_2024_pct": 6.5,
+      "stopa_bezrobocia_2015_pct": 14.7
+    },
+    {
+      "powiat": "gliwicki",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 4.5,
+      "stopa_bezrobocia_2024_pct": 3.2,
+      "stopa_bezrobocia_2015_pct": 8.5
+    },
+    {
+      "powiat": "kłobucki",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 8,
+      "stopa_bezrobocia_2024_pct": 7.7,
+      "stopa_bezrobocia_2015_pct": 11.5
+    },
+    {
+      "powiat": "lubliniecki",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 5.6,
+      "stopa_bezrobocia_2024_pct": 5.2,
+      "stopa_bezrobocia_2015_pct": 9.8
+    },
+    {
+      "powiat": "m. Bielsko-Biała",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 2.4,
+      "stopa_bezrobocia_2024_pct": 2.1,
+      "stopa_bezrobocia_2015_pct": 4.3
+    },
+    {
+      "powiat": "m. Bytom",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 10.3,
+      "stopa_bezrobocia_2024_pct": 8,
+      "stopa_bezrobocia_2015_pct": 18.5
+    },
+    {
+      "powiat": "m. Chorzów",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 4.6,
+      "stopa_bezrobocia_2024_pct": 3.6,
+      "stopa_bezrobocia_2015_pct": 8.9
+    },
+    {
+      "powiat": "m. Częstochowa",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 4.4,
+      "stopa_bezrobocia_2024_pct": 3.6,
+      "stopa_bezrobocia_2015_pct": 8.5
+    },
+    {
+      "powiat": "m. Dąbrowa Górnicza",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 4.6,
+      "stopa_bezrobocia_2024_pct": 4.1,
+      "stopa_bezrobocia_2015_pct": 9.1
+    },
+    {
+      "powiat": "m. Gliwice",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 3,
+      "stopa_bezrobocia_2024_pct": 2.2,
+      "stopa_bezrobocia_2015_pct": 5.5
+    },
+    {
+      "powiat": "m. Jastrzębie-Zdrój",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 4.8,
+      "stopa_bezrobocia_2024_pct": 3.4,
+      "stopa_bezrobocia_2015_pct": 8.3
+    },
+    {
+      "powiat": "m. Jaworzno",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 4.4,
+      "stopa_bezrobocia_2024_pct": 3.8,
+      "stopa_bezrobocia_2015_pct": 6.9
+    },
+    {
+      "powiat": "m. Katowice",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 1.5,
+      "stopa_bezrobocia_2024_pct": 1,
+      "stopa_bezrobocia_2015_pct": 3.8
+    },
+    {
+      "powiat": "m. Mysłowice",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 5.2,
+      "stopa_bezrobocia_2024_pct": 4.2,
+      "stopa_bezrobocia_2015_pct": 7.9
+    },
+    {
+      "powiat": "m. Piekary Śląskie",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 9.3,
+      "stopa_bezrobocia_2024_pct": 7.9,
+      "stopa_bezrobocia_2015_pct": 12.2
+    },
+    {
+      "powiat": "m. Ruda Śląska",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 4,
+      "stopa_bezrobocia_2024_pct": 2.7,
+      "stopa_bezrobocia_2015_pct": 6.8
+    },
+    {
+      "powiat": "m. Rybnik",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 3.8,
+      "stopa_bezrobocia_2024_pct": 2.7,
+      "stopa_bezrobocia_2015_pct": 6.9
+    },
+    {
+      "powiat": "m. Siemianowice Śląskie",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 5.6,
+      "stopa_bezrobocia_2024_pct": 3.9,
+      "stopa_bezrobocia_2015_pct": 11.8
+    },
+    {
+      "powiat": "m. Sosnowiec",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 6.3,
+      "stopa_bezrobocia_2024_pct": 5.7,
+      "stopa_bezrobocia_2015_pct": 11.4
+    },
+    {
+      "powiat": "m. Tychy",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 2.5,
+      "stopa_bezrobocia_2024_pct": 1.8,
+      "stopa_bezrobocia_2015_pct": 3.8
+    },
+    {
+      "powiat": "m. Zabrze",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 5.4,
+      "stopa_bezrobocia_2024_pct": 4.1,
+      "stopa_bezrobocia_2015_pct": 10.5
+    },
+    {
+      "powiat": "m. Świętochłowice",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 6.3,
+      "stopa_bezrobocia_2024_pct": 4.8,
+      "stopa_bezrobocia_2015_pct": 12.1
+    },
+    {
+      "powiat": "m. Żory",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 4.5,
+      "stopa_bezrobocia_2024_pct": 3.4,
+      "stopa_bezrobocia_2015_pct": 8.4
+    },
+    {
+      "powiat": "mikołowski",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 3.6,
+      "stopa_bezrobocia_2024_pct": 3,
+      "stopa_bezrobocia_2015_pct": 5.9
+    },
+    {
+      "powiat": "myszkowski",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 5.9,
+      "stopa_bezrobocia_2024_pct": 5.6,
+      "stopa_bezrobocia_2015_pct": 13.8
+    },
+    {
+      "powiat": "pszczyński",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 3.6,
+      "stopa_bezrobocia_2024_pct": 2.9,
+      "stopa_bezrobocia_2015_pct": 4.9
+    },
+    {
+      "powiat": "raciborski",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 4.2,
+      "stopa_bezrobocia_2024_pct": 3.3,
+      "stopa_bezrobocia_2015_pct": 6.7
+    },
+    {
+      "powiat": "rybnicki",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 6.5,
+      "stopa_bezrobocia_2024_pct": 5,
+      "stopa_bezrobocia_2015_pct": 10.1
+    },
+    {
+      "powiat": "tarnogórski",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 5.1,
+      "stopa_bezrobocia_2024_pct": 4.4,
+      "stopa_bezrobocia_2015_pct": 9.3
+    },
+    {
+      "powiat": "wodzisławski",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 5.8,
+      "stopa_bezrobocia_2024_pct": 4.2,
+      "stopa_bezrobocia_2015_pct": 9.7
+    },
+    {
+      "powiat": "zawierciański",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 6.8,
+      "stopa_bezrobocia_2024_pct": 5.6,
+      "stopa_bezrobocia_2015_pct": 13.6
+    },
+    {
+      "powiat": "żywiecki",
+      "wojewodztwo": "śląskie",
+      "stopa_bezrobocia_2025_pct": 7,
+      "stopa_bezrobocia_2024_pct": 5.8,
+      "stopa_bezrobocia_2015_pct": 10.4
+    },
+    {
+      "powiat": "buski",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 5.1,
+      "stopa_bezrobocia_2024_pct": 4,
+      "stopa_bezrobocia_2015_pct": 7.1
+    },
+    {
+      "powiat": "jędrzejowski",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 7,
+      "stopa_bezrobocia_2024_pct": 6,
+      "stopa_bezrobocia_2015_pct": 11.9
+    },
+    {
+      "powiat": "kazimierski",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 11.3,
+      "stopa_bezrobocia_2024_pct": 10.3,
+      "stopa_bezrobocia_2015_pct": 10.5
+    },
+    {
+      "powiat": "kielecki",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 7.3,
+      "stopa_bezrobocia_2024_pct": 6.6,
+      "stopa_bezrobocia_2015_pct": 15.3
+    },
+    {
+      "powiat": "konecki",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 11,
+      "stopa_bezrobocia_2024_pct": 10.1,
+      "stopa_bezrobocia_2015_pct": 17.2
+    },
+    {
+      "powiat": "m. Kielce",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 5.3,
+      "stopa_bezrobocia_2024_pct": 4.5,
+      "stopa_bezrobocia_2015_pct": 8.8
+    },
+    {
+      "powiat": "opatowski",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 15.8,
+      "stopa_bezrobocia_2024_pct": 15,
+      "stopa_bezrobocia_2015_pct": 19.5
+    },
+    {
+      "powiat": "ostrowiecki",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 11.9,
+      "stopa_bezrobocia_2024_pct": 10.8,
+      "stopa_bezrobocia_2015_pct": 17.6
+    },
+    {
+      "powiat": "pińczowski",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 7.8,
+      "stopa_bezrobocia_2024_pct": 6.9,
+      "stopa_bezrobocia_2015_pct": 8.7
+    },
+    {
+      "powiat": "sandomierski",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 8.9,
+      "stopa_bezrobocia_2024_pct": 8,
+      "stopa_bezrobocia_2015_pct": 8.9
+    },
+    {
+      "powiat": "skarżyski",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 14.9,
+      "stopa_bezrobocia_2024_pct": 14.3,
+      "stopa_bezrobocia_2015_pct": 22.5
+    },
+    {
+      "powiat": "starachowicki",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 9.7,
+      "stopa_bezrobocia_2024_pct": 9.7,
+      "stopa_bezrobocia_2015_pct": 12.7
+    },
+    {
+      "powiat": "staszowski",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 7.6,
+      "stopa_bezrobocia_2024_pct": 6.7,
+      "stopa_bezrobocia_2015_pct": 9.6
+    },
+    {
+      "powiat": "włoszczowski",
+      "wojewodztwo": "świętokrzyskie",
+      "stopa_bezrobocia_2025_pct": 6.7,
+      "stopa_bezrobocia_2024_pct": 6.3,
+      "stopa_bezrobocia_2015_pct": 9
+    }
+  ],
+  "meta": {
+    "title": "Stopa bezrobocia rejestrowanego według powiatów (2025) - Free Download",
+    "description": "Stopa bezrobocia rejestrowanego (stan na koniec roku, %) we wszystkich powiatach Polski w 2025 r., z porównaniem do 2024 i 2015 r. Źródło: GUS, Bank Danych Lokalnych (zmienna 60270). Contains 380 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Stopa bezrobocia rejestrowanego według powiatów (2025) | ListBase",
+    "seo_description": "Download Stopa bezrobocia rejestrowanego według powiatów (2025) — 380 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 380 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2392"
+    ]
+  }
+}

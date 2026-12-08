@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-08T02:37:29.576Z",
-  "total_datasets": 620,
-  "total_records": 1098617,
+  "generated": "2026-12-08T02:37:38.750Z",
+  "total_datasets": 621,
+  "total_records": 1098997,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -933,6 +933,32 @@
         "xlsx": {
           "name": "pl-stopa-bezrobocia-miesieczna_PL.xlsx",
           "size": 8098
+        }
+      }
+    },
+    {
+      "id": "pl-stopa-bezrobocia-wedlug-powiatow-2025",
+      "name": "Stopa bezrobocia rejestrowanego według powiatów (2025)",
+      "category": "economy",
+      "record_count": 380,
+      "columns": [
+        "powiat",
+        "wojewodztwo",
+        "stopa_bezrobocia_2025_pct",
+        "stopa_bezrobocia_2024_pct",
+        "stopa_bezrobocia_2015_pct"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/P2392",
+      "updated": "2026-12",
+      "size": 78133,
+      "files": {
+        "csv": {
+          "name": "pl-stopa-bezrobocia-wedlug-powiatow-2025_PL.csv",
+          "size": 18082
+        },
+        "xlsx": {
+          "name": "pl-stopa-bezrobocia-wedlug-powiatow-2025_PL.xlsx",
+          "size": 18732
         }
       }
     },
