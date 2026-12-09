@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-09T02:35:31.576Z",
-  "total_datasets": 623,
-  "total_records": 1099129,
+  "generated": "2026-12-09T02:35:41.797Z",
+  "total_datasets": 624,
+  "total_records": 1099145,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -1303,6 +1303,32 @@
         "xlsx": {
           "name": "pl-uniwersytety_PL.xlsx",
           "size": 15110
+        }
+      }
+    },
+    {
+      "id": "pl-wychowanie-przedszkolne-odsetek-dzieci-wojewodztwa",
+      "name": "Odsetek dzieci objętych wychowaniem przedszkolnym według województw",
+      "category": "education",
+      "record_count": 16,
+      "columns": [
+        "wojewodztwo",
+        "odsetek_3_5_lat_2015",
+        "odsetek_3_5_lat_2025",
+        "odsetek_6_lat_2025",
+        "odsetek_3_6_lat_2025"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+      "updated": "2026-12",
+      "size": 5359,
+      "files": {
+        "csv": {
+          "name": "pl-wychowanie-przedszkolne-odsetek-dzieci-wojewodztwa_PL.csv",
+          "size": 802
+        },
+        "xlsx": {
+          "name": "pl-wychowanie-przedszkolne-odsetek-dzieci-wojewodztwa_PL.xlsx",
+          "size": 7353
         }
       }
     },

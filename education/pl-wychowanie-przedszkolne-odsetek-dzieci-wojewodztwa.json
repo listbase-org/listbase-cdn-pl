@@ -1,0 +1,163 @@
+{
+  "id": "pl-wychowanie-przedszkolne-odsetek-dzieci-wojewodztwa",
+  "name": "Odsetek dzieci objętych wychowaniem przedszkolnym według województw",
+  "title": "Odsetek dzieci objętych wychowaniem przedszkolnym według województw",
+  "description": "Odsetek dzieci objętych wychowaniem przedszkolnym w wieku 3–5 lat (2015 i 2025), 6 lat oraz 3–6 lat (2025) według województw (wartości powyżej 100% wynikają z metodologii GUS – odniesienia do liczby dzieci zamieszkałych w danym województwie). Źródło: GUS, Bank Danych Lokalnych.",
+  "category": "education",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "odsetek_3_5_lat_2015",
+      "label": "Odsetek 3 5 Lat 2015",
+      "type": "number"
+    },
+    {
+      "key": "odsetek_3_5_lat_2025",
+      "label": "Odsetek 3 5 Lat 2025",
+      "type": "number"
+    },
+    {
+      "key": "odsetek_6_lat_2025",
+      "label": "Odsetek 6 Lat 2025",
+      "type": "number"
+    },
+    {
+      "key": "odsetek_3_6_lat_2025",
+      "label": "Odsetek 3 6 Lat 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "wojewodztwo": "opolskie",
+      "odsetek_3_5_lat_2015": 89.7,
+      "odsetek_3_5_lat_2025": 97.8,
+      "odsetek_6_lat_2025": 103.4,
+      "odsetek_3_6_lat_2025": 99.4
+    },
+    {
+      "wojewodztwo": "śląskie",
+      "odsetek_3_5_lat_2015": 87.9,
+      "odsetek_3_5_lat_2025": 97,
+      "odsetek_6_lat_2025": 103.3,
+      "odsetek_3_6_lat_2025": 98.7
+    },
+    {
+      "wojewodztwo": "mazowieckie",
+      "odsetek_3_5_lat_2015": 89.6,
+      "odsetek_3_5_lat_2025": 96.7,
+      "odsetek_6_lat_2025": 104.2,
+      "odsetek_3_6_lat_2025": 98.7
+    },
+    {
+      "wojewodztwo": "wielkopolskie",
+      "odsetek_3_5_lat_2015": 87.6,
+      "odsetek_3_5_lat_2025": 96.1,
+      "odsetek_6_lat_2025": 103.5,
+      "odsetek_3_6_lat_2025": 98.1
+    },
+    {
+      "wojewodztwo": "łódzkie",
+      "odsetek_3_5_lat_2015": 84.7,
+      "odsetek_3_5_lat_2025": 96.1,
+      "odsetek_6_lat_2025": 102.1,
+      "odsetek_3_6_lat_2025": 97.7
+    },
+    {
+      "wojewodztwo": "małopolskie",
+      "odsetek_3_5_lat_2015": 84.1,
+      "odsetek_3_5_lat_2025": 95.2,
+      "odsetek_6_lat_2025": 102.1,
+      "odsetek_3_6_lat_2025": 97.1
+    },
+    {
+      "wojewodztwo": "dolnośląskie",
+      "odsetek_3_5_lat_2015": 84.8,
+      "odsetek_3_5_lat_2025": 95.1,
+      "odsetek_6_lat_2025": 103.8,
+      "odsetek_3_6_lat_2025": 97.4
+    },
+    {
+      "wojewodztwo": "lubuskie",
+      "odsetek_3_5_lat_2015": 83.2,
+      "odsetek_3_5_lat_2025": 95.1,
+      "odsetek_6_lat_2025": 104.6,
+      "odsetek_3_6_lat_2025": 97.8
+    },
+    {
+      "wojewodztwo": "podkarpackie",
+      "odsetek_3_5_lat_2015": 79.3,
+      "odsetek_3_5_lat_2025": 94.9,
+      "odsetek_6_lat_2025": 99.9,
+      "odsetek_3_6_lat_2025": 96.3
+    },
+    {
+      "wojewodztwo": "podlaskie",
+      "odsetek_3_5_lat_2015": 81.3,
+      "odsetek_3_5_lat_2025": 94.6,
+      "odsetek_6_lat_2025": 102,
+      "odsetek_3_6_lat_2025": 96.7
+    },
+    {
+      "wojewodztwo": "świętokrzyskie",
+      "odsetek_3_5_lat_2015": 80.6,
+      "odsetek_3_5_lat_2025": 94.3,
+      "odsetek_6_lat_2025": 99.6,
+      "odsetek_3_6_lat_2025": 95.8
+    },
+    {
+      "wojewodztwo": "lubelskie",
+      "odsetek_3_5_lat_2015": 81.8,
+      "odsetek_3_5_lat_2025": 94.1,
+      "odsetek_6_lat_2025": 100.6,
+      "odsetek_3_6_lat_2025": 95.9
+    },
+    {
+      "wojewodztwo": "zachodniopomorskie",
+      "odsetek_3_5_lat_2015": 79.9,
+      "odsetek_3_5_lat_2025": 92.8,
+      "odsetek_6_lat_2025": 102.5,
+      "odsetek_3_6_lat_2025": 95.5
+    },
+    {
+      "wojewodztwo": "warmińsko-mazurskie",
+      "odsetek_3_5_lat_2015": 74.8,
+      "odsetek_3_5_lat_2025": 91.9,
+      "odsetek_6_lat_2025": 99.4,
+      "odsetek_3_6_lat_2025": 94
+    },
+    {
+      "wojewodztwo": "pomorskie",
+      "odsetek_3_5_lat_2015": 80.3,
+      "odsetek_3_5_lat_2025": 91.4,
+      "odsetek_6_lat_2025": 103.2,
+      "odsetek_3_6_lat_2025": 94.7
+    },
+    {
+      "wojewodztwo": "kujawsko-pomorskie",
+      "odsetek_3_5_lat_2015": 77.6,
+      "odsetek_3_5_lat_2025": 91,
+      "odsetek_6_lat_2025": 101.1,
+      "odsetek_3_6_lat_2025": 93.8
+    }
+  ],
+  "meta": {
+    "title": "Odsetek dzieci objętych wychowaniem przedszkolnym według województw - Free Download",
+    "description": "Odsetek dzieci objętych wychowaniem przedszkolnym w wieku 3–5 lat (2015 i 2025), 6 lat oraz 3–6 lat (2025) według województw (wartości powyżej 100% wynikają z metodologii GUS – odniesienia do liczby dzieci zamieszkałych w danym województwie). Źródło: GUS, Bank Danych Lokalnych. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Odsetek dzieci objętych wychowaniem przedszkolnym według województw | ListBase",
+    "seo_description": "Download Odsetek dzieci objętych wychowaniem przedszkolnym według województw — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat"
+    ]
+  }
+}
