@@ -1,0 +1,621 @@
+{
+  "id": "pl-krajowa-lista-niematerialnego-dziedzictwa",
+  "name": "Krajowa lista niematerialnego dziedzictwa kulturowego",
+  "title": "Krajowa lista niematerialnego dziedzictwa kulturowego",
+  "description": "Elementy wpisane na Krajową listę niematerialnego dziedzictwa kulturowego prowadzoną przez Ministerstwo Kultury i Narodowy Instytut Dziedzictwa (tradycje, rzemiosło, obrzędy, tańce) wraz z numerem i datą wpisu.",
+  "category": "culture",
+  "source": "https://pl.wikipedia.org/wiki/Krajowa_lista_niematerialnego_dziedzictwa_kulturowego",
+  "source_url": "https://pl.wikipedia.org/wiki/Krajowa_lista_niematerialnego_dziedzictwa_kulturowego",
+  "updated": "2026-12",
+  "record_count": 116,
+  "columns": [
+    {
+      "key": "nr",
+      "label": "Nr",
+      "type": "number"
+    },
+    {
+      "key": "nazwa",
+      "label": "Nazwa",
+      "type": "string"
+    },
+    {
+      "key": "data_wpisu",
+      "label": "Data Wpisu",
+      "type": "date"
+    }
+  ],
+  "rows": [
+    {
+      "nr": 1,
+      "nazwa": "Rusznikarstwo artystyczne i historyczne – wyroby według tradycyjnej szkoły cieszyńskiej",
+      "data_wpisu": "2014-05-23"
+    },
+    {
+      "nr": 2,
+      "nazwa": "Szopkarstwo krakowskie",
+      "data_wpisu": "2014-05-23"
+    },
+    {
+      "nr": 3,
+      "nazwa": "Pochód Lajkonika",
+      "data_wpisu": "2014-05-23"
+    },
+    {
+      "nr": 4,
+      "nazwa": "Flisackie tradycje w Ulanowie",
+      "data_wpisu": "2014-05-23"
+    },
+    {
+      "nr": 5,
+      "nazwa": "Procesja Bożego Ciała w Łowiczu",
+      "data_wpisu": "2014-05-23"
+    },
+    {
+      "nr": 6,
+      "nazwa": "Język esperanto jako nośnik kultury esperanckiej",
+      "data_wpisu": "2014-10-31"
+    },
+    {
+      "nr": 7,
+      "nazwa": "Umiejętność wytwarzania instrumentu i praktyka gry na kozie (dudach podhalańskich)",
+      "data_wpisu": "2014-12-16"
+    },
+    {
+      "nr": 8,
+      "nazwa": "Hafciarstwo kaszubskie szkoły żukowskiej (Kaszëbsczé wësziwanié żukòwsczégò sztélu)",
+      "data_wpisu": "2015-10-12"
+    },
+    {
+      "nr": 9,
+      "nazwa": "Sokolnictwo – żywa tradycja",
+      "data_wpisu": "2015-10-12"
+    },
+    {
+      "nr": 10,
+      "nazwa": "Polskie tańce narodowe – polonez, mazur, kujawiak, oberek, krakowiak",
+      "data_wpisu": "2015-10-12"
+    },
+    {
+      "nr": 11,
+      "nazwa": "Uroczystości odpustowe ku czci św. Rocha z obrzędem błogosławieństwa zwierząt w Mikstacie",
+      "data_wpisu": "2015-12-03"
+    },
+    {
+      "nr": 12,
+      "nazwa": "Tradycyjna technika ludwisarska stosowana w ludwisarni Felczyńskich w Taciszowie",
+      "data_wpisu": "2015-12-03"
+    },
+    {
+      "nr": 13,
+      "nazwa": "Przywołówki dyngusowe w Szymborzu",
+      "data_wpisu": "2016-03-16"
+    },
+    {
+      "nr": 14,
+      "nazwa": "Gwara warmińska jako nośnik tradycji ustnych",
+      "data_wpisu": "2016-03-10"
+    },
+    {
+      "nr": 15,
+      "nazwa": "Zabawkarstwo żywiecko-suskie",
+      "data_wpisu": "2016-06-04"
+    },
+    {
+      "nr": 16,
+      "nazwa": "Bartnictwo",
+      "data_wpisu": "2016-06-04"
+    },
+    {
+      "nr": 17,
+      "nazwa": "Perebory – nadbużańskie tradycje tkackie",
+      "data_wpisu": "2016-06-04"
+    },
+    {
+      "nr": 18,
+      "nazwa": "Krakowska koronka klockowa",
+      "data_wpisu": "2016-10-26"
+    },
+    {
+      "nr": 19,
+      "nazwa": "Tradycje kulturowe Biskupizny",
+      "data_wpisu": "2016-12-05"
+    },
+    {
+      "nr": 20,
+      "nazwa": "Kolędowanie Dziadów Noworocznych na Żywiecczyźnie",
+      "data_wpisu": "2016-12-05"
+    },
+    {
+      "nr": 21,
+      "nazwa": "„ Turki ” grodziskie",
+      "data_wpisu": "2017-06-01"
+    },
+    {
+      "nr": 22,
+      "nazwa": "Tradycje wytwarzania koronki koniakowskiej",
+      "data_wpisu": "2017-06-01"
+    },
+    {
+      "nr": 23,
+      "nazwa": "Tradycje dudziarskie w Wielkopolsce",
+      "data_wpisu": "2017-07-31"
+    },
+    {
+      "nr": 24,
+      "nazwa": "Umiejętność wyplatania kosza \"kabłącoka\" w Lucimi",
+      "data_wpisu": "2017-07-31"
+    },
+    {
+      "nr": 25,
+      "nazwa": "Tradycje weselne z Szamotuł i okolic",
+      "data_wpisu": "2017-07-31"
+    },
+    {
+      "nr": 26,
+      "nazwa": "Wyścigi kumoterek",
+      "data_wpisu": "2017-10-27"
+    },
+    {
+      "nr": 27,
+      "nazwa": "Umiejętność gry na dudach żywieckich i ich wytwarzanie",
+      "data_wpisu": "2017-10-27"
+    },
+    {
+      "nr": 28,
+      "nazwa": "Procesja Bożego Ciała z tradycją kwietnych dywanów w Spycimierzu",
+      "data_wpisu": "2018-02-14"
+    },
+    {
+      "nr": 29,
+      "nazwa": "Gajdy – umiejętność wytwarzania instrumentu i praktyka gry",
+      "data_wpisu": "2018-02-14"
+    },
+    {
+      "nr": 30,
+      "nazwa": "Barbórka górników węgla kamiennego na Górnym Śląsku",
+      "data_wpisu": "2018-07-10"
+    },
+    {
+      "nr": 31,
+      "nazwa": "Plecionkarstwo w Polsce",
+      "data_wpisu": "2018-07-10"
+    },
+    {
+      "nr": 32,
+      "nazwa": "Tradycje kulturowe Bambrów Poznańskich",
+      "data_wpisu": "2018-07-10"
+    },
+    {
+      "nr": 33,
+      "nazwa": "Kroszonkarstwo opolskie",
+      "data_wpisu": "2019-08-14"
+    },
+    {
+      "nr": 34,
+      "nazwa": "Umiejętność ręcznego malowania wzoru opolskiego",
+      "data_wpisu": "2019-08-14"
+    },
+    {
+      "nr": 35,
+      "nazwa": "Zwyczaj wodzenia niedźwiedzia na Śląsku Opolskim",
+      "data_wpisu": "2019-08-14"
+    },
+    {
+      "nr": 36,
+      "nazwa": "Polonez – taniec polski",
+      "data_wpisu": "2019-08-14"
+    },
+    {
+      "nr": 37,
+      "nazwa": "Kaszubska Gwiôzdka",
+      "data_wpisu": "2019-08-27"
+    },
+    {
+      "nr": 38,
+      "nazwa": "Wycinankarstwo kurpiowskie z Puszczy Zielonej",
+      "data_wpisu": "2020-03-04"
+    },
+    {
+      "nr": 39,
+      "nazwa": "Krzyżoki w Borkach Małych",
+      "data_wpisu": "2020-03-04"
+    },
+    {
+      "nr": 40,
+      "nazwa": "Babski comber na Śląsku Opolskim",
+      "data_wpisu": "2020-03-10"
+    },
+    {
+      "nr": 41,
+      "nazwa": "Boże Ciało z tradycją układania dywanów kwietnych w Kluczu, Olszowej, Zalesiu Śląskim i Zimnej Wódce",
+      "data_wpisu": "2020-03-10"
+    },
+    {
+      "nr": 42,
+      "nazwa": "Pisanie pisanek techniką batikową na Śląsku Opolskim",
+      "data_wpisu": "2020-08-03"
+    },
+    {
+      "nr": 43,
+      "nazwa": "Zwyczaj dunajowania w Łukowej i okolicach",
+      "data_wpisu": "2020-11-05"
+    },
+    {
+      "nr": 44,
+      "nazwa": "Tradycyjne święcenie pokarmów w Dąbrowie Chotomowskiej",
+      "data_wpisu": "2020-11-05"
+    },
+    {
+      "nr": 45,
+      "nazwa": "Wysiewanie serc i krzyży na polach w okolicach Strzelec Opolskich",
+      "data_wpisu": "2020-11-05"
+    },
+    {
+      "nr": 46,
+      "nazwa": "Wypiek byśków i nowych latek Kurpiów Puszczy Zielonej",
+      "data_wpisu": "2020-11-05"
+    },
+    {
+      "nr": 47,
+      "nazwa": "Carillonowa muzyka w Gdańsku",
+      "data_wpisu": "2020-12-30"
+    },
+    {
+      "nr": 48,
+      "nazwa": "Chodzenie z kozą na Kujawach",
+      "data_wpisu": "2020-12-30"
+    },
+    {
+      "nr": 49,
+      "nazwa": "Hafciarstwo z nadwiślańskiego Urzecza",
+      "data_wpisu": "2020-12-30"
+    },
+    {
+      "nr": 50,
+      "nazwa": "Bziuki – wielkanocny zwyczaj dmuchania ogni w Koprzywnicy",
+      "data_wpisu": "2021-03-25"
+    },
+    {
+      "nr": 51,
+      "nazwa": "Umiejętność wytwarzania czepców warmińskich",
+      "data_wpisu": "2021-03-25"
+    },
+    {
+      "nr": 52,
+      "nazwa": "Tradycyjne szkutnictwo Pucka",
+      "data_wpisu": "2021-06-29"
+    },
+    {
+      "nr": 53,
+      "nazwa": "Brodacze ze Sławatycz – zwyczaj pożegnania starego roku",
+      "data_wpisu": "2021-12-01"
+    },
+    {
+      "nr": 54,
+      "nazwa": "Tradycje kulturowe Bukówca Górnego",
+      "data_wpisu": "2021-12-01"
+    },
+    {
+      "nr": 55,
+      "nazwa": "Demoscena – kultura twórców dem",
+      "data_wpisu": "2021-12-01"
+    },
+    {
+      "nr": 56,
+      "nazwa": "Bursztyniarstwo kurpiowskie z Puszczy Zielonej",
+      "data_wpisu": "2022-02-01"
+    },
+    {
+      "nr": 57,
+      "nazwa": "Snutka golińska – hafciarstwo południowej Wielkopolski",
+      "data_wpisu": "2022-02-01"
+    },
+    {
+      "nr": 58,
+      "nazwa": "Hafciarstwo kurpiowskie z Puszczy Białej",
+      "data_wpisu": "2022-05-17"
+    },
+    {
+      "nr": 59,
+      "nazwa": "Krzyżyki z palmy wielkanocnej – zwyczaj z terenów Opolszczyzny",
+      "data_wpisu": "2022-05-17"
+    },
+    {
+      "nr": 60,
+      "nazwa": "Wielkanocne procesje konne na Górnym Śląsku",
+      "data_wpisu": "2022-07-11"
+    },
+    {
+      "nr": 61,
+      "nazwa": "Barbórka górników węgla kamiennego na Dolnym Śląsku",
+      "data_wpisu": "2022-07-11"
+    },
+    {
+      "nr": 62,
+      "nazwa": "Skubanie pierza na Śląsku Opolskim",
+      "data_wpisu": "2022-07-11"
+    },
+    {
+      "nr": 63,
+      "nazwa": "Bacowanie",
+      "data_wpisu": "2022-10-26"
+    },
+    {
+      "nr": 64,
+      "nazwa": "Tkanie rękawic furmańskich przez Czarnych Górali",
+      "data_wpisu": "2022-10-26"
+    },
+    {
+      "nr": 65,
+      "nazwa": "Koszyk wikowy - tradycja wyplatania w gminie Ciężkowice",
+      "data_wpisu": "2023-03-03"
+    },
+    {
+      "nr": 66,
+      "nazwa": "Wyplatanie z korzeni świerkowych w Beskidzie Śląskim",
+      "data_wpisu": "2023-03-03"
+    },
+    {
+      "nr": 67,
+      "nazwa": "Tradycje Barbórkowe oraz kult Św. Kingi wśród górników solnych kopalni w Bochni i Wieliczce",
+      "data_wpisu": "2023-03-03"
+    },
+    {
+      "nr": 68,
+      "nazwa": "Zwyczaje związane z kultem Św. Barbary oraz tradycje górników kruszcowych na ziemi tarnogórskiej",
+      "data_wpisu": "2023-03-03"
+    },
+    {
+      "nr": 69,
+      "nazwa": "Tradycje kulturowe górniczych orkiestr dętych z Górnego Śląska",
+      "data_wpisu": "2023-03-03"
+    },
+    {
+      "nr": 70,
+      "nazwa": "Bobowska koronka klockowa",
+      "data_wpisu": "2023-03-03"
+    },
+    {
+      "nr": 71,
+      "nazwa": "Plecionkarstwo na Śląsku Opolskim",
+      "data_wpisu": "2023-03-03"
+    },
+    {
+      "nr": 72,
+      "nazwa": "Zielarstwo i ziołolecznictwo na Śląsku Opolskim",
+      "data_wpisu": "2023-03-03"
+    },
+    {
+      "nr": 73,
+      "nazwa": "Tradycje hafciarskie w Dobrzeniu Wielkim",
+      "data_wpisu": "2023-03-03"
+    },
+    {
+      "nr": 74,
+      "nazwa": "Tradycja wykonywania, ubierania i noszenia żywieckiego stroju mieszczańskiego",
+      "data_wpisu": "2023-06-28"
+    },
+    {
+      "nr": 75,
+      "nazwa": "Tradycje flisackie na Dunajcu w Pieninach",
+      "data_wpisu": "2023-06-28"
+    },
+    {
+      "nr": 76,
+      "nazwa": "Tradycje rzeźbiarskie ośrodka w Kutnie",
+      "data_wpisu": "2023-06-28"
+    },
+    {
+      "nr": 77,
+      "nazwa": "Hafciarstwo kurpiowskie z Puszczy Zielonej",
+      "data_wpisu": "2023-06-28"
+    },
+    {
+      "nr": 78,
+      "nazwa": "Garncarstwo w Medyni Głogowskiej, Medyni Łańcuckiej, Pogwizdowie i Zalesiu",
+      "data_wpisu": "2023-06-28"
+    },
+    {
+      "nr": 79,
+      "nazwa": "Barabanienie wielkanocne w Iłży",
+      "data_wpisu": "2023-06-28"
+    },
+    {
+      "nr": 80,
+      "nazwa": "Wyplatanie koron żniwnych w Gogolinie",
+      "data_wpisu": "2023-07-13"
+    },
+    {
+      "nr": 81,
+      "nazwa": "Wawrzyńcowe Hudy",
+      "data_wpisu": "2023-07-13"
+    },
+    {
+      "nr": 82,
+      "nazwa": "Hafciarstwo kaszubskie",
+      "data_wpisu": "2023-07-13"
+    },
+    {
+      "nr": 83,
+      "nazwa": "Cymbały – umiejętność budowania i praktyka gry w Polsce południowo-wschodniej",
+      "data_wpisu": "2023-07-13"
+    },
+    {
+      "nr": 84,
+      "nazwa": "Tkactwo dwuosnowowe powiatu węgrowskiego",
+      "data_wpisu": "2023-09-12"
+    },
+    {
+      "nr": 85,
+      "nazwa": "Tradycyjna hodowla i loty gołębi pocztowych",
+      "data_wpisu": "2023-09-12"
+    },
+    {
+      "nr": 86,
+      "nazwa": "Pochód inauguracyjny Uniwersytetu Jagiellońskiego",
+      "data_wpisu": "2024-01-29"
+    },
+    {
+      "nr": 87,
+      "nazwa": "Procesja z figurami podczas odpustu św. Rocha w Dobrzeniu Wielkim",
+      "data_wpisu": "2024-01-29"
+    },
+    {
+      "nr": 88,
+      "nazwa": "Święto Ogniowe w Żorach",
+      "data_wpisu": "2024-01-29"
+    },
+    {
+      "nr": 89,
+      "nazwa": "Warszawska pielgrzymka piesza na Jasną Górę",
+      "data_wpisu": "2024-04-15"
+    },
+    {
+      "nr": 90,
+      "nazwa": "Pokłony feretronów podczas pielgrzymek na Kalwarię Wejherowską",
+      "data_wpisu": "2024-04-15"
+    },
+    {
+      "nr": 91,
+      "nazwa": "Zabawkarstwo drewniane ośrodka Łączna-Ostojów",
+      "data_wpisu": "2024-04-15"
+    },
+    {
+      "nr": 92,
+      "nazwa": "Tradycja wykonywania palm wielkanocnych Kurpiów Puszczy Zielonej",
+      "data_wpisu": "2024-04-15"
+    },
+    {
+      "nr": 93,
+      "nazwa": "Oklejanka kurpiowska z Puszczy Białej",
+      "data_wpisu": "2024-04-15"
+    },
+    {
+      "nr": 94,
+      "nazwa": "Pochód Gwarkowski w Tarnowskich Górach",
+      "data_wpisu": "2024-05-10"
+    },
+    {
+      "nr": 95,
+      "nazwa": "Obchody Dnia Hutnika i tradycje hutnicze",
+      "data_wpisu": "2024-05-10"
+    },
+    {
+      "nr": 96,
+      "nazwa": "Tradycje kulturowe regionu opoczyńskiego",
+      "data_wpisu": "2024-05-10"
+    },
+    {
+      "nr": 97,
+      "nazwa": "Wycinanka świętokrzyska",
+      "data_wpisu": "2024-05-10"
+    },
+    {
+      "nr": 98,
+      "nazwa": "Tradycje kulturowe Chazów/Hazów",
+      "data_wpisu": "2024-08-08"
+    },
+    {
+      "nr": 99,
+      "nazwa": "Wykonywanie krywulek łemkowskich według tradycji z Komańczy i okolic",
+      "data_wpisu": "2024-08-08"
+    },
+    {
+      "nr": 100,
+      "nazwa": "Tradycja wykonywania ozdób świątecznych z opłatka w Dolinie Liwca",
+      "data_wpisu": "2024-08-08"
+    },
+    {
+      "nr": 101,
+      "nazwa": "Tradycja kwestowania na cmentarzu Stare Powązki w Warszawie jako element obchodów Dnia Wszystkich Świętych oraz Dnia Zadusznego",
+      "data_wpisu": "2024-08-08"
+    },
+    {
+      "nr": 102,
+      "nazwa": "Tradycyjne malarstwo Zalipia i Powiśla Dąbrowskiego",
+      "data_wpisu": "2024-08-08"
+    },
+    {
+      "nr": 103,
+      "nazwa": "Sobótka w Jastarni",
+      "data_wpisu": "2024-08-08"
+    },
+    {
+      "nr": 104,
+      "nazwa": "Rucznik/rusznyk - bielski ręcznik obrzędowy",
+      "data_wpisu": "2024-12-17"
+    },
+    {
+      "nr": 105,
+      "nazwa": "Umiejętność wykonywania pająków ze słomy, papieru i bibuły na Lubelszczyźnie",
+      "data_wpisu": "2024-12-17"
+    },
+    {
+      "nr": 106,
+      "nazwa": "Tradycje tkackie Bodzentyna i okolic",
+      "data_wpisu": "2024-12-17"
+    },
+    {
+      "nr": 107,
+      "nazwa": "Tradycje Górali Czadeckich",
+      "data_wpisu": "2024-12-17"
+    },
+    {
+      "nr": 108,
+      "nazwa": "Tradycje Wigilii Bożego Narodzenia w Polsce",
+      "data_wpisu": "2025-01-25"
+    },
+    {
+      "nr": 109,
+      "nazwa": "Hafciarstwo pałuckie",
+      "data_wpisu": "2025-03-14"
+    },
+    {
+      "nr": 110,
+      "nazwa": "Hafciarstwo i haft sieradzki",
+      "data_wpisu": "2025-03-14"
+    },
+    {
+      "nr": 111,
+      "nazwa": "Kultura toruńskiego piernika",
+      "data_wpisu": "2025-03-14"
+    },
+    {
+      "nr": 112,
+      "nazwa": "Wiślańskie kolędowanie pod oknami",
+      "data_wpisu": "2025-03-14"
+    },
+    {
+      "nr": 113,
+      "nazwa": "Wesele Górali Bukowińskich",
+      "data_wpisu": "2025-05-21"
+    },
+    {
+      "nr": 114,
+      "nazwa": "Chodzenie po szczodrokach w Karczmiskach",
+      "data_wpisu": "2025-05-21"
+    },
+    {
+      "nr": 115,
+      "nazwa": "Procesja Bożego Ciała w Myszyńcu",
+      "data_wpisu": "2025-05-21"
+    },
+    {
+      "nr": 116,
+      "nazwa": "Tradycja wykonywania pisanek batikowych na Lubelszczyźnie",
+      "data_wpisu": "2025-05-21"
+    }
+  ],
+  "meta": {
+    "title": "Krajowa lista niematerialnego dziedzictwa kulturowego - Free Download",
+    "description": "Elementy wpisane na Krajową listę niematerialnego dziedzictwa kulturowego prowadzoną przez Ministerstwo Kultury i Narodowy Instytut Dziedzictwa (tradycje, rzemiosło, obrzędy, tańce) wraz z numerem i datą wpisu. Contains 116 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Krajowa lista niematerialnego dziedzictwa kulturowego | ListBase",
+    "seo_description": "Download Krajowa lista niematerialnego dziedzictwa kulturowego — 116 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 116 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Krajowa_lista_niematerialnego_dziedzictwa_kulturowego"
+    ]
+  }
+}

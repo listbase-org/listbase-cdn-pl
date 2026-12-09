@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-08T02:37:38.750Z",
-  "total_datasets": 621,
-  "total_records": 1098997,
+  "generated": "2026-12-09T02:35:22.859Z",
+  "total_datasets": 622,
+  "total_records": 1099113,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "economy",
@@ -466,6 +466,30 @@
         "xlsx": {
           "name": "pl-galerie-sztuki-wystawy-zwiedzajacy-wojewodztwa-2025_PL.xlsx",
           "size": 7439
+        }
+      }
+    },
+    {
+      "id": "pl-krajowa-lista-niematerialnego-dziedzictwa",
+      "name": "Krajowa lista niematerialnego dziedzictwa kulturowego",
+      "category": "culture",
+      "record_count": 116,
+      "columns": [
+        "nr",
+        "nazwa",
+        "data_wpisu"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Krajowa_lista_niematerialnego_dziedzictwa_kulturowego",
+      "updated": "2026-12",
+      "size": 16727,
+      "files": {
+        "csv": {
+          "name": "pl-krajowa-lista-niematerialnego-dziedzictwa_PL.csv",
+          "size": 7927
+        },
+        "xlsx": {
+          "name": "pl-krajowa-lista-niematerialnego-dziedzictwa_PL.xlsx",
+          "size": 11611
         }
       }
     },
