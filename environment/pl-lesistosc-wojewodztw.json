@@ -1,0 +1,184 @@
+{
+  "id": "pl-lesistosc-wojewodztw",
+  "name": "Lesistość i powierzchnia lasów według województw",
+  "title": "Lesistość i powierzchnia lasów według województw",
+  "description": "Lesistość (udział lasów w powierzchni ogólnej, %) w latach 2005, 2015 i 2025, powierzchnia lasów (ha) oraz powierzchnia lasów na 1 mieszkańca (ar) w 2025 r. według województw. Źródło: GUS, Bank Danych Lokalnych.",
+  "category": "environment",
+  "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "source_url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "powierzchnia_lasow_ha_2025",
+      "label": "Powierzchnia Lasow Ha 2025",
+      "type": "number"
+    },
+    {
+      "key": "lesistosc_proc_2005",
+      "label": "Lesistosc Proc 2005",
+      "type": "number"
+    },
+    {
+      "key": "lesistosc_proc_2015",
+      "label": "Lesistosc Proc 2015",
+      "type": "number"
+    },
+    {
+      "key": "lesistosc_proc_2025",
+      "label": "Lesistosc Proc 2025",
+      "type": "number"
+    },
+    {
+      "key": "lasy_na_1_mieszkanca_ar_2025",
+      "label": "Lasy Na 1 Mieszkanca Ar 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "wojewodztwo": "lubuskie",
+      "powierzchnia_lasow_ha_2025": 692156,
+      "lesistosc_proc_2005": 48.7,
+      "lesistosc_proc_2015": 49.2,
+      "lesistosc_proc_2025": 49.5,
+      "lasy_na_1_mieszkanca_ar_2025": 71.9
+    },
+    {
+      "wojewodztwo": "podkarpackie",
+      "powierzchnia_lasow_ha_2025": 685596,
+      "lesistosc_proc_2005": 36.6,
+      "lesistosc_proc_2015": 38.1,
+      "lesistosc_proc_2025": 38.4,
+      "lasy_na_1_mieszkanca_ar_2025": 33.4
+    },
+    {
+      "wojewodztwo": "zachodniopomorskie",
+      "powierzchnia_lasow_ha_2025": 823175,
+      "lesistosc_proc_2005": 34.8,
+      "lesistosc_proc_2015": 35.6,
+      "lesistosc_proc_2025": 35.9,
+      "lasy_na_1_mieszkanca_ar_2025": 51
+    },
+    {
+      "wojewodztwo": "pomorskie",
+      "powierzchnia_lasow_ha_2025": 669074,
+      "lesistosc_proc_2005": 35.9,
+      "lesistosc_proc_2015": 36.4,
+      "lesistosc_proc_2025": 34.3,
+      "lasy_na_1_mieszkanca_ar_2025": 28.4
+    },
+    {
+      "wojewodztwo": "śląskie",
+      "powierzchnia_lasow_ha_2025": 395941,
+      "lesistosc_proc_2005": 31.7,
+      "lesistosc_proc_2015": 31.9,
+      "lesistosc_proc_2025": 32.1,
+      "lasy_na_1_mieszkanca_ar_2025": 9.3
+    },
+    {
+      "wojewodztwo": "warmińsko-mazurskie",
+      "powierzchnia_lasow_ha_2025": 771194,
+      "lesistosc_proc_2005": 30,
+      "lesistosc_proc_2015": 31.2,
+      "lesistosc_proc_2025": 31.9,
+      "lasy_na_1_mieszkanca_ar_2025": 57.6
+    },
+    {
+      "wojewodztwo": "podlaskie",
+      "powierzchnia_lasow_ha_2025": 631647,
+      "lesistosc_proc_2005": 30,
+      "lesistosc_proc_2015": 30.8,
+      "lesistosc_proc_2025": 31.3,
+      "lasy_na_1_mieszkanca_ar_2025": 56.1
+    },
+    {
+      "wojewodztwo": "dolnośląskie",
+      "powierzchnia_lasow_ha_2025": 598542,
+      "lesistosc_proc_2005": 29.2,
+      "lesistosc_proc_2015": 29.7,
+      "lesistosc_proc_2025": 30,
+      "lasy_na_1_mieszkanca_ar_2025": 21
+    },
+    {
+      "wojewodztwo": "małopolskie",
+      "powierzchnia_lasow_ha_2025": 434369,
+      "lesistosc_proc_2005": 28.4,
+      "lesistosc_proc_2015": 28.7,
+      "lesistosc_proc_2025": 28.6,
+      "lasy_na_1_mieszkanca_ar_2025": 12.7
+    },
+    {
+      "wojewodztwo": "świętokrzyskie",
+      "powierzchnia_lasow_ha_2025": 331169,
+      "lesistosc_proc_2005": 27.6,
+      "lesistosc_proc_2015": 28.3,
+      "lesistosc_proc_2025": 28.3,
+      "lasy_na_1_mieszkanca_ar_2025": 28.9
+    },
+    {
+      "wojewodztwo": "opolskie",
+      "powierzchnia_lasow_ha_2025": 251588,
+      "lesistosc_proc_2005": 26.4,
+      "lesistosc_proc_2015": 26.6,
+      "lesistosc_proc_2025": 26.7,
+      "lasy_na_1_mieszkanca_ar_2025": 27.3
+    },
+    {
+      "wojewodztwo": "wielkopolskie",
+      "powierzchnia_lasow_ha_2025": 770520,
+      "lesistosc_proc_2005": 25.5,
+      "lesistosc_proc_2015": 25.7,
+      "lesistosc_proc_2025": 25.8,
+      "lasy_na_1_mieszkanca_ar_2025": 22.2
+    },
+    {
+      "wojewodztwo": "kujawsko-pomorskie",
+      "powierzchnia_lasow_ha_2025": 422040,
+      "lesistosc_proc_2005": 23.1,
+      "lesistosc_proc_2015": 23.4,
+      "lesistosc_proc_2025": 23.5,
+      "lasy_na_1_mieszkanca_ar_2025": 21.4
+    },
+    {
+      "wojewodztwo": "lubelskie",
+      "powierzchnia_lasow_ha_2025": 589452,
+      "lesistosc_proc_2005": 22.4,
+      "lesistosc_proc_2015": 23.2,
+      "lesistosc_proc_2025": 23.4,
+      "lasy_na_1_mieszkanca_ar_2025": 29.7
+    },
+    {
+      "wojewodztwo": "mazowieckie",
+      "powierzchnia_lasow_ha_2025": 831887,
+      "lesistosc_proc_2005": 22.1,
+      "lesistosc_proc_2015": 23.3,
+      "lesistosc_proc_2025": 23.4,
+      "lasy_na_1_mieszkanca_ar_2025": 15.1
+    },
+    {
+      "wojewodztwo": "łódzkie",
+      "powierzchnia_lasow_ha_2025": 390692,
+      "lesistosc_proc_2005": 20.7,
+      "lesistosc_proc_2015": 21.3,
+      "lesistosc_proc_2025": 21.4,
+      "lasy_na_1_mieszkanca_ar_2025": 16.8
+    }
+  ],
+  "meta": {
+    "title": "Lesistość i powierzchnia lasów według województw - Free Download",
+    "description": "Lesistość (udział lasów w powierzchni ogólnej, %) w latach 2005, 2015 i 2025, powierzchnia lasów (ha) oraz powierzchnia lasów na 1 mieszkańca (ar) w 2025 r. według województw. Źródło: GUS, Bank Danych Lokalnych. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Lesistość i powierzchnia lasów według województw | ListBase",
+    "seo_description": "Download Lesistość i powierzchnia lasów według województw — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/dane/podgrup/temat"
+    ]
+  }
+}

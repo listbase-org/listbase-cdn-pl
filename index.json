@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-09T02:35:22.859Z",
-  "total_datasets": 622,
-  "total_records": 1099113,
+  "generated": "2026-12-09T02:35:31.576Z",
+  "total_datasets": 623,
+  "total_records": 1099129,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -1797,6 +1797,33 @@
         "xlsx": {
           "name": "pl-kamiennoweglowe-elektrownie_PL.xlsx",
           "size": 13165
+        }
+      }
+    },
+    {
+      "id": "pl-lesistosc-wojewodztw",
+      "name": "Lesistość i powierzchnia lasów według województw",
+      "category": "environment",
+      "record_count": 16,
+      "columns": [
+        "wojewodztwo",
+        "powierzchnia_lasow_ha_2025",
+        "lesistosc_proc_2005",
+        "lesistosc_proc_2015",
+        "lesistosc_proc_2025",
+        "lasy_na_1_mieszkanca_ar_2025"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
+      "updated": "2026-12",
+      "size": 6042,
+      "files": {
+        "csv": {
+          "name": "pl-lesistosc-wojewodztw_PL.csv",
+          "size": 966
+        },
+        "xlsx": {
+          "name": "pl-lesistosc-wojewodztw_PL.xlsx",
+          "size": 7504
         }
       }
     },
