@@ -1,0 +1,256 @@
+{
+  "id": "pl-zachorowania-na-choroby-zakazne-2021-2025",
+  "name": "Zachorowania na choroby zakaźne i zatrucia w Polsce (2021–2025)",
+  "title": "Zachorowania na choroby zakaźne i zatrucia w Polsce (2021–2025)",
+  "description": "Liczba zarejestrowanych zachorowań na wybrane choroby zakaźne i zatrucia w Polsce (m.in. odra, krztusiec, borelioza, salmonellozy, grypa) w latach 2021–2025. Źródło: GUS, Bank Danych Lokalnych, temat P1789.",
+  "category": "health",
+  "source": "https://bdl.stat.gov.pl/bdl/metadane/podgrupy/1789",
+  "source_url": "https://bdl.stat.gov.pl/bdl/metadane/podgrupy/1789",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "choroba",
+      "label": "Choroba",
+      "type": "string"
+    },
+    {
+      "key": "zachorowania_2021",
+      "label": "Zachorowania 2021",
+      "type": "number"
+    },
+    {
+      "key": "zachorowania_2022",
+      "label": "Zachorowania 2022",
+      "type": "number"
+    },
+    {
+      "key": "zachorowania_2023",
+      "label": "Zachorowania 2023",
+      "type": "number"
+    },
+    {
+      "key": "zachorowania_2024",
+      "label": "Zachorowania 2024",
+      "type": "number"
+    },
+    {
+      "key": "zachorowania_2025",
+      "label": "Zachorowania 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "choroba": "tężec",
+      "zachorowania_2021": 5,
+      "zachorowania_2022": 5,
+      "zachorowania_2023": 13,
+      "zachorowania_2024": 8,
+      "zachorowania_2025": 10
+    },
+    {
+      "choroba": "krztusiec",
+      "zachorowania_2021": 182,
+      "zachorowania_2022": 371,
+      "zachorowania_2023": 922,
+      "zachorowania_2024": 32765,
+      "zachorowania_2025": 11324
+    },
+    {
+      "choroba": "odra",
+      "zachorowania_2021": 13,
+      "zachorowania_2022": 27,
+      "zachorowania_2023": 35,
+      "zachorowania_2024": 272,
+      "zachorowania_2025": 120
+    },
+    {
+      "choroba": "wirusowe zapalenie wątroby typu B",
+      "zachorowania_2021": 1547,
+      "zachorowania_2022": 2500,
+      "zachorowania_2023": 3142,
+      "zachorowania_2024": 3545,
+      "zachorowania_2025": 3552
+    },
+    {
+      "choroba": "wirusowe zapalenie wątroby typu C",
+      "zachorowania_2021": 1244,
+      "zachorowania_2022": 2528,
+      "zachorowania_2023": 3267,
+      "zachorowania_2024": 3565,
+      "zachorowania_2025": 4167
+    },
+    {
+      "choroba": "wirusowe zapalenie wątroby typu A",
+      "zachorowania_2021": 92,
+      "zachorowania_2022": 233,
+      "zachorowania_2023": 206,
+      "zachorowania_2024": 318,
+      "zachorowania_2025": 1086
+    },
+    {
+      "choroba": "różyczka",
+      "zachorowania_2021": 50,
+      "zachorowania_2022": 147,
+      "zachorowania_2023": 243,
+      "zachorowania_2024": 193,
+      "zachorowania_2025": 73
+    },
+    {
+      "choroba": "HIV",
+      "zachorowania_2021": 1461,
+      "zachorowania_2022": 2604,
+      "zachorowania_2023": 2403,
+      "zachorowania_2024": 2008,
+      "zachorowania_2025": 2483
+    },
+    {
+      "choroba": "AIDS",
+      "zachorowania_2021": 64,
+      "zachorowania_2022": 137,
+      "zachorowania_2023": 177,
+      "zachorowania_2024": 164,
+      "zachorowania_2025": 163
+    },
+    {
+      "choroba": "salmonellozy",
+      "zachorowania_2021": 8294,
+      "zachorowania_2022": 6575,
+      "zachorowania_2023": 10348,
+      "zachorowania_2024": 9359,
+      "zachorowania_2025": 8471
+    },
+    {
+      "choroba": "czerwonka bakteryjna",
+      "zachorowania_2021": 18,
+      "zachorowania_2022": 43,
+      "zachorowania_2023": 50,
+      "zachorowania_2024": 36,
+      "zachorowania_2025": 58
+    },
+    {
+      "choroba": "inne bakteryjne zatrucia pokarmowe",
+      "zachorowania_2021": 329,
+      "zachorowania_2022": 307,
+      "zachorowania_2023": 285,
+      "zachorowania_2024": 228,
+      "zachorowania_2025": 246
+    },
+    {
+      "choroba": "biegunki u dzieci do lat 2",
+      "zachorowania_2021": 20384,
+      "zachorowania_2022": 29852,
+      "zachorowania_2023": 20787,
+      "zachorowania_2024": 24983,
+      "zachorowania_2025": 25903
+    },
+    {
+      "choroba": "szkarlatyna (płonica)",
+      "zachorowania_2021": 2649,
+      "zachorowania_2022": 12654,
+      "zachorowania_2023": 44784,
+      "zachorowania_2024": 48503,
+      "zachorowania_2025": 17361
+    },
+    {
+      "choroba": "bakteryjne zapalenie opon mózgowych i/lub mózgu",
+      "zachorowania_2021": 287,
+      "zachorowania_2022": 469,
+      "zachorowania_2023": 680,
+      "zachorowania_2024": 678,
+      "zachorowania_2025": 718
+    },
+    {
+      "choroba": "wirusowe zapalenie opon mózgowych",
+      "zachorowania_2021": 194,
+      "zachorowania_2022": 365,
+      "zachorowania_2023": 775,
+      "zachorowania_2024": 970,
+      "zachorowania_2025": 660
+    },
+    {
+      "choroba": "wirusowe zapalenie mózgu",
+      "zachorowania_2021": 258,
+      "zachorowania_2022": 531,
+      "zachorowania_2023": 779,
+      "zachorowania_2024": 946,
+      "zachorowania_2025": 1057
+    },
+    {
+      "choroba": "zapalenie przyusznic nagminne (świnka)",
+      "zachorowania_2021": 484,
+      "zachorowania_2022": 922,
+      "zachorowania_2023": 966,
+      "zachorowania_2024": 931,
+      "zachorowania_2025": 650
+    },
+    {
+      "choroba": "włośnica",
+      "zachorowania_2021": 2,
+      "zachorowania_2022": 1,
+      "zachorowania_2023": 5,
+      "zachorowania_2024": 3,
+      "zachorowania_2025": 4
+    },
+    {
+      "choroba": "zapalenie jelit wywołane przez Clostridium difficile",
+      "zachorowania_2021": 21157,
+      "zachorowania_2022": 21563,
+      "zachorowania_2023": 21268,
+      "zachorowania_2024": 20696,
+      "zachorowania_2025": 21029
+    },
+    {
+      "choroba": "borelioza",
+      "zachorowania_2021": 12500,
+      "zachorowania_2022": 17369,
+      "zachorowania_2023": 25285,
+      "zachorowania_2024": 29860,
+      "zachorowania_2025": 48742
+    },
+    {
+      "choroba": "inwazyjne zakażenia, Haemophilus influenzae",
+      "zachorowania_2021": "",
+      "zachorowania_2022": 149,
+      "zachorowania_2023": 265,
+      "zachorowania_2024": 379,
+      "zachorowania_2025": 235
+    },
+    {
+      "choroba": "inwazyjne zakażenia, Streptococcus pneumoniae",
+      "zachorowania_2021": "",
+      "zachorowania_2022": 2216,
+      "zachorowania_2023": 2957,
+      "zachorowania_2024": 3503,
+      "zachorowania_2025": 3401
+    },
+    {
+      "choroba": "inwazyjne zakażenia, Neisseria meningitidis",
+      "zachorowania_2021": "",
+      "zachorowania_2022": 117,
+      "zachorowania_2023": 154,
+      "zachorowania_2024": 153,
+      "zachorowania_2025": 190
+    },
+    {
+      "choroba": "zapalenie jelit wywołane przez rotawirusy",
+      "zachorowania_2021": 7417,
+      "zachorowania_2022": 34211,
+      "zachorowania_2023": 6119,
+      "zachorowania_2024": 13868,
+      "zachorowania_2025": 12264
+    }
+  ],
+  "meta": {
+    "title": "Zachorowania na choroby zakaźne i zatrucia w Polsce (2021–2025) - Free Download",
+    "description": "Liczba zarejestrowanych zachorowań na wybrane choroby zakaźne i zatrucia w Polsce (m.in. odra, krztusiec, borelioza, salmonellozy, grypa) w latach 2021–2025. Źródło: GUS, Bank Danych Lokalnych, temat P1789. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Zachorowania na choroby zakaźne i zatrucia w Polsce (2021–2025) | ListBase",
+    "seo_description": "Download Zachorowania na choroby zakaźne i zatrucia w Polsce (2021–2025) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bdl.stat.gov.pl/bdl/metadane/podgrupy/1789"
+    ]
+  }
+}

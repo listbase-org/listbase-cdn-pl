@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-10T02:26:23.040Z",
-  "total_datasets": 625,
-  "total_records": 1099169,
+  "generated": "2026-12-10T02:26:32.212Z",
+  "total_datasets": 626,
+  "total_records": 1099194,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -4865,6 +4865,33 @@
         "xlsx": {
           "name": "pl-uczelnie-medyczne_PL.xlsx",
           "size": 9359
+        }
+      }
+    },
+    {
+      "id": "pl-zachorowania-na-choroby-zakazne-2021-2025",
+      "name": "Zachorowania na choroby zakaźne i zatrucia w Polsce (2021–2025)",
+      "category": "health",
+      "record_count": 25,
+      "columns": [
+        "choroba",
+        "zachorowania_2021",
+        "zachorowania_2022",
+        "zachorowania_2023",
+        "zachorowania_2024",
+        "zachorowania_2025"
+      ],
+      "source": "https://bdl.stat.gov.pl/bdl/metadane/podgrupy/1789",
+      "updated": "2026-12",
+      "size": 7707,
+      "files": {
+        "csv": {
+          "name": "pl-zachorowania-na-choroby-zakazne-2021-2025_PL.csv",
+          "size": 1624
+        },
+        "xlsx": {
+          "name": "pl-zachorowania-na-choroby-zakazne-2021-2025_PL.xlsx",
+          "size": 7989
         }
       }
     },
