@@ -1,0 +1,306 @@
+{
+  "id": "pl-kursy-srednie-nbp-na-koniec-roku-2002-2025",
+  "name": "Kursy średnie NBP głównych walut na koniec roku (2002–2025)",
+  "title": "Kursy średnie NBP głównych walut na koniec roku (2002–2025)",
+  "description": "Kursy średnie złotego wobec dolara amerykańskiego, euro, franka szwajcarskiego, funta brytyjskiego i 100 jenów japońskich z ostatniej tabeli A NBP opublikowanej w każdym roku 2002–2025, wraz z datą i numerem tabeli.",
+  "category": "finance",
+  "source": "https://api.nbp.pl/",
+  "source_url": "https://api.nbp.pl/",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "data_notowania",
+      "label": "Data Notowania",
+      "type": "date"
+    },
+    {
+      "key": "tabela_nbp",
+      "label": "Tabela Nbp",
+      "type": "string"
+    },
+    {
+      "key": "kurs_usd_pln",
+      "label": "Kurs Usd Pln",
+      "type": "number"
+    },
+    {
+      "key": "kurs_eur_pln",
+      "label": "Kurs Eur Pln",
+      "type": "number"
+    },
+    {
+      "key": "kurs_chf_pln",
+      "label": "Kurs Chf Pln",
+      "type": "number"
+    },
+    {
+      "key": "kurs_gbp_pln",
+      "label": "Kurs Gbp Pln",
+      "type": "number"
+    },
+    {
+      "key": "kurs_100_jpy_pln",
+      "label": "Kurs 100 Jpy Pln",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 2002,
+      "data_notowania": "2002-12-31",
+      "tabela_nbp": "251/A/NBP/2002",
+      "kurs_usd_pln": 3.8388,
+      "kurs_eur_pln": 4.0202,
+      "kurs_chf_pln": 2.7675,
+      "kurs_gbp_pln": 6.1802,
+      "kurs_100_jpy_pln": 3.2336
+    },
+    {
+      "rok": 2003,
+      "data_notowania": "2003-12-31",
+      "tabela_nbp": "253/A/NBP/2003",
+      "kurs_usd_pln": 3.7405,
+      "kurs_eur_pln": 4.717,
+      "kurs_chf_pln": 3.0281,
+      "kurs_gbp_pln": 6.6686,
+      "kurs_100_jpy_pln": 3.498
+    },
+    {
+      "rok": 2004,
+      "data_notowania": "2004-12-31",
+      "tabela_nbp": "256/A/NBP/2004",
+      "kurs_usd_pln": 2.9904,
+      "kurs_eur_pln": 4.079,
+      "kurs_chf_pln": 2.6421,
+      "kurs_gbp_pln": 5.7699,
+      "kurs_100_jpy_pln": 2.9168
+    },
+    {
+      "rok": 2005,
+      "data_notowania": "2005-12-30",
+      "tabela_nbp": "252/A/NBP/2005",
+      "kurs_usd_pln": 3.2613,
+      "kurs_eur_pln": 3.8598,
+      "kurs_chf_pln": 2.4788,
+      "kurs_gbp_pln": 5.6253,
+      "kurs_100_jpy_pln": 2.779
+    },
+    {
+      "rok": 2006,
+      "data_notowania": "2006-12-29",
+      "tabela_nbp": "252/A/NBP/2006",
+      "kurs_usd_pln": 2.9105,
+      "kurs_eur_pln": 3.8312,
+      "kurs_chf_pln": 2.3842,
+      "kurs_gbp_pln": 5.7063,
+      "kurs_100_jpy_pln": 2.4463
+    },
+    {
+      "rok": 2007,
+      "data_notowania": "2007-12-31",
+      "tabela_nbp": "252/A/NBP/2007",
+      "kurs_usd_pln": 2.435,
+      "kurs_eur_pln": 3.582,
+      "kurs_chf_pln": 2.1614,
+      "kurs_gbp_pln": 4.8688,
+      "kurs_100_jpy_pln": 2.1728
+    },
+    {
+      "rok": 2008,
+      "data_notowania": "2008-12-31",
+      "tabela_nbp": "254/A/NBP/2008",
+      "kurs_usd_pln": 2.9618,
+      "kurs_eur_pln": 4.1724,
+      "kurs_chf_pln": 2.8014,
+      "kurs_gbp_pln": 4.2913,
+      "kurs_100_jpy_pln": 3.2812
+    },
+    {
+      "rok": 2009,
+      "data_notowania": "2009-12-31",
+      "tabela_nbp": "255/A/NBP/2009",
+      "kurs_usd_pln": 2.8503,
+      "kurs_eur_pln": 4.1082,
+      "kurs_chf_pln": 2.7661,
+      "kurs_gbp_pln": 4.5986,
+      "kurs_100_jpy_pln": 3.089
+    },
+    {
+      "rok": 2010,
+      "data_notowania": "2010-12-31",
+      "tabela_nbp": "255/A/NBP/2010",
+      "kurs_usd_pln": 2.9641,
+      "kurs_eur_pln": 3.9603,
+      "kurs_chf_pln": 3.1639,
+      "kurs_gbp_pln": 4.5938,
+      "kurs_100_jpy_pln": 3.644
+    },
+    {
+      "rok": 2011,
+      "data_notowania": "2011-12-30",
+      "tabela_nbp": "252/A/NBP/2011",
+      "kurs_usd_pln": 3.4174,
+      "kurs_eur_pln": 4.4168,
+      "kurs_chf_pln": 3.6333,
+      "kurs_gbp_pln": 5.2691,
+      "kurs_100_jpy_pln": 4.4082
+    },
+    {
+      "rok": 2012,
+      "data_notowania": "2012-12-31",
+      "tabela_nbp": "252/A/NBP/2012",
+      "kurs_usd_pln": 3.0996,
+      "kurs_eur_pln": 4.0882,
+      "kurs_chf_pln": 3.3868,
+      "kurs_gbp_pln": 5.0119,
+      "kurs_100_jpy_pln": 3.6005
+    },
+    {
+      "rok": 2013,
+      "data_notowania": "2013-12-31",
+      "tabela_nbp": "251/A/NBP/2013",
+      "kurs_usd_pln": 3.012,
+      "kurs_eur_pln": 4.1472,
+      "kurs_chf_pln": 3.3816,
+      "kurs_gbp_pln": 4.9828,
+      "kurs_100_jpy_pln": 2.8689
+    },
+    {
+      "rok": 2014,
+      "data_notowania": "2014-12-31",
+      "tabela_nbp": "252/A/NBP/2014",
+      "kurs_usd_pln": 3.5072,
+      "kurs_eur_pln": 4.2623,
+      "kurs_chf_pln": 3.5447,
+      "kurs_gbp_pln": 5.4648,
+      "kurs_100_jpy_pln": 2.9353
+    },
+    {
+      "rok": 2015,
+      "data_notowania": "2015-12-31",
+      "tabela_nbp": "254/A/NBP/2015",
+      "kurs_usd_pln": 3.9011,
+      "kurs_eur_pln": 4.2615,
+      "kurs_chf_pln": 3.9394,
+      "kurs_gbp_pln": 5.7862,
+      "kurs_100_jpy_pln": 3.2411
+    },
+    {
+      "rok": 2016,
+      "data_notowania": "2016-12-30",
+      "tabela_nbp": "252/A/NBP/2016",
+      "kurs_usd_pln": 4.1793,
+      "kurs_eur_pln": 4.424,
+      "kurs_chf_pln": 4.1173,
+      "kurs_gbp_pln": 5.1445,
+      "kurs_100_jpy_pln": 3.5748
+    },
+    {
+      "rok": 2017,
+      "data_notowania": "2017-12-29",
+      "tabela_nbp": "251/A/NBP/2017",
+      "kurs_usd_pln": 3.4813,
+      "kurs_eur_pln": 4.1709,
+      "kurs_chf_pln": 3.5672,
+      "kurs_gbp_pln": 4.7001,
+      "kurs_100_jpy_pln": 3.0913
+    },
+    {
+      "rok": 2018,
+      "data_notowania": "2018-12-31",
+      "tabela_nbp": "252/A/NBP/2018",
+      "kurs_usd_pln": 3.7597,
+      "kurs_eur_pln": 4.3,
+      "kurs_chf_pln": 3.8166,
+      "kurs_gbp_pln": 4.7895,
+      "kurs_100_jpy_pln": 3.4124
+    },
+    {
+      "rok": 2019,
+      "data_notowania": "2019-12-31",
+      "tabela_nbp": "251/A/NBP/2019",
+      "kurs_usd_pln": 3.7977,
+      "kurs_eur_pln": 4.2585,
+      "kurs_chf_pln": 3.9213,
+      "kurs_gbp_pln": 4.9971,
+      "kurs_100_jpy_pln": 3.4959
+    },
+    {
+      "rok": 2020,
+      "data_notowania": "2020-12-31",
+      "tabela_nbp": "255/A/NBP/2020",
+      "kurs_usd_pln": 3.7584,
+      "kurs_eur_pln": 4.6148,
+      "kurs_chf_pln": 4.2641,
+      "kurs_gbp_pln": 5.1327,
+      "kurs_100_jpy_pln": 3.6484
+    },
+    {
+      "rok": 2021,
+      "data_notowania": "2021-12-31",
+      "tabela_nbp": "254/A/NBP/2021",
+      "kurs_usd_pln": 4.06,
+      "kurs_eur_pln": 4.5994,
+      "kurs_chf_pln": 4.4484,
+      "kurs_gbp_pln": 5.4846,
+      "kurs_100_jpy_pln": 3.5265
+    },
+    {
+      "rok": 2022,
+      "data_notowania": "2022-12-30",
+      "tabela_nbp": "252/A/NBP/2022",
+      "kurs_usd_pln": 4.4018,
+      "kurs_eur_pln": 4.6899,
+      "kurs_chf_pln": 4.7679,
+      "kurs_gbp_pln": 5.2957,
+      "kurs_100_jpy_pln": 3.3312
+    },
+    {
+      "rok": 2023,
+      "data_notowania": "2023-12-29",
+      "tabela_nbp": "251/A/NBP/2023",
+      "kurs_usd_pln": 3.935,
+      "kurs_eur_pln": 4.348,
+      "kurs_chf_pln": 4.6828,
+      "kurs_gbp_pln": 4.9997,
+      "kurs_100_jpy_pln": 2.773
+    },
+    {
+      "rok": 2024,
+      "data_notowania": "2024-12-31",
+      "tabela_nbp": "252/A/NBP/2024",
+      "kurs_usd_pln": 4.1012,
+      "kurs_eur_pln": 4.273,
+      "kurs_chf_pln": 4.5371,
+      "kurs_gbp_pln": 5.1488,
+      "kurs_100_jpy_pln": 2.6179
+    },
+    {
+      "rok": 2025,
+      "data_notowania": "2025-12-31",
+      "tabela_nbp": "251/A/NBP/2025",
+      "kurs_usd_pln": 3.6016,
+      "kurs_eur_pln": 4.2267,
+      "kurs_chf_pln": 4.539,
+      "kurs_gbp_pln": 4.8399,
+      "kurs_100_jpy_pln": 2.2994
+    }
+  ],
+  "meta": {
+    "title": "Kursy średnie NBP głównych walut na koniec roku (2002–2025) - Free Download",
+    "description": "Kursy średnie złotego wobec dolara amerykańskiego, euro, franka szwajcarskiego, funta brytyjskiego i 100 jenów japońskich z ostatniej tabeli A NBP opublikowanej w każdym roku 2002–2025, wraz z datą i numerem tabeli. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kursy średnie NBP głównych walut na koniec roku (2002–2025) | ListBase",
+    "seo_description": "Download Kursy średnie NBP głównych walut na koniec roku (2002–2025) — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://api.nbp.pl/"
+    ]
+  }
+}

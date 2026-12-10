@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-09T02:35:41.797Z",
-  "total_datasets": 624,
-  "total_records": 1099145,
+  "generated": "2026-12-10T02:26:23.040Z",
+  "total_datasets": 625,
+  "total_records": 1099169,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -2208,6 +2208,35 @@
         "xlsx": {
           "name": "pl-gazowe-elektrownie_PL.xlsx",
           "size": 9685
+        }
+      }
+    },
+    {
+      "id": "pl-kursy-srednie-nbp-na-koniec-roku-2002-2025",
+      "name": "Kursy średnie NBP głównych walut na koniec roku (2002–2025)",
+      "category": "finance",
+      "record_count": 24,
+      "columns": [
+        "rok",
+        "data_notowania",
+        "tabela_nbp",
+        "kurs_usd_pln",
+        "kurs_eur_pln",
+        "kurs_chf_pln",
+        "kurs_gbp_pln",
+        "kurs_100_jpy_pln"
+      ],
+      "source": "https://api.nbp.pl/",
+      "updated": "2026-12",
+      "size": 8494,
+      "files": {
+        "csv": {
+          "name": "pl-kursy-srednie-nbp-na-koniec-roku-2002-2025_PL.csv",
+          "size": 2065
+        },
+        "xlsx": {
+          "name": "pl-kursy-srednie-nbp-na-koniec-roku-2002-2025_PL.xlsx",
+          "size": 8225
         }
       }
     },
