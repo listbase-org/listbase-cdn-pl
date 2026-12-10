@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-10T02:26:32.212Z",
-  "total_datasets": 626,
-  "total_records": 1099194,
+  "generated": "2026-12-10T02:26:41.193Z",
+  "total_datasets": 627,
+  "total_records": 1099219,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -6077,6 +6077,31 @@
         "xlsx": {
           "name": "pl-najczesciej-nagradzani-fryderykami_PL.xlsx",
           "size": 8701
+        }
+      }
+    },
+    {
+      "id": "pl-najlepiej-sprzedajace-sie-albumy-roku-olis",
+      "name": "Najlepiej sprzedające się albumy roku w Polsce według OLiS (2001–2025)",
+      "category": "music",
+      "record_count": 25,
+      "columns": [
+        "rok",
+        "album",
+        "wykonawca",
+        "sprzedaz_egzemplarzy"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/OLiS",
+      "updated": "2026-12",
+      "size": 5245,
+      "files": {
+        "csv": {
+          "name": "pl-najlepiej-sprzedajace-sie-albumy-roku-olis_PL.csv",
+          "size": 1127
+        },
+        "xlsx": {
+          "name": "pl-najlepiej-sprzedajace-sie-albumy-roku-olis_PL.xlsx",
+          "size": 7716
         }
       }
     },

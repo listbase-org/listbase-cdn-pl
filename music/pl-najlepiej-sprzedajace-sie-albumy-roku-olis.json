@@ -1,0 +1,196 @@
+{
+  "id": "pl-najlepiej-sprzedajace-sie-albumy-roku-olis",
+  "name": "Najlepiej sprzedające się albumy roku w Polsce według OLiS (2001–2025)",
+  "title": "Najlepiej sprzedające się albumy roku w Polsce według OLiS (2001–2025)",
+  "description": "Album, który zajął pierwsze miejsce w rocznym zestawieniu sprzedaży OLiS (Oficjalna Lista Sprzedaży) w każdym roku 2001–2025, z wykonawcą i – jeśli znana – liczbą sprzedanych egzemplarzy.",
+  "category": "music",
+  "source": "https://pl.wikipedia.org/wiki/OLiS",
+  "source_url": "https://pl.wikipedia.org/wiki/OLiS",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "album",
+      "label": "Album",
+      "type": "string"
+    },
+    {
+      "key": "wykonawca",
+      "label": "Wykonawca",
+      "type": "string"
+    },
+    {
+      "key": "sprzedaz_egzemplarzy",
+      "label": "Sprzedaz Egzemplarzy",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rok": 2001,
+      "album": "Ad. 4",
+      "wykonawca": "Ich Troje",
+      "sprzedaz_egzemplarzy": 687000
+    },
+    {
+      "rok": 2002,
+      "album": "Po piąte... a niech gadają",
+      "wykonawca": "Ich Troje",
+      "sprzedaz_egzemplarzy": 385000
+    },
+    {
+      "rok": 2003,
+      "album": "The Best of Ich Troje",
+      "wykonawca": "Ich Troje",
+      "sprzedaz_egzemplarzy": 172000
+    },
+    {
+      "rok": 2004,
+      "album": "To, co w życiu ważne",
+      "wykonawca": "Krzysztof Krawczyk",
+      "sprzedaz_egzemplarzy": 90000
+    },
+    {
+      "rok": 2005,
+      "album": "In the Room",
+      "wykonawca": "Krzysztof Kiljański",
+      "sprzedaz_egzemplarzy": 68000
+    },
+    {
+      "rok": 2006,
+      "album": "Psałterz wrześniowy",
+      "wykonawca": "Piotr Rubik i Zbigniew Książek",
+      "sprzedaz_egzemplarzy": 151000
+    },
+    {
+      "rok": 2007,
+      "album": "RMF FM Najlepsza muzyka po polsku",
+      "wykonawca": "różni wykonawcy",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2008,
+      "album": "Feel",
+      "wykonawca": "Feel",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2009,
+      "album": "King of Pop",
+      "wykonawca": "Michael Jackson",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2010,
+      "album": "Soldier of Love",
+      "wykonawca": "Sade",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2011,
+      "album": "21",
+      "wykonawca": "Adele",
+      "sprzedaz_egzemplarzy": 100000
+    },
+    {
+      "rok": 2012,
+      "album": "Myśliwiecka",
+      "wykonawca": "Artur Andrus",
+      "sprzedaz_egzemplarzy": 60000
+    },
+    {
+      "rok": 2013,
+      "album": "Comfort and Happiness",
+      "wykonawca": "Dawid Podsiadło",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2014,
+      "album": "Mini World",
+      "wykonawca": "Indila",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2015,
+      "album": "25",
+      "wykonawca": "Adele",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2016,
+      "album": "Życie po śmierci",
+      "wykonawca": "O.S.T.R.",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2017,
+      "album": "Egzotyka",
+      "wykonawca": "Quebonafide",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2018,
+      "album": "Małomiasteczkowy",
+      "wykonawca": "Dawid Podsiadło",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2019,
+      "album": "Małomiasteczkowy",
+      "wykonawca": "Dawid Podsiadło",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2020,
+      "album": "Romantic Psycho",
+      "wykonawca": "Quebonafide",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2021,
+      "album": "Irenka",
+      "wykonawca": "Sanah",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2022,
+      "album": "Uczta",
+      "wykonawca": "Sanah",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2023,
+      "album": "1-800-Oświecenie",
+      "wykonawca": "Taco Hemingway",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2024,
+      "album": "Kaprysy",
+      "wykonawca": "Sanah",
+      "sprzedaz_egzemplarzy": ""
+    },
+    {
+      "rok": 2025,
+      "album": "Północ / Południe",
+      "wykonawca": "Quebonafide",
+      "sprzedaz_egzemplarzy": ""
+    }
+  ],
+  "meta": {
+    "title": "Najlepiej sprzedające się albumy roku w Polsce według OLiS (2001–2025) - Free Download",
+    "description": "Album, który zajął pierwsze miejsce w rocznym zestawieniu sprzedaży OLiS (Oficjalna Lista Sprzedaży) w każdym roku 2001–2025, z wykonawcą i – jeśli znana – liczbą sprzedanych egzemplarzy. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Najlepiej sprzedające się albumy roku w Polsce według OLiS (2001–2025) | ListBase",
+    "seo_description": "Download Najlepiej sprzedające się albumy roku w Polsce według OLiS (2001–2025) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/OLiS"
+    ]
+  }
+}
