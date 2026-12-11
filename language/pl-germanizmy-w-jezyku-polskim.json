@@ -1,0 +1,1321 @@
+{
+  "id": "pl-germanizmy-w-jezyku-polskim",
+  "name": "Germanizmy w języku polskim",
+  "title": "Germanizmy w języku polskim",
+  "description": "Słowa w języku polskim zapożyczone z języka niemieckiego wraz z niemieckim wyrazem źródłowym i objaśnieniem.",
+  "category": "language",
+  "source": "https://pl.wikipedia.org/wiki/Germanizm",
+  "source_url": "https://pl.wikipedia.org/wiki/Germanizm",
+  "updated": "2026-12",
+  "record_count": 256,
+  "columns": [
+    {
+      "key": "slowo",
+      "label": "Slowo",
+      "type": "string"
+    },
+    {
+      "key": "zrodlo_niemieckie",
+      "label": "Zrodlo Niemieckie",
+      "type": "string"
+    },
+    {
+      "key": "znaczenie_lub_uwagi",
+      "label": "Znaczenie Lub Uwagi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "slowo": "barwa",
+      "zrodlo_niemieckie": "staroniem. barve",
+      "znaczenie_lub_uwagi": "nowoniem. Farbe"
+    },
+    {
+      "slowo": "bawełna",
+      "zrodlo_niemieckie": "Baumwolle",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "blacha",
+      "zrodlo_niemieckie": "Blech",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "blat",
+      "zrodlo_niemieckie": "Blatt",
+      "znaczenie_lub_uwagi": "kartka"
+    },
+    {
+      "slowo": "bolec",
+      "zrodlo_niemieckie": "Bolzen",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "breja",
+      "zrodlo_niemieckie": "Brei",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "brytfanna",
+      "zrodlo_niemieckie": "Bratpfanne",
+      "znaczenie_lub_uwagi": "patelnia"
+    },
+    {
+      "slowo": "budować",
+      "zrodlo_niemieckie": "średnio-wysoko niem. büden",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "burmistrz",
+      "zrodlo_niemieckie": "Bürgermeister",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "cegła",
+      "zrodlo_niemieckie": "Ziegel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "chleb",
+      "zrodlo_niemieckie": "Laib",
+      "znaczenie_lub_uwagi": "bochenek"
+    },
+    {
+      "slowo": "cug (w kominie)",
+      "zrodlo_niemieckie": "Zug",
+      "znaczenie_lub_uwagi": "ciągnięcie"
+    },
+    {
+      "slowo": "cugle",
+      "zrodlo_niemieckie": "Zügel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "cukier",
+      "zrodlo_niemieckie": "Zucker",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "cel",
+      "zrodlo_niemieckie": "Ziel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "cela",
+      "zrodlo_niemieckie": "Zelle",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "dach",
+      "zrodlo_niemieckie": "Dach",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "dyszel",
+      "zrodlo_niemieckie": "Deichsel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "dedeery",
+      "zrodlo_niemieckie": "DDR",
+      "znaczenie_lub_uwagi": "Deutsche Demokratische Republik) (z polskim odpowiednikiem NRD (Niemiecka Republika Demokratyczna)"
+    },
+    {
+      "slowo": "dekel lub dekiel",
+      "zrodlo_niemieckie": "Deckel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "drukować",
+      "zrodlo_niemieckie": "drucken i drücken",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "drut",
+      "zrodlo_niemieckie": "Draht",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "erzac",
+      "zrodlo_niemieckie": "Ersatz",
+      "znaczenie_lub_uwagi": "substytut; zamiennik"
+    },
+    {
+      "slowo": "fach",
+      "zrodlo_niemieckie": "Fach",
+      "znaczenie_lub_uwagi": "specjalizacja"
+    },
+    {
+      "slowo": "tafla",
+      "zrodlo_niemieckie": "Tafel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "felerny",
+      "zrodlo_niemieckie": "Fehler",
+      "znaczenie_lub_uwagi": "wadliwy, z usterką"
+    },
+    {
+      "slowo": "fajerwerk",
+      "zrodlo_niemieckie": "Feuerwerk",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "fajnie",
+      "zrodlo_niemieckie": "fein!",
+      "znaczenie_lub_uwagi": "bardzo dobrze!"
+    },
+    {
+      "slowo": "fajrant",
+      "zrodlo_niemieckie": "Feierabend",
+      "znaczenie_lub_uwagi": "koniec pracy"
+    },
+    {
+      "slowo": "fałda",
+      "zrodlo_niemieckie": "Falte",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "fałsz",
+      "zrodlo_niemieckie": "falsch",
+      "znaczenie_lub_uwagi": "źle"
+    },
+    {
+      "slowo": "farba",
+      "zrodlo_niemieckie": "Farbe",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "ferajna",
+      "zrodlo_niemieckie": "Verein",
+      "znaczenie_lub_uwagi": "stowarzyszenie"
+    },
+    {
+      "slowo": "filc",
+      "zrodlo_niemieckie": "Filz",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "felga",
+      "zrodlo_niemieckie": "Felge",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "flanka",
+      "zrodlo_niemieckie": "Flanke",
+      "znaczenie_lub_uwagi": "bok, strona zewnętrzna"
+    },
+    {
+      "slowo": "flaszka",
+      "zrodlo_niemieckie": "Flasche",
+      "znaczenie_lub_uwagi": "butelka"
+    },
+    {
+      "slowo": "flauta",
+      "zrodlo_niemieckie": "Flaute",
+      "znaczenie_lub_uwagi": "wyciszenie, osłabienie"
+    },
+    {
+      "slowo": "flis, flisak",
+      "zrodlo_niemieckie": "Floß",
+      "znaczenie_lub_uwagi": "tratwa"
+    },
+    {
+      "slowo": "fuga",
+      "zrodlo_niemieckie": "Fuge",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "fracht",
+      "zrodlo_niemieckie": "Fracht",
+      "znaczenie_lub_uwagi": "towar transportowany) (np. fracht kolejowy, fracht kołowy"
+    },
+    {
+      "slowo": "frajda",
+      "zrodlo_niemieckie": "Freude",
+      "znaczenie_lub_uwagi": "radość"
+    },
+    {
+      "slowo": "frajer",
+      "zrodlo_niemieckie": "Freier",
+      "znaczenie_lub_uwagi": "klient prostytutki"
+    },
+    {
+      "slowo": "furman",
+      "zrodlo_niemieckie": "Fuhrmann",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "furmanka",
+      "zrodlo_niemieckie": "Fuhrmann",
+      "znaczenie_lub_uwagi": "ze znaczeniem konny"
+    },
+    {
+      "slowo": "furtka",
+      "zrodlo_niemieckie": "Furt",
+      "znaczenie_lub_uwagi": "bardzo płytkie miejsce w rzece, przez które można przejechać wozem lub przejść pieszo"
+    },
+    {
+      "slowo": "futerał",
+      "zrodlo_niemieckie": "Futteral",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "ganek",
+      "zrodlo_niemieckie": "Gang",
+      "znaczenie_lub_uwagi": "korytarz"
+    },
+    {
+      "slowo": "geszefciarz",
+      "zrodlo_niemieckie": "Geschäft",
+      "znaczenie_lub_uwagi": "interes"
+    },
+    {
+      "slowo": "geszeft",
+      "zrodlo_niemieckie": "Geschäft",
+      "znaczenie_lub_uwagi": "interes"
+    },
+    {
+      "slowo": "glajchszaltowanie",
+      "zrodlo_niemieckie": "gleichschalten",
+      "znaczenie_lub_uwagi": "ujednolicać (dosł.) podłączać pod to samo"
+    },
+    {
+      "slowo": "gmina",
+      "zrodlo_niemieckie": "Gemeinde",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "gradacja",
+      "zrodlo_niemieckie": "Grad",
+      "znaczenie_lub_uwagi": "stopień"
+    },
+    {
+      "slowo": "grat",
+      "zrodlo_niemieckie": "Gerät",
+      "znaczenie_lub_uwagi": "urządzenie"
+    },
+    {
+      "slowo": "gruby",
+      "zrodlo_niemieckie": "grob",
+      "znaczenie_lub_uwagi": "niewygładzony, nieociosany, duży"
+    },
+    {
+      "slowo": "grunt",
+      "zrodlo_niemieckie": "Grund",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "gwałt",
+      "zrodlo_niemieckie": "Gewalt",
+      "znaczenie_lub_uwagi": "przemoc; siła"
+    },
+    {
+      "slowo": "gwint",
+      "zrodlo_niemieckie": "Gewinde",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "haftować",
+      "zrodlo_niemieckie": "heften",
+      "znaczenie_lub_uwagi": "spinać, przyczepiać"
+    },
+    {
+      "slowo": "hajlować",
+      "zrodlo_niemieckie": "Heil!",
+      "znaczenie_lub_uwagi": "[niech będzie ci oddana] cześć!"
+    },
+    {
+      "slowo": "hak",
+      "zrodlo_niemieckie": "Haken",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "hamulec",
+      "zrodlo_niemieckie": "Hemmholz",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "handel",
+      "zrodlo_niemieckie": "Handel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "hartować, zahartować",
+      "zrodlo_niemieckie": "hart",
+      "znaczenie_lub_uwagi": "twardy) i härten (hartować"
+    },
+    {
+      "slowo": "hebel",
+      "zrodlo_niemieckie": "Hebel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "heca",
+      "zrodlo_niemieckie": "hetzen",
+      "znaczenie_lub_uwagi": "natarczywie ponaglać, napierać"
+    },
+    {
+      "slowo": "hitlerowski, hitlerowiec",
+      "zrodlo_niemieckie": "Adolf Hitler",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "holować",
+      "zrodlo_niemieckie": "holen",
+      "znaczenie_lub_uwagi": "ze znaczeniami przynieść, przyprowadzić"
+    },
+    {
+      "slowo": "horda",
+      "zrodlo_niemieckie": "Horde",
+      "znaczenie_lub_uwagi": "przemieszczająca się dzika banda ludzi lub zwierząt"
+    },
+    {
+      "slowo": "Haubica",
+      "zrodlo_niemieckie": "Haubitzen",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "huta",
+      "zrodlo_niemieckie": "Hütte",
+      "znaczenie_lub_uwagi": "hata; huta"
+    },
+    {
+      "slowo": "jarmark",
+      "zrodlo_niemieckie": "Jahrmarkt",
+      "znaczenie_lub_uwagi": "doroczny jarmark"
+    },
+    {
+      "slowo": "jo",
+      "zrodlo_niemieckie": "Ja",
+      "znaczenie_lub_uwagi": "tak) (powszechne w gwarach Warmii, Mazur, Kujaw i Pomorza"
+    },
+    {
+      "slowo": "kabel",
+      "zrodlo_niemieckie": "Kabel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kac",
+      "zrodlo_niemieckie": "Katzenjammer",
+      "znaczenie_lub_uwagi": "kocie miauczenie"
+    },
+    {
+      "slowo": "kajuta",
+      "zrodlo_niemieckie": "Kajüte",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kamerdyner",
+      "zrodlo_niemieckie": "Kammerdiener",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kanclerz",
+      "zrodlo_niemieckie": "Kanzler",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kanister",
+      "zrodlo_niemieckie": "Kanister",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kanka",
+      "zrodlo_niemieckie": "Kanne",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kant",
+      "zrodlo_niemieckie": "Kante",
+      "znaczenie_lub_uwagi": "róg [np. u stołu]"
+    },
+    {
+      "slowo": "kapsel",
+      "zrodlo_niemieckie": "Kapsel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kartofel",
+      "zrodlo_niemieckie": "Kartoffel",
+      "znaczenie_lub_uwagi": "dalej też kartoflany"
+    },
+    {
+      "slowo": "kasa",
+      "zrodlo_niemieckie": "Kasse",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kelner",
+      "zrodlo_niemieckie": "Kellner",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kibel",
+      "zrodlo_niemieckie": "Kübel",
+      "znaczenie_lub_uwagi": "drewniane wiadro) (→ kubeł"
+    },
+    {
+      "slowo": "kicz",
+      "zrodlo_niemieckie": "Kitsch",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kielnia",
+      "zrodlo_niemieckie": "Kelle",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kielich",
+      "zrodlo_niemieckie": "Kelch",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kiermasz",
+      "zrodlo_niemieckie": "Kirmesse",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kierunek",
+      "zrodlo_niemieckie": "kehren",
+      "znaczenie_lub_uwagi": "staroniem. ruszać się"
+    },
+    {
+      "slowo": "kino",
+      "zrodlo_niemieckie": "Kino",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kit",
+      "zrodlo_niemieckie": "Kitt",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "klamra",
+      "zrodlo_niemieckie": "Klammer",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kleks",
+      "zrodlo_niemieckie": "Klecks",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "klej",
+      "zrodlo_niemieckie": "Kleber",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "klejnot",
+      "zrodlo_niemieckie": "Kleinod",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "knajpa",
+      "zrodlo_niemieckie": "Kneipe",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "knedel",
+      "zrodlo_niemieckie": "Knödel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "komin",
+      "zrodlo_niemieckie": "Kamin",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "krach",
+      "zrodlo_niemieckie": "Krach",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kram",
+      "zrodlo_niemieckie": "Kram",
+      "znaczenie_lub_uwagi": "np. Jaki Pan, taki kram."
+    },
+    {
+      "slowo": "kubeł",
+      "zrodlo_niemieckie": "Kübel",
+      "znaczenie_lub_uwagi": "drewniane wiadro) (→ kibel"
+    },
+    {
+      "slowo": "kula",
+      "zrodlo_niemieckie": "Kugel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kumpel",
+      "zrodlo_niemieckie": "Kumpel",
+      "znaczenie_lub_uwagi": "górnik) (dalej też kumplować się, kumpelski"
+    },
+    {
+      "slowo": "kunszt",
+      "zrodlo_niemieckie": "Kunst",
+      "znaczenie_lub_uwagi": "sztuka"
+    },
+    {
+      "slowo": "kurort",
+      "zrodlo_niemieckie": "Kurort",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kuśnierz",
+      "zrodlo_niemieckie": "Kürschner",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "kształt",
+      "zrodlo_niemieckie": "Gestalt",
+      "znaczenie_lub_uwagi": "forma, wygląd; postać"
+    },
+    {
+      "slowo": "lada",
+      "zrodlo_niemieckie": "Laden",
+      "znaczenie_lub_uwagi": "sklep"
+    },
+    {
+      "slowo": "ląd",
+      "zrodlo_niemieckie": "Land",
+      "znaczenie_lub_uwagi": "ziemia, kraj"
+    },
+    {
+      "slowo": "lamus",
+      "zrodlo_niemieckie": "Lehmhaus",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "landszaft",
+      "zrodlo_niemieckie": "Landschaft",
+      "znaczenie_lub_uwagi": "krajobraz"
+    },
+    {
+      "slowo": "leitmotyw, też leitmotiv",
+      "zrodlo_niemieckie": "niem. Leitmotiv, za pośrednictwem jęz. angielskiego",
+      "znaczenie_lub_uwagi": "myśl wiodąca, motyw przewodni"
+    },
+    {
+      "slowo": "lochy",
+      "zrodlo_niemieckie": "Loch",
+      "znaczenie_lub_uwagi": "dziura"
+    },
+    {
+      "slowo": "lufcik",
+      "zrodlo_niemieckie": "Luft",
+      "znaczenie_lub_uwagi": "powietrze"
+    },
+    {
+      "slowo": "luka",
+      "zrodlo_niemieckie": "Lücke",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "luz",
+      "zrodlo_niemieckie": "lose",
+      "znaczenie_lub_uwagi": "oddzielnie, luzem"
+    },
+    {
+      "slowo": "luzem",
+      "zrodlo_niemieckie": "lose",
+      "znaczenie_lub_uwagi": "oddzielnie"
+    },
+    {
+      "slowo": "ładować",
+      "zrodlo_niemieckie": "laden",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "majstersztyk",
+      "zrodlo_niemieckie": "Meisterstück",
+      "znaczenie_lub_uwagi": "wybitne dzieło"
+    },
+    {
+      "slowo": "malarz",
+      "zrodlo_niemieckie": "Maler, dalej też malarski",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "malować",
+      "zrodlo_niemieckie": "malen, dalej też po-/za-/na-/prze-/do-/podmalować, malowniczy, malunek, malowidło, malarstwo",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "marszruta",
+      "zrodlo_niemieckie": "Marschrute",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "medykament",
+      "zrodlo_niemieckie": "Medikament",
+      "znaczenie_lub_uwagi": "lek"
+    },
+    {
+      "slowo": "mistrz",
+      "zrodlo_niemieckie": "średnioniem. mister, nowoniem. Meister",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "nazistowski",
+      "zrodlo_niemieckie": "Nazi, skrót od nazionalsozialistisch",
+      "znaczenie_lub_uwagi": "narodowosocjalistyczny), dalej też nazizm, z niem. odpowiednikiem Nazionalsozialismus (narodowy socjalizm) i nazista z niem. odpowiednikiem Nazionalsozialist (narodowy socjalista"
+    },
+    {
+      "slowo": "obcas",
+      "zrodlo_niemieckie": "Absatz",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "ofiara",
+      "zrodlo_niemieckie": "Opfer",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "pakować",
+      "zrodlo_niemieckie": "packen",
+      "znaczenie_lub_uwagi": "dalej też paczka"
+    },
+    {
+      "slowo": "panzerfaust (pancerfaust)",
+      "zrodlo_niemieckie": "Panzerfaust",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "pancerz",
+      "zrodlo_niemieckie": "Panzer",
+      "znaczenie_lub_uwagi": "skorupa, czołg"
+    },
+    {
+      "slowo": "pancerz",
+      "zrodlo_niemieckie": "Panzer",
+      "znaczenie_lub_uwagi": "dalej też pancerny, opancerzyć"
+    },
+    {
+      "slowo": "pech",
+      "zrodlo_niemieckie": "Pech",
+      "znaczenie_lub_uwagi": "dalej też pechowy, zapeszyć"
+    },
+    {
+      "slowo": "pędzel",
+      "zrodlo_niemieckie": "Pinsel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "pielęgnować",
+      "zrodlo_niemieckie": "pflegen",
+      "znaczenie_lub_uwagi": "dalej też pielęgniarka, pielęgniarz, pielęgnacja, pielęgnacyjny"
+    },
+    {
+      "slowo": "plądrować",
+      "zrodlo_niemieckie": "plündern",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "plajta",
+      "zrodlo_niemieckie": "Pleite",
+      "znaczenie_lub_uwagi": "dalej też splajtować"
+    },
+    {
+      "slowo": "plac",
+      "zrodlo_niemieckie": "Platz",
+      "znaczenie_lub_uwagi": "miejsce, plac), (dalej też uplasować się"
+    },
+    {
+      "slowo": "pręgierz",
+      "zrodlo_niemieckie": "Pranger",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "próbować",
+      "zrodlo_niemieckie": "probieren",
+      "znaczenie_lub_uwagi": "dalej też próbny"
+    },
+    {
+      "slowo": "prysznic",
+      "zrodlo_niemieckie": "Vincenz Priessnitz",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "przeflancować",
+      "zrodlo_niemieckie": "pflanzen",
+      "znaczenie_lub_uwagi": "sadzić, zasadzić"
+    },
+    {
+      "slowo": "rabować",
+      "zrodlo_niemieckie": "rauben",
+      "znaczenie_lub_uwagi": "dalej też rabunek"
+    },
+    {
+      "slowo": "rachować",
+      "zrodlo_niemieckie": "rechnen",
+      "znaczenie_lub_uwagi": "liczyć"
+    },
+    {
+      "slowo": "rachunek",
+      "zrodlo_niemieckie": "Rechnung",
+      "znaczenie_lub_uwagi": "dalej też rachunkowy"
+    },
+    {
+      "slowo": "radca, radny",
+      "zrodlo_niemieckie": "Rat",
+      "znaczenie_lub_uwagi": "osoba), Stadtrat (osoba) (dalej też radzić"
+    },
+    {
+      "slowo": "rajbach (rozróba, zamieszanie, hałas)",
+      "zrodlo_niemieckie": "Reibach",
+      "znaczenie_lub_uwagi": "niemoralne zarabianie dużych pieniędzy na granicy oszustwa"
+    },
+    {
+      "slowo": "ratować",
+      "zrodlo_niemieckie": "retten",
+      "znaczenie_lub_uwagi": "dalej też ratunek"
+    },
+    {
+      "slowo": "ratusz",
+      "zrodlo_niemieckie": "średnioniem. rathus, nowoniem. Rathaus",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "rausz",
+      "zrodlo_niemieckie": "Rausch",
+      "znaczenie_lub_uwagi": "szum akustyczny, szum w głowie"
+    },
+    {
+      "slowo": "realpolityka",
+      "zrodlo_niemieckie": "Realpolitik",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "regał",
+      "zrodlo_niemieckie": "Regal",
+      "znaczenie_lub_uwagi": "półka"
+    },
+    {
+      "slowo": "rejwach (rwetes, zamieszanie, raban)",
+      "zrodlo_niemieckie": "Reibach",
+      "znaczenie_lub_uwagi": "niemoralne zarabianie dużych pieniędzy na granicy oszustwa"
+    },
+    {
+      "slowo": "rentgen",
+      "zrodlo_niemieckie": "Röntgen",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "rudel",
+      "zrodlo_niemieckie": "Rudel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "runda",
+      "zrodlo_niemieckie": "Runde i rund",
+      "znaczenie_lub_uwagi": "okrągły"
+    },
+    {
+      "slowo": "rura",
+      "zrodlo_niemieckie": "Röhre lub Rohr",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "ruszt",
+      "zrodlo_niemieckie": "Rost",
+      "znaczenie_lub_uwagi": "ruszt [w piekarniku]"
+    },
+    {
+      "slowo": "rycerz",
+      "zrodlo_niemieckie": "Ritter",
+      "znaczenie_lub_uwagi": "dalej też rycerski"
+    },
+    {
+      "slowo": "rygiel",
+      "zrodlo_niemieckie": "Riegel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "rynek",
+      "zrodlo_niemieckie": "Ring",
+      "znaczenie_lub_uwagi": "pierścień, obwodnica) (dalej też rynkowy, rynkowny"
+    },
+    {
+      "slowo": "ryngraf",
+      "zrodlo_niemieckie": "Ringkragen",
+      "znaczenie_lub_uwagi": "okrągły kołnierz"
+    },
+    {
+      "slowo": "rynna",
+      "zrodlo_niemieckie": "Rinne / Dachrinne",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "rynsztok",
+      "zrodlo_niemieckie": "Rinnstein",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "saksy (np. wyjechać na saksy)",
+      "zrodlo_niemieckie": "Sachsen",
+      "znaczenie_lub_uwagi": "Saksonia"
+    },
+    {
+      "slowo": "smak",
+      "zrodlo_niemieckie": "Geschmack",
+      "znaczenie_lub_uwagi": "dalej też smakować"
+    },
+    {
+      "slowo": "smalec",
+      "zrodlo_niemieckie": "Schmalz",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "smar",
+      "zrodlo_niemieckie": "Schmier",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "sołtys",
+      "zrodlo_niemieckie": "Schultheiss",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "spichlerz",
+      "zrodlo_niemieckie": "Speicher",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "stempel",
+      "zrodlo_niemieckie": "Stempel",
+      "znaczenie_lub_uwagi": "dalej też stemplować"
+    },
+    {
+      "slowo": "stryczek",
+      "zrodlo_niemieckie": "Strick",
+      "znaczenie_lub_uwagi": "sznurek"
+    },
+    {
+      "slowo": "szacować",
+      "zrodlo_niemieckie": "schätzen",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szajba",
+      "zrodlo_niemieckie": "Scheibe",
+      "znaczenie_lub_uwagi": "płaski i okrągły przedmiot; szyba) (→ szyba"
+    },
+    {
+      "slowo": "szajs",
+      "zrodlo_niemieckie": "Scheiße",
+      "znaczenie_lub_uwagi": "gówno"
+    },
+    {
+      "slowo": "szalunek",
+      "zrodlo_niemieckie": "Schalung",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szaniec",
+      "zrodlo_niemieckie": "Schanze",
+      "znaczenie_lub_uwagi": "przykład Wilczy Szaniec"
+    },
+    {
+      "slowo": "szkic",
+      "zrodlo_niemieckie": "Skizze",
+      "znaczenie_lub_uwagi": "dalej też szkicować"
+    },
+    {
+      "slowo": "szlaban",
+      "zrodlo_niemieckie": "Schlagbaum",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szlafrok",
+      "zrodlo_niemieckie": "Schlafrock",
+      "znaczenie_lub_uwagi": "podomka"
+    },
+    {
+      "slowo": "szlagier",
+      "zrodlo_niemieckie": "Schlager",
+      "znaczenie_lub_uwagi": "hit muzyczny w stylu lat 50. do 70."
+    },
+    {
+      "slowo": "szlak",
+      "zrodlo_niemieckie": "Schlag",
+      "znaczenie_lub_uwagi": "uderzenie"
+    },
+    {
+      "slowo": "szlaka",
+      "zrodlo_niemieckie": "Schlacke",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szlam",
+      "zrodlo_niemieckie": "Schlamm",
+      "znaczenie_lub_uwagi": "błoto"
+    },
+    {
+      "slowo": "szlif",
+      "zrodlo_niemieckie": "Schliff",
+      "znaczenie_lub_uwagi": "dalej też szlifować"
+    },
+    {
+      "slowo": "szlochać",
+      "zrodlo_niemieckie": "schluchzen",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szmalcownik",
+      "zrodlo_niemieckie": "polskiego jidysz szmalc",
+      "znaczenie_lub_uwagi": "grube pieniądze), od niem. Schmalz (smalec) (dalej też szmal"
+    },
+    {
+      "slowo": "sznurek",
+      "zrodlo_niemieckie": "Schnur",
+      "znaczenie_lub_uwagi": "lina, sznurek"
+    },
+    {
+      "slowo": "szpachla",
+      "zrodlo_niemieckie": "Spachtel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szpadel",
+      "zrodlo_niemieckie": "Spadel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szpic",
+      "zrodlo_niemieckie": "Spitze",
+      "znaczenie_lub_uwagi": "ze znaczeniami wierzchołek, czubek"
+    },
+    {
+      "slowo": "szpicel",
+      "zrodlo_niemieckie": "Spitzel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szpilka",
+      "zrodlo_niemieckie": "Spitze",
+      "znaczenie_lub_uwagi": "wierzchołek, czubek"
+    },
+    {
+      "slowo": "szpital",
+      "zrodlo_niemieckie": "Spital",
+      "znaczenie_lub_uwagi": "szpital [w Austrii i Szwajcarii]"
+    },
+    {
+      "slowo": "szprycha",
+      "zrodlo_niemieckie": "spritzen",
+      "znaczenie_lub_uwagi": "pryskać"
+    },
+    {
+      "slowo": "szrot",
+      "zrodlo_niemieckie": "Schrott",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szranka",
+      "zrodlo_niemieckie": "Schranke",
+      "znaczenie_lub_uwagi": "np. stawać z kimś w szranki"
+    },
+    {
+      "slowo": "sztab",
+      "zrodlo_niemieckie": "Stab",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "sztafeta",
+      "zrodlo_niemieckie": "Staffel",
+      "znaczenie_lub_uwagi": "część większej ilości"
+    },
+    {
+      "slowo": "[pijany w] sztok",
+      "zrodlo_niemieckie": "stockbetrunken",
+      "znaczenie_lub_uwagi": "pijany jak kij"
+    },
+    {
+      "slowo": "sztanca, sztancować",
+      "zrodlo_niemieckie": "Stanze",
+      "znaczenie_lub_uwagi": "przyrząd do wykrawania), stanzen (wykrawać"
+    },
+    {
+      "slowo": "sztanga",
+      "zrodlo_niemieckie": "Stange",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "sztolnia",
+      "zrodlo_niemieckie": "Stollen",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "sztorm",
+      "zrodlo_niemieckie": "Sturm",
+      "znaczenie_lub_uwagi": "burza, nawałnica"
+    },
+    {
+      "slowo": "sztuczny",
+      "zrodlo_niemieckie": "Kunst",
+      "znaczenie_lub_uwagi": "sztuka"
+    },
+    {
+      "slowo": "sztuka",
+      "zrodlo_niemieckie": "Stück",
+      "znaczenie_lub_uwagi": "pojedyncza część"
+    },
+    {
+      "slowo": "sztukować",
+      "zrodlo_niemieckie": "Stück",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "sztywny",
+      "zrodlo_niemieckie": "steif",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szufla",
+      "zrodlo_niemieckie": "Schaufel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szufelka",
+      "zrodlo_niemieckie": "Schaufel",
+      "znaczenie_lub_uwagi": "ze znaczeniem szufla"
+    },
+    {
+      "slowo": "szuflada",
+      "zrodlo_niemieckie": "Schublade",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "Szwab",
+      "zrodlo_niemieckie": "Schwabe",
+      "znaczenie_lub_uwagi": "mieszkaniec Szwabii"
+    },
+    {
+      "slowo": "szwagier",
+      "zrodlo_niemieckie": "Schwager",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "Szwajcar",
+      "zrodlo_niemieckie": "Schweizer",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szwank",
+      "zrodlo_niemieckie": "schwanken",
+      "znaczenie_lub_uwagi": "chwiać się, być niepewnym"
+    },
+    {
+      "slowo": "szwankować",
+      "zrodlo_niemieckie": "schwanken",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szwarccharakter",
+      "zrodlo_niemieckie": "Schwarzcharakter",
+      "znaczenie_lub_uwagi": "czarny charakter"
+    },
+    {
+      "slowo": "szwindel",
+      "zrodlo_niemieckie": "Schwindel",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "szyba",
+      "zrodlo_niemieckie": "Scheibe",
+      "znaczenie_lub_uwagi": "płaski i okrągły przedmiot, szyba) (→ szajba"
+    },
+    {
+      "slowo": "szyberdach",
+      "zrodlo_niemieckie": "Schiebedach",
+      "znaczenie_lub_uwagi": "przesuwane okno dachowe"
+    },
+    {
+      "slowo": "szyld",
+      "zrodlo_niemieckie": "Schild",
+      "znaczenie_lub_uwagi": "tablica, znak z napisem"
+    },
+    {
+      "slowo": "szyna",
+      "zrodlo_niemieckie": "Schiene",
+      "znaczenie_lub_uwagi": "dalej też szynowy"
+    },
+    {
+      "slowo": "szynka",
+      "zrodlo_niemieckie": "Schinken",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "śruba",
+      "zrodlo_niemieckie": "Schraube",
+      "znaczenie_lub_uwagi": "dalej też śrubować"
+    },
+    {
+      "slowo": "ślusarz",
+      "zrodlo_niemieckie": "Schlosser",
+      "znaczenie_lub_uwagi": "z początku jako ślósarz"
+    },
+    {
+      "slowo": "tańczyć",
+      "zrodlo_niemieckie": "tanzen",
+      "znaczenie_lub_uwagi": "dalej też tańcować"
+    },
+    {
+      "slowo": "tancerz",
+      "zrodlo_niemieckie": "Tänzer",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "taniec",
+      "zrodlo_niemieckie": "Tanz",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "talerz",
+      "zrodlo_niemieckie": "Teller",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "tank",
+      "zrodlo_niemieckie": "Tank",
+      "znaczenie_lub_uwagi": "dalej też tankować"
+    },
+    {
+      "slowo": "traf",
+      "zrodlo_niemieckie": "treffen",
+      "znaczenie_lub_uwagi": "traf) (trafić (w coś)) (dalej też trafny, trafić"
+    },
+    {
+      "slowo": "trunek",
+      "zrodlo_niemieckie": "Trank",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "tygiel",
+      "zrodlo_niemieckie": "Tiegel",
+      "znaczenie_lub_uwagi": "duży garnek"
+    },
+    {
+      "slowo": "urlop",
+      "zrodlo_niemieckie": "Urlaub",
+      "znaczenie_lub_uwagi": "dalej też urlopowy"
+    },
+    {
+      "slowo": "wajcha",
+      "zrodlo_niemieckie": "Weiche",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "walec",
+      "zrodlo_niemieckie": "Waltze",
+      "znaczenie_lub_uwagi": "dalej też walcować"
+    },
+    {
+      "slowo": "walc",
+      "zrodlo_niemieckie": "Waltzer",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "wał",
+      "zrodlo_niemieckie": "Wall",
+      "znaczenie_lub_uwagi": "wał rzeczny) i Welle (wał maszynowy"
+    },
+    {
+      "slowo": "wanna",
+      "zrodlo_niemieckie": "Wanne / Badewanne",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "wazon",
+      "zrodlo_niemieckie": "Vase",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "warsztat",
+      "zrodlo_niemieckie": "Werkstatt",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "wart, warty",
+      "zrodlo_niemieckie": "wert",
+      "znaczenie_lub_uwagi": "dalej też wartość, wartościowy"
+    },
+    {
+      "slowo": "warunek",
+      "zrodlo_niemieckie": "wahr",
+      "znaczenie_lub_uwagi": "prawdziwy) (dalej też warunkowy"
+    },
+    {
+      "slowo": "weksel",
+      "zrodlo_niemieckie": "Wechsel",
+      "znaczenie_lub_uwagi": "dalej też zwekslować"
+    },
+    {
+      "slowo": "weltszmerc",
+      "zrodlo_niemieckie": "Weltschmerz",
+      "znaczenie_lub_uwagi": "ból istnienia"
+    },
+    {
+      "slowo": "wihajster",
+      "zrodlo_niemieckie": "wie heißt er?",
+      "znaczenie_lub_uwagi": "jak on się nazywa?"
+    },
+    {
+      "slowo": "winszować (składać życzenia, gratulować)",
+      "zrodlo_niemieckie": "wünschen",
+      "znaczenie_lub_uwagi": "życzyć"
+    },
+    {
+      "slowo": "wójt",
+      "zrodlo_niemieckie": "Vogt, pierwotnie z łaciny advocatus",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "wrak",
+      "zrodlo_niemieckie": "Wrack",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "wunderwaffe",
+      "zrodlo_niemieckie": "Wunderwaffe",
+      "znaczenie_lub_uwagi": "cudowna broń"
+    },
+    {
+      "slowo": "wyklarować, klarować",
+      "zrodlo_niemieckie": "klar",
+      "znaczenie_lub_uwagi": "wyraźny, jasny"
+    },
+    {
+      "slowo": "wypucować",
+      "zrodlo_niemieckie": "putzen",
+      "znaczenie_lub_uwagi": "czyścić, myć"
+    },
+    {
+      "slowo": "wytrych",
+      "zrodlo_niemieckie": "Dietrich",
+      "znaczenie_lub_uwagi": ""
+    },
+    {
+      "slowo": "zaszlachtować",
+      "zrodlo_niemieckie": "schlachten",
+      "znaczenie_lub_uwagi": "ubić, zarżnąć"
+    },
+    {
+      "slowo": "żołdak",
+      "zrodlo_niemieckie": "Söldner",
+      "znaczenie_lub_uwagi": "dalej też żołnierz"
+    }
+  ],
+  "meta": {
+    "title": "Germanizmy w języku polskim - Free Download",
+    "description": "Słowa w języku polskim zapożyczone z języka niemieckiego wraz z niemieckim wyrazem źródłowym i objaśnieniem. Contains 256 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Germanizmy w języku polskim | ListBase",
+    "seo_description": "Download Germanizmy w języku polskim — 256 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 256 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Germanizm"
+    ]
+  }
+}

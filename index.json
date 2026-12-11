@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-10T02:26:41.193Z",
-  "total_datasets": 627,
-  "total_records": 1099219,
+  "generated": "2026-12-11T02:23:56.416Z",
+  "total_datasets": 628,
+  "total_records": 1099475,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -5410,6 +5410,30 @@
         "xlsx": {
           "name": "pl-dialekty-jezyka-polskiego_PL.xlsx",
           "size": 7941
+        }
+      }
+    },
+    {
+      "id": "pl-germanizmy-w-jezyku-polskim",
+      "name": "Germanizmy w języku polskim",
+      "category": "language",
+      "record_count": 256,
+      "columns": [
+        "slowo",
+        "zrodlo_niemieckie",
+        "znaczenie_lub_uwagi"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Germanizm",
+      "updated": "2026-12",
+      "size": 33119,
+      "files": {
+        "csv": {
+          "name": "pl-germanizmy-w-jezyku-polskim_PL.csv",
+          "size": 9709
+        },
+        "xlsx": {
+          "name": "pl-germanizmy-w-jezyku-polskim_PL.xlsx",
+          "size": 15349
         }
       }
     },
