@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-11T02:23:56.416Z",
-  "total_datasets": 628,
-  "total_records": 1099475,
+  "generated": "2026-12-11T02:24:05.933Z",
+  "total_datasets": 629,
+  "total_records": 1099530,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -14402,6 +14402,32 @@
         "xlsx": {
           "name": "pl-instytuty-badawcze_PL.xlsx",
           "size": 13143
+        }
+      }
+    },
+    {
+      "id": "pl-rekordy-temperatury-imgw",
+      "name": "Najwyższe i najniższe temperatury powietrza w Polsce (IMGW, od 1951)",
+      "category": "science",
+      "record_count": 55,
+      "columns": [
+        "rodzaj",
+        "temperatura_c",
+        "miejsce",
+        "wojewodztwo",
+        "data"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Rekordy_klimatyczne_w_Polsce",
+      "updated": "2026-12",
+      "size": 11551,
+      "files": {
+        "csv": {
+          "name": "pl-rekordy-temperatury-imgw_PL.csv",
+          "size": 3866
+        },
+        "xlsx": {
+          "name": "pl-rekordy-temperatury-imgw_PL.xlsx",
+          "size": 8738
         }
       }
     },

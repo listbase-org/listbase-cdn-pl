@@ -1,0 +1,436 @@
+{
+  "id": "pl-rekordy-temperatury-imgw",
+  "name": "Najwyższe i najniższe temperatury powietrza w Polsce (IMGW, od 1951)",
+  "title": "Najwyższe i najniższe temperatury powietrza w Polsce (IMGW, od 1951)",
+  "description": "Rekordowo wysokie i niskie temperatury powietrza zmierzone w Polsce według oficjalnych danych IMGW od 1951 roku, z miejscem, województwem i datą.",
+  "category": "science",
+  "source": "https://pl.wikipedia.org/wiki/Rekordy_klimatyczne_w_Polsce",
+  "source_url": "https://pl.wikipedia.org/wiki/Rekordy_klimatyczne_w_Polsce",
+  "updated": "2026-12",
+  "record_count": 55,
+  "columns": [
+    {
+      "key": "rodzaj",
+      "label": "Rodzaj",
+      "type": "string"
+    },
+    {
+      "key": "temperatura_c",
+      "label": "Temperatura C",
+      "type": "number"
+    },
+    {
+      "key": "miejsce",
+      "label": "Miejsce",
+      "type": "string"
+    },
+    {
+      "key": "wojewodztwo",
+      "label": "Wojewodztwo",
+      "type": "string"
+    },
+    {
+      "key": "data",
+      "label": "Data",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 40.6,
+      "miejsce": "Kołuda Wielka",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "data": "28 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 40.5,
+      "miejsce": "Słubice",
+      "wojewodztwo": "lubuskie",
+      "data": "28 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 40.1,
+      "miejsce": "Babimost",
+      "wojewodztwo": "lubuskie",
+      "data": "28 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 40,
+      "miejsce": "Krzyż Wielkopolski",
+      "wojewodztwo": "wielkopolskie",
+      "data": "28 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 39.9,
+      "miejsce": "Toruń",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "data": "28 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 39.8,
+      "miejsce": "Puławy",
+      "wojewodztwo": "lubelskie",
+      "data": "29 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 39.5,
+      "miejsce": "Prudnik",
+      "wojewodztwo": "opolskie",
+      "data": "5 sierpnia 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 39.4,
+      "miejsce": "Legnica",
+      "wojewodztwo": "dolnośląskie",
+      "data": "28 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 39.4,
+      "miejsce": "Gorzów Wielkopolski",
+      "wojewodztwo": "lubuskie",
+      "data": "28 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 39.2,
+      "miejsce": "Zielona Góra",
+      "wojewodztwo": "lubuskie",
+      "data": "28 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 39,
+      "miejsce": "Ceber",
+      "wojewodztwo": "dolnośląskie",
+      "data": "8 sierpnia 2015 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 39,
+      "miejsce": "Piła",
+      "wojewodztwo": "wielkopolskie",
+      "data": "28 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 39,
+      "miejsce": "Radom",
+      "wojewodztwo": "mazowieckie",
+      "data": "5 sierpnia 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.9,
+      "miejsce": "Grodków",
+      "wojewodztwo": "opolskie",
+      "data": "31 lipca 1994 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.9,
+      "miejsce": "Silniczka",
+      "wojewodztwo": "łódzkie",
+      "data": "8 sierpnia 2013 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.9,
+      "miejsce": "Poznań",
+      "wojewodztwo": "wielkopolskie",
+      "data": "28 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.8,
+      "miejsce": "Ciechocinek",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "data": "12 lipca 1959 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.7,
+      "miejsce": "Korfantów",
+      "wojewodztwo": "opolskie",
+      "data": "31 lipca 1994 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.7,
+      "miejsce": "Trzcińsko-Zdrój",
+      "wojewodztwo": "zachodniopomorskie",
+      "data": "31 lipca 1994 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.7,
+      "miejsce": "Rzeszów",
+      "wojewodztwo": "podkarpackie",
+      "data": "6 sierpnia 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.6,
+      "miejsce": "Kozienice",
+      "wojewodztwo": "mazowieckie",
+      "data": "5 sierpnia 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.5,
+      "miejsce": "Tarnogród",
+      "wojewodztwo": "lubelskie",
+      "data": "5 sierpnia 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.4,
+      "miejsce": "Koło",
+      "wojewodztwo": "wielkopolskie",
+      "data": "21 lipca 1998 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.4,
+      "miejsce": "Włodawa",
+      "wojewodztwo": "lubelskie",
+      "data": "29 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.3,
+      "miejsce": "Sulejów",
+      "wojewodztwo": "łódzkie",
+      "data": "5 sierpnia 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.3,
+      "miejsce": "Bydgoszcz",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "data": "11 lipca 1959 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.3,
+      "miejsce": "Radzyń",
+      "wojewodztwo": "lubuskie",
+      "data": "26 czerwca 2019 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.3,
+      "miejsce": "Wielichowo",
+      "wojewodztwo": "wielkopolskie",
+      "data": "8 sierpnia 2015 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.3,
+      "miejsce": "Zbąszyń",
+      "wojewodztwo": "wielkopolskie",
+      "data": "11 lipca 1959 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.3,
+      "miejsce": "Leszno",
+      "wojewodztwo": "wielkopolskie",
+      "data": "28 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.2,
+      "miejsce": "Dobrocin",
+      "wojewodztwo": "dolnośląskie",
+      "data": "31 lipca 1994 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.2,
+      "miejsce": "Gorzyń",
+      "wojewodztwo": "wielkopolskie",
+      "data": "21 lipca 1998 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.2,
+      "miejsce": "Wałcz",
+      "wojewodztwo": "zachodniopomorskie",
+      "data": "10 lipca 1959 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.1,
+      "miejsce": "Dęba – Rozalin",
+      "wojewodztwo": "podkarpackie",
+      "data": "5 lipca 1957 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.1,
+      "miejsce": "Kielce",
+      "wojewodztwo": "świętokrzyskie",
+      "data": "5 sierpnia 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.1,
+      "miejsce": "Warszawa",
+      "wojewodztwo": "mazowieckie",
+      "data": "28 czerwca 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38.1,
+      "miejsce": "Zamość",
+      "wojewodztwo": "lubelskie",
+      "data": "5 sierpnia 2026 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38,
+      "miejsce": "Cieszyn",
+      "wojewodztwo": "śląskie",
+      "data": "8 sierpnia 2013 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38,
+      "miejsce": "Kalisz",
+      "wojewodztwo": "wielkopolskie",
+      "data": "10 sierpnia 1992 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38,
+      "miejsce": "Kołobrzeg",
+      "wojewodztwo": "zachodniopomorskie",
+      "data": "10 sierpnia 1992 (dts)"
+    },
+    {
+      "rodzaj": "najwyższa",
+      "temperatura_c": 38,
+      "miejsce": "Kórnik",
+      "wojewodztwo": "wielkopolskie",
+      "data": "26 czerwca 2019 (dts)"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -39.3,
+      "miejsce": "Sanok",
+      "wojewodztwo": "podkarpackie",
+      "data": "28 lutego 1963"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -38.6,
+      "miejsce": "Lubaczów",
+      "wojewodztwo": "podkarpackie",
+      "data": "28 lutego 1963"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -38.4,
+      "miejsce": "Brzegi Dolne",
+      "wojewodztwo": "podkarpackie",
+      "data": "28 lutego 1963"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -37.7,
+      "miejsce": "Jabłonka",
+      "wojewodztwo": "małopolskie",
+      "data": "7 stycznia 1985"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -37.4,
+      "miejsce": "Biała Podlaska",
+      "wojewodztwo": "lubelskie",
+      "data": "8 stycznia 1987"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -37.1,
+      "miejsce": "Stuposiany",
+      "wojewodztwo": "podkarpackie",
+      "data": "28 grudnia 1996"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -36.9,
+      "miejsce": "Jelenia Góra",
+      "wojewodztwo": "dolnośląskie",
+      "data": "10 lutego 1956"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -36.9,
+      "miejsce": "Krosno",
+      "wojewodztwo": "podkarpackie",
+      "data": "28 lutego 1963"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -36.8,
+      "miejsce": "Ustrzyki Górne",
+      "wojewodztwo": "podkarpackie",
+      "data": "25 grudnia 1961"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -35.9,
+      "miejsce": "Istebna – Zaolzie",
+      "wojewodztwo": "śląskie",
+      "data": "27 stycznia 1954"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -35.7,
+      "miejsce": "Czorsztyn",
+      "wojewodztwo": "małopolskie",
+      "data": "28 lutego 1963"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -35.6,
+      "miejsce": "Komańcza",
+      "wojewodztwo": "podkarpackie",
+      "data": "25 grudnia 1961"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -35.6,
+      "miejsce": "Rzeszów",
+      "wojewodztwo": "podkarpackie",
+      "data": "28 lutego 1963"
+    },
+    {
+      "rodzaj": "najniższa",
+      "temperatura_c": -35,
+      "miejsce": "Łopuszna",
+      "wojewodztwo": "małopolskie",
+      "data": "3 lutego 2012"
+    }
+  ],
+  "meta": {
+    "title": "Najwyższe i najniższe temperatury powietrza w Polsce (IMGW, od 1951) - Free Download",
+    "description": "Rekordowo wysokie i niskie temperatury powietrza zmierzone w Polsce według oficjalnych danych IMGW od 1951 roku, z miejscem, województwem i datą. Contains 55 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Najwyższe i najniższe temperatury powietrza w Polsce (IMGW, od 1951) | ListBase",
+    "seo_description": "Download Najwyższe i najniższe temperatury powietrza w Polsce (IMGW, od 1951) — 55 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 55 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Rekordy_klimatyczne_w_Polsce"
+    ]
+  }
+}
