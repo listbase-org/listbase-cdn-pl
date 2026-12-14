@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-14T02:34:21.014Z",
-  "total_datasets": 630,
-  "total_records": 1099615,
+  "generated": "2026-12-14T02:34:35.817Z",
+  "total_datasets": 631,
+  "total_records": 1099632,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -1381,6 +1381,33 @@
         "xlsx": {
           "name": "pl-ksiegarnie_PL.xlsx",
           "size": 44883
+        }
+      }
+    },
+    {
+      "id": "pl-mam-talent-zwyciezcy",
+      "name": "Mam talent! – zwycięzcy edycji",
+      "category": "entertainment",
+      "record_count": 17,
+      "columns": [
+        "edycja",
+        "rok",
+        "zwyciezca",
+        "talent_zwyciezcy",
+        "drugie_miejsce",
+        "talent_drugiego_miejsca"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Mam_talent!",
+      "updated": "2026-12",
+      "size": 5602,
+      "files": {
+        "csv": {
+          "name": "pl-mam-talent-zwyciezcy_PL.csv",
+          "size": 1473
+        },
+        "xlsx": {
+          "name": "pl-mam-talent-zwyciezcy_PL.xlsx",
+          "size": 7898
         }
       }
     },

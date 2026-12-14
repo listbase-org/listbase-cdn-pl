@@ -1,0 +1,192 @@
+{
+  "id": "pl-mam-talent-zwyciezcy",
+  "name": "Mam talent! – zwycięzcy edycji",
+  "title": "Mam talent! – zwycięzcy edycji",
+  "description": "Zwycięzcy i zdobywcy drugiego miejsca kolejnych edycji programu TVN Mam talent! wraz z rodzajem prezentowanego talentu.",
+  "category": "entertainment",
+  "source": "https://pl.wikipedia.org/wiki/Mam_talent!",
+  "source_url": "https://pl.wikipedia.org/wiki/Mam_talent!",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "edycja",
+      "label": "Edycja",
+      "type": "number"
+    },
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "number"
+    },
+    {
+      "key": "zwyciezca",
+      "label": "Zwyciezca",
+      "type": "string"
+    },
+    {
+      "key": "talent_zwyciezcy",
+      "label": "Talent Zwyciezcy",
+      "type": "string"
+    },
+    {
+      "key": "drugie_miejsce",
+      "label": "Drugie Miejsce",
+      "type": "string"
+    },
+    {
+      "key": "talent_drugiego_miejsca",
+      "label": "Talent Drugiego Miejsca",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edycja": 1,
+      "rok": 2008,
+      "zwyciezca": "Melkart Ball",
+      "talent_zwyciezcy": "akrobatyka",
+      "drugie_miejsce": "Klaudia Kulawik",
+      "talent_drugiego_miejsca": "śpiew"
+    },
+    {
+      "edycja": 2,
+      "rok": 2009,
+      "zwyciezca": "Marcin Wyrostek",
+      "talent_zwyciezcy": "gra na akordeonie",
+      "drugie_miejsce": "Marcel Legun i Nikodem Legun",
+      "talent_drugiego_miejsca": "śpiew"
+    },
+    {
+      "edycja": 3,
+      "rok": 2010,
+      "zwyciezca": "Magdalena Welc",
+      "talent_zwyciezcy": "śpiew",
+      "drugie_miejsce": "Kamil Bednarek",
+      "talent_drugiego_miejsca": "śpiew"
+    },
+    {
+      "edycja": 4,
+      "rok": 2011,
+      "zwyciezca": "Kacper Sikora",
+      "talent_zwyciezcy": "śpiew",
+      "drugie_miejsce": "Piotr Karpienia",
+      "talent_drugiego_miejsca": "śpiew/ gra na gitarze"
+    },
+    {
+      "edycja": 5,
+      "rok": 2012,
+      "zwyciezca": "Delfina Przeszłowska i Bartosz Byjoś",
+      "talent_zwyciezcy": "akrobatyka",
+      "drugie_miejsce": "Paweł Mazur \"Pitzo\" i Karol Polak \"Polssky\"",
+      "talent_drugiego_miejsca": "taniec"
+    },
+    {
+      "edycja": 6,
+      "rok": 2013,
+      "zwyciezca": "Tetiana Halicyna",
+      "talent_zwyciezcy": "malowanie piaskiem",
+      "drugie_miejsce": "Tekla Klebetnica",
+      "talent_drugiego_miejsca": "zespół muzyczny"
+    },
+    {
+      "edycja": 7,
+      "rok": 2014,
+      "zwyciezca": "Adrian Makar",
+      "talent_zwyciezcy": "śpiew",
+      "drugie_miejsce": "Berenika Nienadowska",
+      "talent_drugiego_miejsca": "pole dance"
+    },
+    {
+      "edycja": 8,
+      "rok": 2015,
+      "zwyciezca": "Aleksandra Kiedrowicz",
+      "talent_zwyciezcy": "akrobatyka",
+      "drugie_miejsce": "ACRO Team Silesia",
+      "talent_drugiego_miejsca": "akrobatyka"
+    },
+    {
+      "edycja": 9,
+      "rok": 2016,
+      "zwyciezca": "Jakub Herfort",
+      "talent_zwyciezcy": "śpiew",
+      "drugie_miejsce": "Acrodreams",
+      "talent_drugiego_miejsca": "akrobatyka"
+    },
+    {
+      "edycja": 10,
+      "rok": 2017,
+      "zwyciezca": "Lukas Gogol",
+      "talent_zwyciezcy": "gra na akordeonie",
+      "drugie_miejsce": "Refat Abdułłajew",
+      "talent_drugiego_miejsca": "taniec"
+    },
+    {
+      "edycja": 11,
+      "rok": 2018,
+      "zwyciezca": "Duo Destiny",
+      "talent_zwyciezcy": "adagio akrobatyczne",
+      "drugie_miejsce": "Emilia Nowak",
+      "talent_drugiego_miejsca": "śpiew"
+    },
+    {
+      "edycja": 12,
+      "rok": 2019,
+      "zwyciezca": "Maria Gawlik i Julian Waglewski",
+      "talent_zwyciezcy": "akrobatyka",
+      "drugie_miejsce": "Barbara Chlebisz i Łukasz Trafiałek",
+      "talent_drugiego_miejsca": "akrobatyka powietrzna"
+    },
+    {
+      "edycja": 13,
+      "rok": 2021,
+      "zwyciezca": "Krzysztof Jaros",
+      "talent_zwyciezcy": "taniec",
+      "drugie_miejsce": "Jagoda Piec",
+      "talent_drugiego_miejsca": "taniec sportowy z psem"
+    },
+    {
+      "edycja": 14,
+      "rok": 2022,
+      "zwyciezca": "Miłosz Bachonko",
+      "talent_zwyciezcy": "gra na akordeonie",
+      "drugie_miejsce": "Paweł Haczkur",
+      "talent_drugiego_miejsca": "pole dance"
+    },
+    {
+      "edycja": 15,
+      "rok": 2024,
+      "zwyciezca": "Bartosz Wasilewski",
+      "talent_zwyciezcy": "rap",
+      "drugie_miejsce": "Filip Drogos",
+      "talent_drugiego_miejsca": "akrobatyka"
+    },
+    {
+      "edycja": 16,
+      "rok": 2025,
+      "zwyciezca": "Krystian Leśnik",
+      "talent_zwyciezcy": "śpiew",
+      "drugie_miejsce": "Perfect Team",
+      "talent_drugiego_miejsca": "taniec"
+    },
+    {
+      "edycja": 17,
+      "rok": 2026,
+      "zwyciezca": "Elizaveta Labunets",
+      "talent_zwyciezcy": "sztuczki z psem",
+      "drugie_miejsce": "Michał Kaczorowski \"Kaczorex\"",
+      "talent_drugiego_miejsca": "taniec"
+    }
+  ],
+  "meta": {
+    "title": "Mam talent! – zwycięzcy edycji - Free Download",
+    "description": "Zwycięzcy i zdobywcy drugiego miejsca kolejnych edycji programu TVN Mam talent! wraz z rodzajem prezentowanego talentu. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mam talent! – zwycięzcy edycji | ListBase",
+    "seo_description": "Download Mam talent! – zwycięzcy edycji — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Mam_talent!"
+    ]
+  }
+}
