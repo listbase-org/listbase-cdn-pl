@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-11T02:24:05.933Z",
-  "total_datasets": 629,
-  "total_records": 1099530,
+  "generated": "2026-12-14T02:34:21.014Z",
+  "total_datasets": 630,
+  "total_records": 1099615,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -4977,6 +4977,31 @@
         "xlsx": {
           "name": "pl-arcybiskupi-gnieznienscy_PL.xlsx",
           "size": 9769
+        }
+      }
+    },
+    {
+      "id": "pl-biskupi-i-arcybiskupi-krakowscy",
+      "name": "Biskupi i arcybiskupi krakowscy",
+      "category": "history",
+      "record_count": 85,
+      "columns": [
+        "lata_urzedowania",
+        "biskup",
+        "okres",
+        "uwagi"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Biskupi_krakowscy",
+      "updated": "2026-12",
+      "size": 17217,
+      "files": {
+        "csv": {
+          "name": "pl-biskupi-i-arcybiskupi-krakowscy_PL.csv",
+          "size": 8213
+        },
+        "xlsx": {
+          "name": "pl-biskupi-i-arcybiskupi-krakowscy_PL.xlsx",
+          "size": 10338
         }
       }
     },
