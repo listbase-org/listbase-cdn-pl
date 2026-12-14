@@ -1,0 +1,238 @@
+{
+  "id": "pl-taniec-z-gwiazdami-zwyciezcy",
+  "name": "Taniec z gwiazdami – zwycięzcy wszystkich edycji",
+  "title": "Taniec z gwiazdami – zwycięzcy wszystkich edycji",
+  "description": "Zwycięzcy kolejnych edycji programu Taniec z gwiazdami (TVN) i Dancing with the Stars. Taniec z gwiazdami (Polsat) wraz z partnerem lub partnerką – mistrzem tańca.",
+  "category": "entertainment",
+  "source": "https://pl.wikipedia.org/wiki/Dancing_with_the_Stars._Taniec_z_gwiazdami",
+  "source_url": "https://pl.wikipedia.org/wiki/Dancing_with_the_Stars._Taniec_z_gwiazdami",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "edycja",
+      "label": "Edycja",
+      "type": "number"
+    },
+    {
+      "key": "stacja",
+      "label": "Stacja",
+      "type": "string"
+    },
+    {
+      "key": "zwyciezca",
+      "label": "Zwyciezca",
+      "type": "string"
+    },
+    {
+      "key": "partner_partnerka",
+      "label": "Partner Partnerka",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edycja": 1,
+      "stacja": "TVN",
+      "zwyciezca": "Olivier Janiak",
+      "partner_partnerka": "Kamila Kajak"
+    },
+    {
+      "edycja": 2,
+      "stacja": "TVN",
+      "zwyciezca": "Katarzyna Cichopek",
+      "partner_partnerka": "Marcin Hakiel"
+    },
+    {
+      "edycja": 3,
+      "stacja": "TVN",
+      "zwyciezca": "Rafał Mroczek",
+      "partner_partnerka": "Aneta Piotrowska"
+    },
+    {
+      "edycja": 4,
+      "stacja": "TVN",
+      "zwyciezca": "Kinga Rusin",
+      "partner_partnerka": "Stefano Terrazzino"
+    },
+    {
+      "edycja": 5,
+      "stacja": "TVN",
+      "zwyciezca": "Krzysztof Tyniec",
+      "partner_partnerka": "Kamila Kajak"
+    },
+    {
+      "edycja": 6,
+      "stacja": "TVN",
+      "zwyciezca": "Anna Guzik",
+      "partner_partnerka": "Łukasz Czarnecki"
+    },
+    {
+      "edycja": 7,
+      "stacja": "TVN",
+      "zwyciezca": "Magdalena Walach",
+      "partner_partnerka": "Cezary Olszewski"
+    },
+    {
+      "edycja": 8,
+      "stacja": "TVN",
+      "zwyciezca": "Agata Kulesza",
+      "partner_partnerka": "Stefano Terrazzino"
+    },
+    {
+      "edycja": 9,
+      "stacja": "TVN",
+      "zwyciezca": "Dorota Gardias",
+      "partner_partnerka": "Andrej Mosejcuk"
+    },
+    {
+      "edycja": 10,
+      "stacja": "TVN",
+      "zwyciezca": "Anna Mucha",
+      "partner_partnerka": "Rafał Maserak"
+    },
+    {
+      "edycja": 11,
+      "stacja": "TVN",
+      "zwyciezca": "Julia Kamińska",
+      "partner_partnerka": "Rafał Maserak"
+    },
+    {
+      "edycja": 12,
+      "stacja": "TVN",
+      "zwyciezca": "Monika Pyrek",
+      "partner_partnerka": "Robert Rowiński"
+    },
+    {
+      "edycja": 13,
+      "stacja": "TVN",
+      "zwyciezca": "Kacper Kuszewski",
+      "partner_partnerka": "Anna Głogowska"
+    },
+    {
+      "edycja": 14,
+      "stacja": "Polsat",
+      "zwyciezca": "Aneta Zając",
+      "partner_partnerka": "Stefano Terrazzino"
+    },
+    {
+      "edycja": 15,
+      "stacja": "Polsat",
+      "zwyciezca": "Agnieszka Sienkiewicz",
+      "partner_partnerka": "Stefano Terrazzino"
+    },
+    {
+      "edycja": 16,
+      "stacja": "Polsat",
+      "zwyciezca": "Krzysztof Wieszczek",
+      "partner_partnerka": "Agnieszka Kaczorowska"
+    },
+    {
+      "edycja": 17,
+      "stacja": "Polsat",
+      "zwyciezca": "Ewelina Lisowska",
+      "partner_partnerka": "Tomasz Barański"
+    },
+    {
+      "edycja": 18,
+      "stacja": "Polsat",
+      "zwyciezca": "Anna Karczmarczyk",
+      "partner_partnerka": "Jacek Jeschke"
+    },
+    {
+      "edycja": 19,
+      "stacja": "Polsat",
+      "zwyciezca": "Robert Wabich",
+      "partner_partnerka": "Hanna Żudziewicz"
+    },
+    {
+      "edycja": 20,
+      "stacja": "Polsat",
+      "zwyciezca": "Natalia Szroeder",
+      "partner_partnerka": "Jan Kliment"
+    },
+    {
+      "edycja": 21,
+      "stacja": "Polsat",
+      "zwyciezca": "Beata Tadla",
+      "partner_partnerka": "Jan Kliment"
+    },
+    {
+      "edycja": 22,
+      "stacja": "Polsat",
+      "zwyciezca": "Joanna Mazur",
+      "partner_partnerka": "Jan Kliment"
+    },
+    {
+      "edycja": 23,
+      "stacja": "Polsat",
+      "zwyciezca": "Damian Kordas",
+      "partner_partnerka": "Janja Lesar"
+    },
+    {
+      "edycja": 24,
+      "stacja": "Polsat",
+      "zwyciezca": "Edyta Zając",
+      "partner_partnerka": "Michał Bartkiewicz"
+    },
+    {
+      "edycja": 25,
+      "stacja": "Polsat",
+      "zwyciezca": "Piotr Mróz",
+      "partner_partnerka": "Hanna Żudziewicz"
+    },
+    {
+      "edycja": 26,
+      "stacja": "Polsat",
+      "zwyciezca": "Ilona Krawczyńska",
+      "partner_partnerka": "Robert Rowiński"
+    },
+    {
+      "edycja": 27,
+      "stacja": "Polsat",
+      "zwyciezca": "Anita Sokołowska",
+      "partner_partnerka": "Jacek Jeschke"
+    },
+    {
+      "edycja": 28,
+      "stacja": "Polsat",
+      "zwyciezca": "Vanessa Aleksander",
+      "partner_partnerka": "Michał Bartkiewicz"
+    },
+    {
+      "edycja": 29,
+      "stacja": "Polsat",
+      "zwyciezca": "Maria Jeleniewska",
+      "partner_partnerka": "Jacek Jeschke"
+    },
+    {
+      "edycja": 30,
+      "stacja": "Polsat",
+      "zwyciezca": "Mikołaj Bagiński",
+      "partner_partnerka": "Magdalena Tarnowska"
+    },
+    {
+      "edycja": 31,
+      "stacja": "Polsat",
+      "zwyciezca": "Gamou Fall",
+      "partner_partnerka": "Hanna Żudziewicz"
+    },
+    {
+      "edycja": 32,
+      "stacja": "Polsat",
+      "zwyciezca": "Dominik Rupiński",
+      "partner_partnerka": "Estelle François"
+    }
+  ],
+  "meta": {
+    "title": "Taniec z gwiazdami – zwycięzcy wszystkich edycji - Free Download",
+    "description": "Zwycięzcy kolejnych edycji programu Taniec z gwiazdami (TVN) i Dancing with the Stars. Taniec z gwiazdami (Polsat) wraz z partnerem lub partnerką – mistrzem tańca. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Taniec z gwiazdami – zwycięzcy wszystkich edycji | ListBase",
+    "seo_description": "Download Taniec z gwiazdami – zwycięzcy wszystkich edycji — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Dancing_with_the_Stars._Taniec_z_gwiazdami"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-14T02:34:35.817Z",
-  "total_datasets": 631,
-  "total_records": 1099632,
+  "generated": "2026-12-14T02:34:45.843Z",
+  "total_datasets": 632,
+  "total_records": 1099664,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -1535,6 +1535,31 @@
         "xlsx": {
           "name": "pl-stacje-radiowe_PL.xlsx",
           "size": 20613
+        }
+      }
+    },
+    {
+      "id": "pl-taniec-z-gwiazdami-zwyciezcy",
+      "name": "Taniec z gwiazdami – zwycięzcy wszystkich edycji",
+      "category": "entertainment",
+      "record_count": 32,
+      "columns": [
+        "edycja",
+        "stacja",
+        "zwyciezca",
+        "partner_partnerka"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Dancing_with_the_Stars._Taniec_z_gwiazdami",
+      "updated": "2026-12",
+      "size": 6328,
+      "files": {
+        "csv": {
+          "name": "pl-taniec-z-gwiazdami-zwyciezcy_PL.csv",
+          "size": 1604
+        },
+        "xlsx": {
+          "name": "pl-taniec-z-gwiazdami-zwyciezcy_PL.xlsx",
+          "size": 7885
         }
       }
     },
