@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-15T02:21:10.852Z",
-  "total_datasets": 633,
-  "total_records": 1099700,
+  "generated": "2026-12-15T02:22:41.108Z",
+  "total_datasets": 634,
+  "total_records": 1099912,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -5079,6 +5079,32 @@
         "xlsx": {
           "name": "pl-biskupi-i-arcybiskupi-krakowscy_PL.xlsx",
           "size": 10338
+        }
+      }
+    },
+    {
+      "id": "pl-bitwy-na-ziemiach-polskich-do-1900",
+      "name": "Bitwy na ziemiach polskich (do 1900 r.)",
+      "category": "history",
+      "record_count": 212,
+      "columns": [
+        "nazwa",
+        "rok",
+        "miejsce",
+        "wojna_lub_konflikt",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/",
+      "updated": "2026-12",
+      "size": 39698,
+      "files": {
+        "csv": {
+          "name": "pl-bitwy-na-ziemiach-polskich-do-1900_PL.csv",
+          "size": 15523
+        },
+        "xlsx": {
+          "name": "pl-bitwy-na-ziemiach-polskich-do-1900_PL.xlsx",
+          "size": 16111
         }
       }
     },
