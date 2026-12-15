@@ -1,0 +1,262 @@
+{
+  "id": "pl-polskie-potrawy-i-wyroby-regionalne",
+  "name": "Polskie potrawy i wyroby regionalne",
+  "title": "Polskie potrawy i wyroby regionalne",
+  "description": "Potrawy, zupy, pieczywo i wyroby cukiernicze pochodzące z Polski (kraj pochodzenia: Polska) według Wikidata – z rodzajem potrawy i krótkim opisem w języku polskim.",
+  "category": "food",
+  "source": "https://query.wikidata.org/",
+  "source_url": "https://query.wikidata.org/",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "nazwa",
+      "label": "Nazwa",
+      "type": "string"
+    },
+    {
+      "key": "rodzaj",
+      "label": "Rodzaj",
+      "type": "string"
+    },
+    {
+      "key": "opis",
+      "label": "Opis",
+      "type": "string"
+    },
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nazwa": "Bigos",
+      "rodzaj": "potrawa półmięsna; potrawa",
+      "opis": "potrawa z kapusty i mięsa",
+      "wikidata": "Q598222"
+    },
+    {
+      "nazwa": "Byśki",
+      "rodzaj": "chleb",
+      "opis": "dawne pieczywo noworoczne w regionie kurpiowskim",
+      "wikidata": "Q9182865"
+    },
+    {
+      "nazwa": "Chleb gwdowski",
+      "rodzaj": "chleb",
+      "opis": "",
+      "wikidata": "Q86675115"
+    },
+    {
+      "nazwa": "Chleb szczeciński",
+      "rodzaj": "chleb",
+      "opis": "regionalny produkt piekarski, charakterystyczny dla Szczecina",
+      "wikidata": "Q131286570"
+    },
+    {
+      "nazwa": "Faworki",
+      "rodzaj": "ciastko",
+      "opis": "",
+      "wikidata": "Q1772604"
+    },
+    {
+      "nazwa": "Flaki",
+      "rodzaj": "danie z podrobów",
+      "opis": "tradycyjna potrawa mięsna w formie gęstej zupy",
+      "wikidata": "Q8961756"
+    },
+    {
+      "nazwa": "Fuczki",
+      "rodzaj": "potrawa",
+      "opis": "",
+      "wikidata": "Q131720377"
+    },
+    {
+      "nazwa": "Groch ze słoniną",
+      "rodzaj": "potrawa",
+      "opis": "potrawa",
+      "wikidata": "Q123907368"
+    },
+    {
+      "nazwa": "Hajnowski marcinek",
+      "rodzaj": "ciasto",
+      "opis": "tradycyjny wypiek mieszkańców z okolic Puszczy Białowieskiej, ciasto",
+      "wikidata": "Q131630859"
+    },
+    {
+      "nazwa": "Hekele",
+      "rodzaj": "potrawa",
+      "opis": "",
+      "wikidata": "Q1641858"
+    },
+    {
+      "nazwa": "Kacapoły",
+      "rodzaj": "potrawa",
+      "opis": "kluski ziemniaczane nadziewane białym serem",
+      "wikidata": "Q136230569"
+    },
+    {
+      "nazwa": "Kapusta z fasolą i kaszą jaglaną",
+      "rodzaj": "potrawa",
+      "opis": "potrawa jarska",
+      "wikidata": "Q137673348"
+    },
+    {
+      "nazwa": "Kapusta z grochem",
+      "rodzaj": "potrawa",
+      "opis": "potrawa",
+      "wikidata": "Q16565420"
+    },
+    {
+      "nazwa": "Kaszubska zupa brzadowa",
+      "rodzaj": "zupa",
+      "opis": "",
+      "wikidata": "Q20851509"
+    },
+    {
+      "nazwa": "Kluski żelazne",
+      "rodzaj": "potrawa",
+      "opis": "tradycyjna potrawa",
+      "wikidata": "Q118304282"
+    },
+    {
+      "nazwa": "Kotlet schabowy",
+      "rodzaj": "potrawa",
+      "opis": "kotlet panierowany ze schabu",
+      "wikidata": "Q6434112"
+    },
+    {
+      "nazwa": "Koza prostyńska",
+      "rodzaj": "chleb",
+      "opis": "odmiana tradycyjnego, odpustowego pieczywa",
+      "wikidata": "Q32460459"
+    },
+    {
+      "nazwa": "Krówki",
+      "rodzaj": "wyrób cukierniczy",
+      "opis": "cukierki mleczne z miękkim, ciągliwym środkiem",
+      "wikidata": "Q2937861"
+    },
+    {
+      "nazwa": "Makagigi",
+      "rodzaj": "słodycze",
+      "opis": "grylażowe słodycze lub ciastka",
+      "wikidata": "Q11766483"
+    },
+    {
+      "nazwa": "Makaron z truskawkami",
+      "rodzaj": "deser",
+      "opis": "potrawa",
+      "wikidata": "Q131819894"
+    },
+    {
+      "nazwa": "Miody Pojezierza Choszczeńskiego",
+      "rodzaj": "miód",
+      "opis": "",
+      "wikidata": "Q86674592"
+    },
+    {
+      "nazwa": "Oblaty",
+      "rodzaj": "ciastko",
+      "opis": "rodzaj wafli",
+      "wikidata": "Q1226651"
+    },
+    {
+      "nazwa": "Obwarzanki odpustowe",
+      "rodzaj": "ciastko",
+      "opis": "",
+      "wikidata": "Q11795305"
+    },
+    {
+      "nazwa": "Ogórek kołobrzeski",
+      "rodzaj": "potrawa z warzyw",
+      "opis": "Polski produkt tradycyjny, rodzaj ogórka kiszonego charakterystyczny dla gminy Gościno",
+      "wikidata": "Q28674786"
+    },
+    {
+      "nazwa": "Prażonki",
+      "rodzaj": "potrawa",
+      "opis": "polska potrawa",
+      "wikidata": "Q11826942"
+    },
+    {
+      "nazwa": "Prażucha",
+      "rodzaj": "potrawa",
+      "opis": "potrawa staropolska",
+      "wikidata": "Q11826944"
+    },
+    {
+      "nazwa": "Ruchańce drożdżowe",
+      "rodzaj": "potrawa",
+      "opis": "rodzaj racuchów z ciasta drożdżowego",
+      "wikidata": "Q18433958"
+    },
+    {
+      "nazwa": "Rumpuć",
+      "rodzaj": "potrawa",
+      "opis": "gęsta zupa jarzynowa",
+      "wikidata": "Q9323991"
+    },
+    {
+      "nazwa": "Surówka",
+      "rodzaj": "potrawa",
+      "opis": "sałatka z surowych składników, głównie warzyw",
+      "wikidata": "Q131605468"
+    },
+    {
+      "nazwa": "Szarlotka",
+      "rodzaj": "wypieki",
+      "opis": "polski wyrób cukierniczy",
+      "wikidata": "Q3509626"
+    },
+    {
+      "nazwa": "Tatarczuch",
+      "rodzaj": "chleb",
+      "opis": "chleb z mąki gryczanej",
+      "wikidata": "Q60850036"
+    },
+    {
+      "nazwa": "Torcik Wedlowski",
+      "rodzaj": "wafel",
+      "opis": "produkt cukierniczy",
+      "wikidata": "Q135313427"
+    },
+    {
+      "nazwa": "Zalewajka z Rogowa",
+      "rodzaj": "zupa",
+      "opis": "zawiesista zupa z ziemniakami, polski produkt tradycyjny charakterystyczny dla okolic Stargardu",
+      "wikidata": "Q126910292"
+    },
+    {
+      "nazwa": "Zupa ogórkowa",
+      "rodzaj": "zupa ogórkowa",
+      "opis": "rodzaj zupy",
+      "wikidata": "Q16247075"
+    },
+    {
+      "nazwa": "Łazanki",
+      "rodzaj": "potrawa",
+      "opis": "rodzaj makaronu",
+      "wikidata": "Q2632589"
+    },
+    {
+      "nazwa": "Żur",
+      "rodzaj": "potrawa",
+      "opis": "zupa na zakwasie",
+      "wikidata": "Q703313"
+    }
+  ],
+  "meta": {
+    "title": "Polskie potrawy i wyroby regionalne - Free Download",
+    "description": "Potrawy, zupy, pieczywo i wyroby cukiernicze pochodzące z Polski (kraj pochodzenia: Polska) według Wikidata – z rodzajem potrawy i krótkim opisem w języku polskim. Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Polskie potrawy i wyroby regionalne | ListBase",
+    "seo_description": "Download Polskie potrawy i wyroby regionalne — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://query.wikidata.org/"
+    ]
+  }
+}

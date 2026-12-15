@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-14T02:34:45.843Z",
-  "total_datasets": 632,
-  "total_records": 1099664,
+  "generated": "2026-12-15T02:21:10.852Z",
+  "total_datasets": 633,
+  "total_records": 1099700,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -2442,6 +2442,31 @@
         "xlsx": {
           "name": "pl-piekarnie_PL.xlsx",
           "size": 168592
+        }
+      }
+    },
+    {
+      "id": "pl-polskie-potrawy-i-wyroby-regionalne",
+      "name": "Polskie potrawy i wyroby regionalne",
+      "category": "food",
+      "record_count": 36,
+      "columns": [
+        "nazwa",
+        "rodzaj",
+        "opis",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/",
+      "updated": "2026-12",
+      "size": 6904,
+      "files": {
+        "csv": {
+          "name": "pl-polskie-potrawy-i-wyroby-regionalne_PL.csv",
+          "size": 2510
+        },
+        "xlsx": {
+          "name": "pl-polskie-potrawy-i-wyroby-regionalne_PL.xlsx",
+          "size": 8653
         }
       }
     },
