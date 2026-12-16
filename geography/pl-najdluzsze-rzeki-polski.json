@@ -1,0 +1,610 @@
+{
+  "id": "pl-najdluzsze-rzeki-polski",
+  "name": "Najdłuższe rzeki Polski",
+  "title": "Najdłuższe rzeki Polski",
+  "description": "Najdłuższe rzeki w Polsce: długość całkowita i na obszarze Polski (km), powierzchnia dorzecza (km²) oraz recypient (Wikipedia).",
+  "category": "geography",
+  "source": "https://pl.wikipedia.org/wiki/Rzeki_w_Polsce",
+  "source_url": "https://pl.wikipedia.org/wiki/Rzeki_w_Polsce",
+  "updated": "2026-12",
+  "record_count": 61,
+  "columns": [
+    {
+      "key": "lp",
+      "label": "Lp",
+      "type": "number"
+    },
+    {
+      "key": "rzeka",
+      "label": "Rzeka",
+      "type": "string"
+    },
+    {
+      "key": "dlugosc_km",
+      "label": "Dlugosc Km",
+      "type": "number"
+    },
+    {
+      "key": "dlugosc_w_polsce_km",
+      "label": "Dlugosc W Polsce Km",
+      "type": "number"
+    },
+    {
+      "key": "dorzecze_km2",
+      "label": "Dorzecze Km2",
+      "type": "number"
+    },
+    {
+      "key": "dorzecze_w_polsce_km2",
+      "label": "Dorzecze W Polsce Km2",
+      "type": "number"
+    },
+    {
+      "key": "recypient",
+      "label": "Recypient",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "lp": 1,
+      "rzeka": "Wisła",
+      "dlugosc_km": 1022,
+      "dlugosc_w_polsce_km": 1022,
+      "dorzecze_km2": 194424,
+      "dorzecze_w_polsce_km2": 168699,
+      "recypient": "Zatoka Gdańska"
+    },
+    {
+      "lp": 2,
+      "rzeka": "Odra",
+      "dlugosc_km": 854.3,
+      "dlugosc_w_polsce_km": 742,
+      "dorzecze_km2": 118861,
+      "dorzecze_w_polsce_km2": 106056,
+      "recypient": "Zalew Szczeciński"
+    },
+    {
+      "lp": 3,
+      "rzeka": "Warta",
+      "dlugosc_km": 808.2,
+      "dlugosc_w_polsce_km": 808.2,
+      "dorzecze_km2": 54529,
+      "dorzecze_w_polsce_km2": 54529,
+      "recypient": "Odra"
+    },
+    {
+      "lp": 4,
+      "rzeka": "Bug",
+      "dlugosc_km": 772,
+      "dlugosc_w_polsce_km": 587,
+      "dorzecze_km2": 39420,
+      "dorzecze_w_polsce_km2": 19395,
+      "recypient": "Narew"
+    },
+    {
+      "lp": 5,
+      "rzeka": "Narew",
+      "dlugosc_km": 484,
+      "dlugosc_w_polsce_km": 448,
+      "dorzecze_km2": 75200,
+      "dorzecze_w_polsce_km2": 53873,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 6,
+      "rzeka": "San",
+      "dlugosc_km": 457.8,
+      "dlugosc_w_polsce_km": 457,
+      "dorzecze_km2": 16861,
+      "dorzecze_w_polsce_km2": 14390,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 7,
+      "rzeka": "Noteć",
+      "dlugosc_km": 391.3,
+      "dlugosc_w_polsce_km": 391.3,
+      "dorzecze_km2": 17300,
+      "dorzecze_w_polsce_km2": 17300,
+      "recypient": "Warta"
+    },
+    {
+      "lp": 8,
+      "rzeka": "Pilica",
+      "dlugosc_km": 319,
+      "dlugosc_w_polsce_km": 319,
+      "dorzecze_km2": 8341,
+      "dorzecze_w_polsce_km2": 8341,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 9,
+      "rzeka": "Wieprz",
+      "dlugosc_km": 303,
+      "dlugosc_w_polsce_km": 303,
+      "dorzecze_km2": 10415,
+      "dorzecze_w_polsce_km2": 10415,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 10,
+      "rzeka": "Bóbr",
+      "dlugosc_km": 272,
+      "dlugosc_w_polsce_km": 270,
+      "dorzecze_km2": 5876,
+      "dorzecze_w_polsce_km2": 5830,
+      "recypient": "Odra"
+    },
+    {
+      "lp": 11,
+      "rzeka": "Łyna",
+      "dlugosc_km": 264,
+      "dlugosc_w_polsce_km": 190,
+      "dorzecze_km2": 7126,
+      "dorzecze_w_polsce_km2": 5719,
+      "recypient": "Pregoła"
+    },
+    {
+      "lp": 12,
+      "rzeka": "Nysa Łużycka",
+      "dlugosc_km": 254.6,
+      "dlugosc_w_polsce_km": 197.8,
+      "dorzecze_km2": 4403,
+      "dorzecze_w_polsce_km2": 2196,
+      "recypient": "Odra"
+    },
+    {
+      "lp": 13,
+      "rzeka": "Wkra",
+      "dlugosc_km": 249.1,
+      "dlugosc_w_polsce_km": 249.1,
+      "dorzecze_km2": 5322,
+      "dorzecze_w_polsce_km2": 5322,
+      "recypient": "Narew"
+    },
+    {
+      "lp": 14,
+      "rzeka": "Dunajec",
+      "dlugosc_km": 247,
+      "dlugosc_w_polsce_km": 247,
+      "dorzecze_km2": 6804,
+      "dorzecze_w_polsce_km2": 4854,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 15,
+      "rzeka": "Brda",
+      "dlugosc_km": 238,
+      "dlugosc_w_polsce_km": 238,
+      "dorzecze_km2": 4627,
+      "dorzecze_w_polsce_km2": 4627,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 16,
+      "rzeka": "Wisłok",
+      "dlugosc_km": 228,
+      "dlugosc_w_polsce_km": 228,
+      "dorzecze_km2": 3540,
+      "dorzecze_w_polsce_km2": 3540,
+      "recypient": "San"
+    },
+    {
+      "lp": 17,
+      "rzeka": "Prosna",
+      "dlugosc_km": 216.8,
+      "dlugosc_w_polsce_km": 216.8,
+      "dorzecze_km2": 4925,
+      "dorzecze_w_polsce_km2": 4925,
+      "recypient": "Warta"
+    },
+    {
+      "lp": 18,
+      "rzeka": "Drwęca",
+      "dlugosc_km": 207,
+      "dlugosc_w_polsce_km": 207,
+      "dorzecze_km2": 5536,
+      "dorzecze_w_polsce_km2": 5536,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 19,
+      "rzeka": "Wda",
+      "dlugosc_km": 198,
+      "dlugosc_w_polsce_km": 198,
+      "dorzecze_km2": 2325,
+      "dorzecze_w_polsce_km2": 2325,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 20,
+      "rzeka": "Drawa",
+      "dlugosc_km": 185.9,
+      "dlugosc_w_polsce_km": 185.9,
+      "dorzecze_km2": 3296,
+      "dorzecze_w_polsce_km2": 3296,
+      "recypient": "Noteć"
+    },
+    {
+      "lp": 21,
+      "rzeka": "Nysa Kłodzka",
+      "dlugosc_km": 181.7,
+      "dlugosc_w_polsce_km": 181.7,
+      "dorzecze_km2": 4566,
+      "dorzecze_w_polsce_km2": 3744,
+      "recypient": "Odra"
+    },
+    {
+      "lp": 22,
+      "rzeka": "Poprad",
+      "dlugosc_km": 174.2,
+      "dlugosc_w_polsce_km": 62,
+      "dorzecze_km2": 2077,
+      "dorzecze_w_polsce_km2": 483,
+      "recypient": "Dunajec"
+    },
+    {
+      "lp": 23,
+      "rzeka": "Pasłęka",
+      "dlugosc_km": 169,
+      "dlugosc_w_polsce_km": 169,
+      "dorzecze_km2": 2294,
+      "dorzecze_w_polsce_km2": 2294,
+      "recypient": "Zalew Wiślany"
+    },
+    {
+      "lp": 24,
+      "rzeka": "Rega",
+      "dlugosc_km": 168,
+      "dlugosc_w_polsce_km": 168,
+      "dorzecze_km2": 2725,
+      "dorzecze_w_polsce_km2": 2725,
+      "recypient": "Morze Bałtyckie"
+    },
+    {
+      "lp": 25,
+      "rzeka": "Bzura",
+      "dlugosc_km": 166,
+      "dlugosc_w_polsce_km": 166,
+      "dorzecze_km2": 7788,
+      "dorzecze_w_polsce_km2": 7788,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 26,
+      "rzeka": "Wisłoka",
+      "dlugosc_km": 164,
+      "dlugosc_w_polsce_km": 164,
+      "dorzecze_km2": 4110,
+      "dorzecze_w_polsce_km2": 4110,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 27,
+      "rzeka": "Obra",
+      "dlugosc_km": 164,
+      "dlugosc_w_polsce_km": 164,
+      "dorzecze_km2": 2758,
+      "dorzecze_w_polsce_km2": 2758,
+      "recypient": "Warta"
+    },
+    {
+      "lp": 28,
+      "rzeka": "Jegrznia",
+      "dlugosc_km": 157,
+      "dlugosc_w_polsce_km": 157,
+      "dorzecze_km2": 1016,
+      "dorzecze_w_polsce_km2": 1016,
+      "recypient": "Biebrza"
+    },
+    {
+      "lp": 29,
+      "rzeka": "Biebrza",
+      "dlugosc_km": 155,
+      "dlugosc_w_polsce_km": 155,
+      "dorzecze_km2": 7051,
+      "dorzecze_w_polsce_km2": 7051,
+      "recypient": "Narew"
+    },
+    {
+      "lp": 30,
+      "rzeka": "Wierzyca",
+      "dlugosc_km": 151,
+      "dlugosc_w_polsce_km": 151,
+      "dorzecze_km2": 1600,
+      "dorzecze_w_polsce_km2": 1600,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 31,
+      "rzeka": "Nida",
+      "dlugosc_km": 151,
+      "dlugosc_w_polsce_km": 151,
+      "dorzecze_km2": 3865,
+      "dorzecze_w_polsce_km2": 3865,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 32,
+      "rzeka": "Gwda",
+      "dlugosc_km": 145,
+      "dlugosc_w_polsce_km": 145,
+      "dorzecze_km2": 4943,
+      "dorzecze_w_polsce_km2": 4943,
+      "recypient": "Noteć"
+    },
+    {
+      "lp": 33,
+      "rzeka": "Czarna Hańcza",
+      "dlugosc_km": 142,
+      "dlugosc_w_polsce_km": 108,
+      "dorzecze_km2": 1916,
+      "dorzecze_w_polsce_km2": 1612,
+      "recypient": "Niemen"
+    },
+    {
+      "lp": 34,
+      "rzeka": "Liwiec",
+      "dlugosc_km": 142,
+      "dlugosc_w_polsce_km": 142,
+      "dorzecze_km2": 2780,
+      "dorzecze_w_polsce_km2": 2780,
+      "recypient": "Bug"
+    },
+    {
+      "lp": 35,
+      "rzeka": "Orzyc",
+      "dlugosc_km": 142,
+      "dlugosc_w_polsce_km": 142,
+      "dorzecze_km2": 2077,
+      "dorzecze_w_polsce_km2": 2077,
+      "recypient": "Narew"
+    },
+    {
+      "lp": 36,
+      "rzeka": "Wieprza",
+      "dlugosc_km": 140.3,
+      "dlugosc_w_polsce_km": 140.3,
+      "dorzecze_km2": 2170,
+      "dorzecze_w_polsce_km2": 2170,
+      "recypient": "Morze Bałtyckie"
+    },
+    {
+      "lp": 37,
+      "rzeka": "Barycz",
+      "dlugosc_km": 139,
+      "dlugosc_w_polsce_km": 139,
+      "dorzecze_km2": 5526,
+      "dorzecze_w_polsce_km2": 5526,
+      "recypient": "Odra"
+    },
+    {
+      "lp": 38,
+      "rzeka": "Parsęta",
+      "dlugosc_km": 139,
+      "dlugosc_w_polsce_km": 139,
+      "dorzecze_km2": 3151,
+      "dorzecze_w_polsce_km2": 3151,
+      "recypient": "Morze Bałtyckie"
+    },
+    {
+      "lp": 39,
+      "rzeka": "Słupia",
+      "dlugosc_km": 138.6,
+      "dlugosc_w_polsce_km": 138.6,
+      "dorzecze_km2": 1620,
+      "dorzecze_w_polsce_km2": 1620,
+      "recypient": "Morze Bałtyckie"
+    },
+    {
+      "lp": 40,
+      "rzeka": "Kamienna",
+      "dlugosc_km": 138,
+      "dlugosc_w_polsce_km": 138,
+      "dorzecze_km2": 2008,
+      "dorzecze_w_polsce_km2": 2008,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 41,
+      "rzeka": "Ner",
+      "dlugosc_km": 134,
+      "dlugosc_w_polsce_km": 134,
+      "dorzecze_km2": 1866,
+      "dorzecze_w_polsce_km2": 1866,
+      "recypient": "Warta"
+    },
+    {
+      "lp": 42,
+      "rzeka": "Mała Panew",
+      "dlugosc_km": 132,
+      "dlugosc_w_polsce_km": 132,
+      "dorzecze_km2": 2132,
+      "dorzecze_w_polsce_km2": 2132,
+      "recypient": "Odra"
+    },
+    {
+      "lp": 43,
+      "rzeka": "Raba",
+      "dlugosc_km": 132,
+      "dlugosc_w_polsce_km": 132,
+      "dorzecze_km2": 1537,
+      "dorzecze_w_polsce_km2": 1528,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 45,
+      "rzeka": "Kwisa",
+      "dlugosc_km": 126,
+      "dlugosc_w_polsce_km": 126,
+      "dorzecze_km2": 1026,
+      "dorzecze_w_polsce_km2": 994,
+      "recypient": "Bóbr"
+    },
+    {
+      "lp": 46,
+      "rzeka": "Ina",
+      "dlugosc_km": 126,
+      "dlugosc_w_polsce_km": 126,
+      "dorzecze_km2": 2151,
+      "dorzecze_w_polsce_km2": 2151,
+      "recypient": "Odra"
+    },
+    {
+      "lp": 47,
+      "rzeka": "Krzna",
+      "dlugosc_km": 120,
+      "dlugosc_w_polsce_km": 120,
+      "dorzecze_km2": 3353,
+      "dorzecze_w_polsce_km2": 3353,
+      "recypient": "Bug"
+    },
+    {
+      "lp": 48,
+      "rzeka": "Wełna",
+      "dlugosc_km": 118,
+      "dlugosc_w_polsce_km": 118,
+      "dorzecze_km2": 2621,
+      "dorzecze_w_polsce_km2": 2621,
+      "recypient": "Warta"
+    },
+    {
+      "lp": 49,
+      "rzeka": "Łeba",
+      "dlugosc_km": 117,
+      "dlugosc_w_polsce_km": 117,
+      "dorzecze_km2": 1801,
+      "dorzecze_w_polsce_km2": 1801,
+      "recypient": "Morze Bałtyckie"
+    },
+    {
+      "lp": 50,
+      "rzeka": "Radomka",
+      "dlugosc_km": 116,
+      "dlugosc_w_polsce_km": 116,
+      "dorzecze_km2": 2000,
+      "dorzecze_w_polsce_km2": 2000,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 51,
+      "rzeka": "Tanew",
+      "dlugosc_km": 114,
+      "dlugosc_w_polsce_km": 114,
+      "dorzecze_km2": 2338,
+      "dorzecze_w_polsce_km2": 2338,
+      "recypient": "San"
+    },
+    {
+      "lp": 52,
+      "rzeka": "Skrwa",
+      "dlugosc_km": 114,
+      "dlugosc_w_polsce_km": 114,
+      "dorzecze_km2": 1704,
+      "dorzecze_w_polsce_km2": 1704,
+      "recypient": "Wisła"
+    },
+    {
+      "lp": 53,
+      "rzeka": "Ełk",
+      "dlugosc_km": 113,
+      "dlugosc_w_polsce_km": 113,
+      "dorzecze_km2": 1524,
+      "dorzecze_w_polsce_km2": 1524,
+      "recypient": "Biebrza"
+    },
+    {
+      "lp": 54,
+      "rzeka": "Widawa",
+      "dlugosc_km": 109,
+      "dlugosc_w_polsce_km": 109,
+      "dorzecze_km2": 1716,
+      "dorzecze_w_polsce_km2": 1716,
+      "recypient": "Odra"
+    },
+    {
+      "lp": 55,
+      "rzeka": "Wel",
+      "dlugosc_km": 107,
+      "dlugosc_w_polsce_km": 107,
+      "dorzecze_km2": 822,
+      "dorzecze_w_polsce_km2": 822,
+      "recypient": "Drwęca"
+    },
+    {
+      "lp": 56,
+      "rzeka": "Radunia",
+      "dlugosc_km": 103,
+      "dlugosc_w_polsce_km": 103,
+      "dorzecze_km2": 837,
+      "dorzecze_w_polsce_km2": 837,
+      "recypient": "Motława"
+    },
+    {
+      "lp": 57,
+      "rzeka": "Szkwa",
+      "dlugosc_km": 103,
+      "dlugosc_w_polsce_km": 103,
+      "dorzecze_km2": 483,
+      "dorzecze_w_polsce_km2": 483,
+      "recypient": "Narew"
+    },
+    {
+      "lp": 58,
+      "rzeka": "Netta",
+      "dlugosc_km": 102,
+      "dlugosc_w_polsce_km": 102,
+      "dorzecze_km2": 1336,
+      "dorzecze_w_polsce_km2": 1336,
+      "recypient": "Biebrza"
+    },
+    {
+      "lp": 59,
+      "rzeka": "Supraśl",
+      "dlugosc_km": 102,
+      "dlugosc_w_polsce_km": 102,
+      "dorzecze_km2": 1844,
+      "dorzecze_w_polsce_km2": 1844,
+      "recypient": "Narew"
+    },
+    {
+      "lp": 60,
+      "rzeka": "Biała",
+      "dlugosc_km": 102,
+      "dlugosc_w_polsce_km": 102,
+      "dorzecze_km2": 983,
+      "dorzecze_w_polsce_km2": 983,
+      "recypient": "Dunajec"
+    },
+    {
+      "lp": 61,
+      "rzeka": "Nurzec",
+      "dlugosc_km": 100,
+      "dlugosc_w_polsce_km": 100,
+      "dorzecze_km2": 2102,
+      "dorzecze_w_polsce_km2": 2102,
+      "recypient": "Bug"
+    },
+    {
+      "lp": 62,
+      "rzeka": "Oława",
+      "dlugosc_km": 99,
+      "dlugosc_w_polsce_km": 99,
+      "dorzecze_km2": 1167,
+      "dorzecze_w_polsce_km2": 1167,
+      "recypient": "Odra"
+    }
+  ],
+  "meta": {
+    "title": "Najdłuższe rzeki Polski - Free Download",
+    "description": "Najdłuższe rzeki w Polsce: długość całkowita i na obszarze Polski (km), powierzchnia dorzecza (km²) oraz recypient (Wikipedia). Contains 61 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Najdłuższe rzeki Polski | ListBase",
+    "seo_description": "Download Najdłuższe rzeki Polski — 61 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 61 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Rzeki_w_Polsce"
+    ]
+  }
+}
