@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-17T02:15:29.504Z",
-  "total_datasets": 636,
-  "total_records": 1100015,
+  "generated": "2026-12-17T02:22:22.767Z",
+  "total_datasets": 637,
+  "total_records": 1100035,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -14558,6 +14558,32 @@
         "xlsx": {
           "name": "pl-instytuty-badawcze_PL.xlsx",
           "size": 13143
+        }
+      }
+    },
+    {
+      "id": "pl-laureaci-nagrody-nobla-zwiazani-z-polska",
+      "name": "Laureaci Nagrody Nobla związani z Polską",
+      "category": "science",
+      "record_count": 20,
+      "columns": [
+        "rok",
+        "laureat",
+        "dziedzina",
+        "grupa",
+        "zwiazek_z_polska"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Lista_laureat%C3%B3w_Nagrody_Nobla_zwi%C4%85zanych_z_Polsk%C4%85",
+      "updated": "2026-12",
+      "size": 13358,
+      "files": {
+        "csv": {
+          "name": "pl-laureaci-nagrody-nobla-zwiazani-z-polska_PL.csv",
+          "size": 9390
+        },
+        "xlsx": {
+          "name": "pl-laureaci-nagrody-nobla-zwiazani-z-polska_PL.xlsx",
+          "size": 10779
         }
       }
     },

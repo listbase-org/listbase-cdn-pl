@@ -1,0 +1,191 @@
+{
+  "id": "pl-laureaci-nagrody-nobla-zwiazani-z-polska",
+  "name": "Laureaci Nagrody Nobla związani z Polską",
+  "title": "Laureaci Nagrody Nobla związani z Polską",
+  "description": "Laureaci Nagrody Nobla urodzeni w Polsce, polskiego pochodzenia lub związani z ziemiami polskimi – rok, dziedzina i opis związku z Polską.",
+  "category": "science",
+  "source": "https://pl.wikipedia.org/wiki/Lista_laureat%C3%B3w_Nagrody_Nobla_zwi%C4%85zanych_z_Polsk%C4%85",
+  "source_url": "https://pl.wikipedia.org/wiki/Lista_laureat%C3%B3w_Nagrody_Nobla_zwi%C4%85zanych_z_Polsk%C4%85",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "rok",
+      "label": "Rok",
+      "type": "string"
+    },
+    {
+      "key": "laureat",
+      "label": "Laureat",
+      "type": "string"
+    },
+    {
+      "key": "dziedzina",
+      "label": "Dziedzina",
+      "type": "string"
+    },
+    {
+      "key": "grupa",
+      "label": "Grupa",
+      "type": "string"
+    },
+    {
+      "key": "zwiazek_z_polska",
+      "label": "Zwiazek Z Polska",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rok": "1903, 1911",
+      "laureat": "Maria Skłodowska-Curie ( 1867–1934 )",
+      "dziedzina": "fizyka (1903) chemia (1911)",
+      "grupa": "Polscy laureaci Nagrody Nobla",
+      "zwiazek_z_polska": "Urodziła się kilka miesięcy po likwidacji autonomii Królestwa Polskiego od Rosji . Żyła na ziemiach polskich 23 lata, w 1891 r. wyjechała do Francji , gdzie spędziła resztę życia. W 1932 r. z jej inicjatywy założono Instytut Radowy w Warszawie. Odkryty przez siebie i męża pierwiastek nazwała na cześć Polski – polonem ."
+    },
+    {
+      "rok": "1905",
+      "laureat": "Henryk Sienkiewicz ( 1846–1916 )",
+      "dziedzina": "literatura",
+      "grupa": "Polscy laureaci Nagrody Nobla",
+      "zwiazek_z_polska": "Niemal całe życie spędził na ziemiach polskich, głównie na terenie Królestwa Polskiego (1846–1867), a następnie Kraju Nadwiślańskiego ( Imperium Rosyjskie ), tworzył w języku polskim."
+    },
+    {
+      "rok": "1924",
+      "laureat": "Władysław Reymont ( 1867–1925 )",
+      "dziedzina": "literatura",
+      "grupa": "Polscy laureaci Nagrody Nobla",
+      "zwiazek_z_polska": "Urodził się kilka miesięcy po likwidacji autonomii Królestwa Polskiego od Rosji na terenie Królestwa. Żył na ziemiach polskich (w Kraju Nadwiślańskim ), od 1918 r. w Polsce. Tworzył w języku polskim."
+    },
+    {
+      "rok": "1980",
+      "laureat": "Czesław Miłosz ( 1911–2004 )",
+      "dziedzina": "literatura",
+      "grupa": "Polscy laureaci Nagrody Nobla",
+      "zwiazek_z_polska": "Urodził się na ziemiach polsko-litewskich w rosyjskiej guberni kowieńskiej . Mieszkał w Polsce 40 lat, następnie żył we Francji i w USA. Do Polski wrócił w 1993 r. i pozostał do śmierci. Tworzył w języku polskim i angielskim."
+    },
+    {
+      "rok": "1983",
+      "laureat": "Lech Wałęsa ( ur. 1943 )",
+      "dziedzina": "pokojowa",
+      "grupa": "Polscy laureaci Nagrody Nobla",
+      "zwiazek_z_polska": "Urodził się w okupowanej przez Niemców Polsce . Mieszka w Polsce całe życie, był prezydentem Rzeczypospolitej ."
+    },
+    {
+      "rok": "1995",
+      "laureat": "Józef Rotblat ( 1908–2005 )",
+      "dziedzina": "pokojowa",
+      "grupa": "Polscy laureaci Nagrody Nobla",
+      "zwiazek_z_polska": "Urodził się w Kraju Nadwiślańskim ( Imperium Rosyjskie ) w rodzinie żydowskiej. Absolwent fizyki na Wolnej Wszechnicy Polskiej (1932) i na Uniwersytecie Warszawskim (1938 ). Mieszkał w Polsce prawie 31 lat, od 1939 r. do śmierci żył w Wielkiej Brytanii. W 1946 otrzymał obywatelstwo brytyjskie. Całe życie płynnie posługiwał się językiem polskim i określał się Polakiem z brytyjskim paszportem. Od 1966 r. członek Polskiej Akademii Nauk ."
+    },
+    {
+      "rok": "1996",
+      "laureat": "Wisława Szymborska ( 1923–2012 )",
+      "dziedzina": "literatura",
+      "grupa": "Polscy laureaci Nagrody Nobla",
+      "zwiazek_z_polska": "Urodziła się i całe życie mieszkała w Polsce. Tworzyła w języku polskim."
+    },
+    {
+      "rok": "2018 (nagrodę przyznano w 2019 roku )",
+      "laureat": "Olga Tokarczuk ( ur. 1962 )",
+      "dziedzina": "literatura",
+      "grupa": "Polscy laureaci Nagrody Nobla",
+      "zwiazek_z_polska": "Urodziła się i mieszka w Polsce; pisze po polsku; nagroda Nobla „za wyobraźnię narracyjną, która z encyklopedyczną pasją reprezentuje przekraczanie granic jako formę życia”"
+    },
+    {
+      "rok": "1907",
+      "laureat": "Albert Michelson ( 1852–1931 )",
+      "dziedzina": "fizyka",
+      "grupa": "Pozostali laureaci mający znaczące związki z Polską",
+      "zwiazek_z_polska": "Urodzony w 1852 r. na ziemiach polskich w Prowincji Poznańskiej w powiecie Strelno (wówczas Królestwo Prus ), w zdecydowanej większości zamieszkiwanej przez Polaków, jako syn Żyda Samuela Michelsona i Polki Rozalii z domu Przyłubskiej, brat Pauliny i Joanny Michelsonów. W 1855 r. cała rodzina wyjechała do USA , gdzie Michelson spędził resztę życia. Pamiętał o swoim polskim pochodzeniu, swoje poświęcenie ciężkiej pracy tłumaczył tym, że pracowitość to cecha wszystkich Polaków . Mimo że nie urodził się na terenie państwa polskiego , przez całe życie konsekwentnie wpisywał w dokumentach Polskę jako miejsce urodzenia ."
+    },
+    {
+      "rok": "1944",
+      "laureat": "Isidor Isaac Rabi ( 1898–1988 )",
+      "dziedzina": "fizyka",
+      "grupa": "Pozostali laureaci mający znaczące związki z Polską",
+      "zwiazek_z_polska": "Urodził się w 1898 r. w Rymanowie w Galicji , prowincji Austro-Węgier , zamieszkałej w zdecydowanej większości przez Polaków , Rusinów i Żydów, w rodzinie żydowskiej. Rozpoczął naukę w szkole , lecz w wieku czterech lat wraz z matką wyjechał do USA, gdzie spędził resztę życia . Rodzinną miejscowość odwiedził w 1971 ."
+    },
+    {
+      "rok": "1950",
+      "laureat": "Tadeusz Reichstein ( 1897–1996 )",
+      "dziedzina": "fizjologia lub medycyna",
+      "grupa": "Pozostali laureaci mający znaczące związki z Polską",
+      "zwiazek_z_polska": "Urodził się w Kraju Nadwiślańskim ( Imperium Rosyjskie ) w zasymilowanej rodzinie żydowskiej (ojciec był inżynierem chemikiem), kultywującej polskie tradycje. Imię otrzymał na cześć Tadeusza Kościuszki (jego brat Adam swoje dostał dla upamiętnienia Adama Mickiewicza ). Dzieciństwo spędził też w Kijowie i w Jenie . Od ósmego roku życia aż do śmierci mieszkał w Szwajcarii , dokąd jego rodzice, którzy zdobyli później polskie obywatelstwo i posiadali je do końca życia, uciekli z Rosji z powodu pogromów Żydów. W okresie międzywojennym kilkukrotnie odwiedził ojczysty kraj i mieszkającą w nim rodzinę. Wszyscy jego polscy krewni zginęli podczas II wojny światowej w obozach zagłady . Do końca życia dobrze rozumiał po polsku, gorzej mówił. Wspierał rozwój Polaków studiujących i pracujących na uczelniach szwajcarskich, fundując im stypendia . Utrzymywał kontakty z polskimi uczelniami: w 1978 otrzymał doktorat honoris causa na Uniwersytecie Polskim w Londynie , a w 1995 w Akademii Medycznej w Gdańsku . Od 1988 był członkiem honorowym Włocławskiego Towarzystwa Naukowego , otrzymał Medal „Zasłużony dla Włocławka”, a w 1994 honorowe obywatelstwo tego miasta. Od 1994 członek Polskiej Akademii Nauk ."
+    },
+    {
+      "rok": "1977",
+      "laureat": "Andrew Schally ( 1926–2024 )",
+      "dziedzina": "fizjologia lub medycyna",
+      "grupa": "Pozostali laureaci mający znaczące związki z Polską",
+      "zwiazek_z_polska": "Urodził się w Polsce jako Andrzej Wiktor Schally, syn generała Wojska Polskiego Kazimierza Schally’ego . Żył w Polsce prawie 13 lat, do września 1939 r., posługując się językiem polskim. W kolejnych latach mieszkał w Rumunii , Wielkiej Brytanii , Kanadzie . Od 1957 r. do śmierci mieszkał w USA. Na przestrzeni lat zanikła jego umiejętność posługiwania się językiem polskim ."
+    },
+    {
+      "rok": "1978",
+      "laureat": "Menachem Begin ( 1913–1992 )",
+      "dziedzina": "pokojowa",
+      "grupa": "Pozostali laureaci mający znaczące związki z Polską",
+      "zwiazek_z_polska": "Urodził się na ziemiach polskich w rosyjskiej guberni grodzieńskiej w rodzinie żydowskiej jako Mieczysław Biegun. W Polsce mieszkał 27 lat, do 1940 r. Absolwent prawa na Uniwersytecie Warszawskim (1935). Od 1938 r. był przywódcą polskiego Betaru , żydowskiego ruchu młodzieżowego . Więzień NKWD , kapral podchorąży Armii Polskiej na Wschodzie . Po przybyciu wojska do Palestyny uzyskał zwolnienie z przysięgi wojskowej i rozpoczął walkę o stworzenie państwa żydowskiego. Pozostał w Izraelu do końca życia."
+    },
+    {
+      "rok": "1978",
+      "laureat": "Isaac Bashevis Singer ( 1902–1991 )",
+      "dziedzina": "literatura",
+      "grupa": "Pozostali laureaci mający znaczące związki z Polską",
+      "zwiazek_z_polska": "Urodził się w Kraju Nadwiślańskim ( Imperium Rosyjskie ) w rodzinie żydowskiej jako Icek-Hersz Zynger. Mieszkał w Polsce 33 lata, od 1935 r. do śmierci żył w USA. Większość jego twórczości związana jest ze wspomnieniami z życia w Polsce. Jako dziennikarz używał m.in. pseudonimu Warszawski . Choć nigdy nie wrócił do ojczystego kraju, tłumacząc to niemożnością podróży na „cmentarz żydowskiego narodu” , do końca życia uważał się za warszawiaka i podkreślał swoje przywiązanie do Polski ."
+    },
+    {
+      "rok": "1981",
+      "laureat": "Roald Hoffmann ( ur. 1937 )",
+      "dziedzina": "chemia",
+      "grupa": "Pozostali laureaci mający znaczące związki z Polską",
+      "zwiazek_z_polska": "Urodził się w Polsce w rodzinie żydowskiej. Mieszkał w Polsce 12 lat, w 1949 r. wyjechał do USA, gdzie żyje do dziś."
+    },
+    {
+      "rok": "1992",
+      "laureat": "Georges Charpak ( 1924–2010 )",
+      "dziedzina": "fizyka",
+      "grupa": "Pozostali laureaci mający znaczące związki z Polską",
+      "zwiazek_z_polska": "Urodził się w Polsce w rodzinie żydowskiej jako Jerzy Charpak. W dzieciństwie posługiwał się językiem polskim . Sześć lat mieszkał w Polsce, dwa w Palestynie, od 1932 r. do śmierci żył we Francji."
+    },
+    {
+      "rok": "1994",
+      "laureat": "Szimon Peres ( 1923–2016 )",
+      "dziedzina": "pokojowa",
+      "grupa": "Pozostali laureaci mający znaczące związki z Polską",
+      "zwiazek_z_polska": "Urodził się w Polsce w rodzinie żydowskiej jako Szymon Perski . Języka polskiego uczył się w szkole , czasem używano go w jego domu . W Polsce mieszkał 11 lat, w 1934 r. wyjechał do Palestyny (późniejszy Izrael), gdzie żył do śmierci. Często wspominał swoją polską przeszłość, jako izraelski polityk wielokrotnie odwiedzał Polskę. Był orędownikiem porozumienia między obu państwami, zależało mu na tym, żeby współcześni Izraelczycy zrozumieli znaczenie Polski dla swojej tożsamości. Swoje wystąpienie na ten temat w Senacie nazwał „przemówieniem życia” . Do końca życia mówił z głębokim polskim akcentem ."
+    },
+    {
+      "rok": "2004",
+      "laureat": "Frank Wilczek",
+      "dziedzina": "fizyka",
+      "grupa": "Pozostali laureaci mający znaczące związki z Polską",
+      "zwiazek_z_polska": "Amerykański fizyk pochodzenia polsko-włoskiego. Zagraniczny członek Polskiej Akademii Umiejętności. Zdobywca trzech tytułów doktora honoris causa na polskich uniwersytetach. Jego ojciec pochodził z Warszawy i był amerykańskim ochotnikiem Błękitnej Armii generała Hallera ."
+    },
+    {
+      "rok": "2007",
+      "laureat": "Leonid Hurwicz ( 1917–2008 )",
+      "dziedzina": "ekonomia",
+      "grupa": "Pozostali laureaci mający znaczące związki z Polską",
+      "zwiazek_z_polska": "Urodził się w Rosji w rodzinie żydowskiej. Przez 19 lat (1919–1938) mieszkał w Polsce. Absolwent prawa na Uniwersytecie Warszawskim (1938). Żył w wielu krajach, od 1940 r. do śmierci przede wszystkim w USA."
+    },
+    {
+      "rok": "2024",
+      "laureat": "Victor Ambros (ur. 1953)",
+      "dziedzina": "fizjologia lub medycyna",
+      "grupa": "Pozostali laureaci mający znaczące związki z Polską",
+      "zwiazek_z_polska": "Jego ojciec urodził się w Dorgiszkach (II RP) i po II wojnie światowej wyemigrował do USA. We wrześniu 2026 otrzymał on polskie obywatelstwo ."
+    }
+  ],
+  "meta": {
+    "title": "Laureaci Nagrody Nobla związani z Polską - Free Download",
+    "description": "Laureaci Nagrody Nobla urodzeni w Polsce, polskiego pochodzenia lub związani z ziemiami polskimi – rok, dziedzina i opis związku z Polską. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Laureaci Nagrody Nobla związani z Polską | ListBase",
+    "seo_description": "Download Laureaci Nagrody Nobla związani z Polską — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Lista_laureat%C3%B3w_Nagrody_Nobla_zwi%C4%85zanych_z_Polsk%C4%85"
+    ]
+  }
+}
