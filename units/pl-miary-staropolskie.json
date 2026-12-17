@@ -1,0 +1,392 @@
+{
+  "id": "pl-miary-staropolskie",
+  "name": "Miary staropolskie",
+  "title": "Miary staropolskie",
+  "description": "Dawne polskie jednostki długości, powierzchni, objętości i masy (łokieć, morga, garniec, funt i inne) wraz z przelicznikami i wartościami metrycznymi.",
+  "category": "units",
+  "source": "https://pl.wikipedia.org/wiki/Miary_staropolskie",
+  "source_url": "https://pl.wikipedia.org/wiki/Miary_staropolskie",
+  "updated": "2026-12",
+  "record_count": 42,
+  "columns": [
+    {
+      "key": "jednostka",
+      "label": "Jednostka",
+      "type": "string"
+    },
+    {
+      "key": "rodzaj",
+      "label": "Rodzaj",
+      "type": "string"
+    },
+    {
+      "key": "system",
+      "label": "System",
+      "type": "string"
+    },
+    {
+      "key": "przelicznik",
+      "label": "Przelicznik",
+      "type": "string"
+    },
+    {
+      "key": "wartosc_metryczna",
+      "label": "Wartosc Metryczna",
+      "type": "string"
+    },
+    {
+      "key": "uwagi",
+      "label": "Uwagi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "jednostka": "cal",
+      "rodzaj": "miary długości",
+      "system": "handlowe",
+      "przelicznik": "",
+      "wartosc_metryczna": "0,0248 m",
+      "uwagi": "palec"
+    },
+    {
+      "jednostka": "dłoń",
+      "rodzaj": "miary długości",
+      "system": "handlowe",
+      "przelicznik": "3 cale",
+      "wartosc_metryczna": "0,0744 m",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "ćwierć",
+      "rodzaj": "miary długości",
+      "system": "handlowe",
+      "przelicznik": "2 dłonie = 1/4 łokcia (stąd nazwa)",
+      "wartosc_metryczna": "0,1489 m",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "sztych",
+      "rodzaj": "miary długości",
+      "system": "handlowe",
+      "przelicznik": "8 cali",
+      "wartosc_metryczna": "0,1985 m",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "stopa",
+      "rodzaj": "miary długości",
+      "system": "handlowe",
+      "przelicznik": "1,5 sztycha = 12 cali",
+      "wartosc_metryczna": "0,2978 m",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "łokieć",
+      "rodzaj": "miary długości",
+      "system": "handlowe",
+      "przelicznik": "2 stopy",
+      "wartosc_metryczna": "0,5955 m",
+      "uwagi": "miara podstawowa"
+    },
+    {
+      "jednostka": "sążeń",
+      "rodzaj": "miary długości",
+      "system": "handlowe",
+      "przelicznik": "3 łokcie",
+      "wartosc_metryczna": "1,787 m",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "łokieć",
+      "rodzaj": "miary długości",
+      "system": "rolne i drogowe",
+      "przelicznik": "",
+      "wartosc_metryczna": "0,5955 m",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "krok geometryczny",
+      "rodzaj": "miary długości",
+      "system": "rolne i drogowe",
+      "przelicznik": "3,75 łokcia",
+      "wartosc_metryczna": "2,2333 m",
+      "uwagi": "miara podstawowa"
+    },
+    {
+      "jednostka": "pręt",
+      "rodzaj": "miary długości",
+      "system": "rolne i drogowe",
+      "przelicznik": "2 kroki",
+      "wartosc_metryczna": "4,4665 m",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "laska",
+      "rodzaj": "miary długości",
+      "system": "rolne i drogowe",
+      "przelicznik": "2 pręty",
+      "wartosc_metryczna": "8,933 m",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "sznur",
+      "rodzaj": "miary długości",
+      "system": "rolne i drogowe",
+      "przelicznik": "5 lasek",
+      "wartosc_metryczna": "44,665 m",
+      "uwagi": "sznur mierniczy"
+    },
+    {
+      "jednostka": "staja",
+      "rodzaj": "miary długości",
+      "system": "rolne i drogowe",
+      "przelicznik": "3 sznury",
+      "wartosc_metryczna": "ok. 134 m",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "kopanka",
+      "rodzaj": "rolne miary powierzchni (dwa systemy)",
+      "system": "I. system",
+      "przelicznik": "",
+      "wartosc_metryczna": "19,95 m²",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "laska kwadratowa",
+      "rodzaj": "rolne miary powierzchni (dwa systemy)",
+      "system": "I. system",
+      "przelicznik": "4 kopanki",
+      "wartosc_metryczna": "79,8 m²",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "kwadratowy pręt większy",
+      "rodzaj": "rolne miary powierzchni (dwa systemy)",
+      "system": "I. system",
+      "przelicznik": "2,5 laski kwadratowej",
+      "wartosc_metryczna": "199,5 m²",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "wiertel",
+      "rodzaj": "rolne miary powierzchni (dwa systemy)",
+      "system": "I. system",
+      "przelicznik": "18 kwadratowych prętów większych",
+      "wartosc_metryczna": "3591 m²",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "morga",
+      "rodzaj": "rolne miary powierzchni (dwa systemy)",
+      "system": "I. system",
+      "przelicznik": "1 2/3 wiertela",
+      "wartosc_metryczna": "5985 m²",
+      "uwagi": "miara podstawowa"
+    },
+    {
+      "jednostka": "łan frankoński",
+      "rodzaj": "rolne miary powierzchni (dwa systemy)",
+      "system": "I. system",
+      "przelicznik": "43,2 morgi",
+      "wartosc_metryczna": "258 554 m²",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "kopanka",
+      "rodzaj": "rolne miary powierzchni (dwa systemy)",
+      "system": "II. system",
+      "przelicznik": "",
+      "wartosc_metryczna": "19,95 m²",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "kwadratowy pręt większy",
+      "rodzaj": "rolne miary powierzchni (dwa systemy)",
+      "system": "II. system",
+      "przelicznik": "10 kopanek",
+      "wartosc_metryczna": "199,5 m²",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "kwadratowy sznur mierniczy",
+      "rodzaj": "rolne miary powierzchni (dwa systemy)",
+      "system": "II. system",
+      "przelicznik": "10 prętów kwadratowych",
+      "wartosc_metryczna": "1995 m²",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "morga chełmińska",
+      "rodzaj": "rolne miary powierzchni (dwa systemy)",
+      "system": "II. system",
+      "przelicznik": "3 sznury kwadratowe",
+      "wartosc_metryczna": "5985 m²",
+      "uwagi": "miara podstawowa"
+    },
+    {
+      "jednostka": "włóka chełmińska",
+      "rodzaj": "rolne miary powierzchni (dwa systemy)",
+      "system": "II. system",
+      "przelicznik": "30 morgów",
+      "wartosc_metryczna": "179 550 m²",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "łan królewski",
+      "rodzaj": "rolne miary powierzchni (dwa systemy)",
+      "system": "II. system",
+      "przelicznik": "3 włóki",
+      "wartosc_metryczna": "538 649 m²",
+      "uwagi": "rewizorski"
+    },
+    {
+      "jednostka": "kwarta",
+      "rodzaj": "miary objętości",
+      "system": "ciał sypkich",
+      "przelicznik": "",
+      "wartosc_metryczna": "0,9422 l",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "garniec",
+      "rodzaj": "miary objętości",
+      "system": "ciał sypkich",
+      "przelicznik": "4 kwarty",
+      "wartosc_metryczna": "3,7689 l",
+      "uwagi": "miara podstawowa"
+    },
+    {
+      "jednostka": "miarka",
+      "rodzaj": "miary objętości",
+      "system": "ciał sypkich",
+      "przelicznik": "4 garnce",
+      "wartosc_metryczna": "15,0756 l",
+      "uwagi": "faska"
+    },
+    {
+      "jednostka": "ćwiertnia",
+      "rodzaj": "miary objętości",
+      "system": "ciał sypkich",
+      "przelicznik": "2 miarki",
+      "wartosc_metryczna": "30,15 l",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "półkorzec",
+      "rodzaj": "miary objętości",
+      "system": "ciał sypkich",
+      "przelicznik": "2 ćwiertnie",
+      "wartosc_metryczna": "60,30 l",
+      "uwagi": "korczyk"
+    },
+    {
+      "jednostka": "korzec",
+      "rodzaj": "miary objętości",
+      "system": "ciał sypkich",
+      "przelicznik": "2 półkorce",
+      "wartosc_metryczna": "120,6 l",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "łaszt",
+      "rodzaj": "miary objętości",
+      "system": "ciał sypkich",
+      "przelicznik": "30 korcy",
+      "wartosc_metryczna": "3618 l",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "kwarta",
+      "rodzaj": "miary objętości",
+      "system": "cieczy",
+      "przelicznik": "",
+      "wartosc_metryczna": "0,9422 l",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "garniec",
+      "rodzaj": "miary objętości",
+      "system": "cieczy",
+      "przelicznik": "4 kwarty",
+      "wartosc_metryczna": "3,77 l",
+      "uwagi": "miara podstawowa"
+    },
+    {
+      "jednostka": "konew",
+      "rodzaj": "miary objętości",
+      "system": "cieczy",
+      "przelicznik": "5 garncy",
+      "wartosc_metryczna": "18,8445 l",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "antał",
+      "rodzaj": "miary objętości",
+      "system": "cieczy",
+      "przelicznik": "18 garncy",
+      "wartosc_metryczna": "67,86 l",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "beczka",
+      "rodzaj": "miary objętości",
+      "system": "cieczy",
+      "przelicznik": "14,4 konwi",
+      "wartosc_metryczna": "271,36 l",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "łut",
+      "rodzaj": "miary masy",
+      "system": "",
+      "przelicznik": "",
+      "wartosc_metryczna": "0,0127 kg",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "grzywna",
+      "rodzaj": "miary masy",
+      "system": "",
+      "przelicznik": "16 łutów",
+      "wartosc_metryczna": "0,2026 kg",
+      "uwagi": "marka"
+    },
+    {
+      "jednostka": "funt",
+      "rodzaj": "miary masy",
+      "system": "",
+      "przelicznik": "2 grzywny",
+      "wartosc_metryczna": "0,4052 kg",
+      "uwagi": "miara podstawowa"
+    },
+    {
+      "jednostka": "kamień",
+      "rodzaj": "miary masy",
+      "system": "",
+      "przelicznik": "32 funty",
+      "wartosc_metryczna": "12,976 kg",
+      "uwagi": ""
+    },
+    {
+      "jednostka": "cetnar",
+      "rodzaj": "miary masy",
+      "system": "",
+      "przelicznik": "5 kamieni",
+      "wartosc_metryczna": "64,80kg",
+      "uwagi": ""
+    }
+  ],
+  "meta": {
+    "title": "Miary staropolskie - Free Download",
+    "description": "Dawne polskie jednostki długości, powierzchni, objętości i masy (łokieć, morga, garniec, funt i inne) wraz z przelicznikami i wartościami metrycznymi. Contains 42 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Miary staropolskie | ListBase",
+    "seo_description": "Download Miary staropolskie — 42 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 42 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Miary_staropolskie"
+    ]
+  }
+}

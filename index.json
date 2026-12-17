@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-16T02:15:44.350Z",
-  "total_datasets": 635,
-  "total_records": 1099973,
+  "generated": "2026-12-17T02:15:29.504Z",
+  "total_datasets": 636,
+  "total_records": 1100015,
   "categories": [
     {
       "id": "agriculture",
@@ -102,7 +102,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 25
+      "dataset_count": 26
     }
   ],
   "datasets": [
@@ -17514,6 +17514,33 @@
         "xlsx": {
           "name": "pl-jednostki-miary-volume_PL.xlsx",
           "size": 9014
+        }
+      }
+    },
+    {
+      "id": "pl-miary-staropolskie",
+      "name": "Miary staropolskie",
+      "category": "units",
+      "record_count": 42,
+      "columns": [
+        "jednostka",
+        "rodzaj",
+        "system",
+        "przelicznik",
+        "wartosc_metryczna",
+        "uwagi"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Miary_staropolskie",
+      "updated": "2026-12",
+      "size": 10624,
+      "files": {
+        "csv": {
+          "name": "pl-miary-staropolskie_PL.csv",
+          "size": 3423
+        },
+        "xlsx": {
+          "name": "pl-miary-staropolskie_PL.xlsx",
+          "size": 8751
         }
       }
     },
