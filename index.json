@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-17T02:22:22.767Z",
-  "total_datasets": 637,
-  "total_records": 1100035,
+  "generated": "2026-12-18T02:22:29.281Z",
+  "total_datasets": 638,
+  "total_records": 1100090,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -14956,6 +14956,34 @@
         "xlsx": {
           "name": "pl-malzenstwa-rozwody-dzietnosc-wojewodztwa-2025_PL.xlsx",
           "size": 7378
+        }
+      }
+    },
+    {
+      "id": "pl-mniejszosci-narodowe-etniczne-spis-2021",
+      "name": "Mniejszości narodowe i etniczne w Polsce (NSP 2021)",
+      "category": "society",
+      "record_count": 55,
+      "columns": [
+        "rank",
+        "nationality",
+        "total",
+        "first_with_second",
+        "sole_identification",
+        "second_identification",
+        "with_polish_identification"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 14672,
+      "files": {
+        "csv": {
+          "name": "pl-mniejszosci-narodowe-etniczne-spis-2021_PL.csv",
+          "size": 2933
+        },
+        "xlsx": {
+          "name": "pl-mniejszosci-narodowe-etniczne-spis-2021_PL.xlsx",
+          "size": 9364
         }
       }
     },

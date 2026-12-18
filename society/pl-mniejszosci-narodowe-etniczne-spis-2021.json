@@ -1,0 +1,556 @@
+{
+  "id": "pl-mniejszosci-narodowe-etniczne-spis-2021",
+  "name": "Mniejszości narodowe i etniczne w Polsce (NSP 2021)",
+  "title": "Mniejszości narodowe i etniczne w Polsce (NSP 2021)",
+  "description": "Liczba osób deklarujących przynależność do poszczególnych mniejszości narodowych i etnicznych w Polsce według Narodowego Spisu Powszechnego z 2021 roku.",
+  "category": "society",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 55,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "nationality",
+      "label": "Nationality",
+      "type": "string"
+    },
+    {
+      "key": "total",
+      "label": "Total",
+      "type": "number"
+    },
+    {
+      "key": "first_with_second",
+      "label": "First With Second",
+      "type": "number"
+    },
+    {
+      "key": "sole_identification",
+      "label": "Sole Identification",
+      "type": "number"
+    },
+    {
+      "key": "second_identification",
+      "label": "Second Identification",
+      "type": "number"
+    },
+    {
+      "key": "with_polish_identification",
+      "label": "With Polish Identification",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "nationality": "śląska",
+      "total": 596224,
+      "first_with_second": 236588,
+      "sole_identification": 187372,
+      "second_identification": 359636,
+      "with_polish_identification": 385046
+    },
+    {
+      "rank": 2,
+      "nationality": "kaszubska",
+      "total": 179685,
+      "first_with_second": 15177,
+      "sole_identification": 11961,
+      "second_identification": 164508,
+      "with_polish_identification": 166839
+    },
+    {
+      "rank": 3,
+      "nationality": "niemiecka",
+      "total": 144177,
+      "first_with_second": 42558,
+      "sole_identification": 23495,
+      "second_identification": 101619,
+      "with_polish_identification": 98336
+    },
+    {
+      "rank": 4,
+      "nationality": "ukraińska",
+      "total": 82440,
+      "first_with_second": 64909,
+      "sole_identification": 45777,
+      "second_identification": 17531,
+      "with_polish_identification": 34076
+    },
+    {
+      "rank": 5,
+      "nationality": "białoruska",
+      "total": 56607,
+      "first_with_second": 43693,
+      "sole_identification": 35370,
+      "second_identification": 12914,
+      "with_polish_identification": 19997
+    },
+    {
+      "rank": 6,
+      "nationality": "angielska",
+      "total": 54424,
+      "first_with_second": 4685,
+      "sole_identification": 3123,
+      "second_identification": 49739,
+      "with_polish_identification": 50700
+    },
+    {
+      "rank": 7,
+      "nationality": "amerykańska",
+      "total": 27756,
+      "first_with_second": 2610,
+      "sole_identification": 1678,
+      "second_identification": 25146,
+      "with_polish_identification": 25613
+    },
+    {
+      "rank": 8,
+      "nationality": "włoska",
+      "total": 19980,
+      "first_with_second": 3377,
+      "sole_identification": 2241,
+      "second_identification": 16603,
+      "with_polish_identification": 17400
+    },
+    {
+      "rank": 9,
+      "nationality": "żydowska",
+      "total": 17156,
+      "first_with_second": 8064,
+      "sole_identification": 6036,
+      "second_identification": 9092,
+      "with_polish_identification": 9650
+    },
+    {
+      "rank": 10,
+      "nationality": "rosyjska",
+      "total": 15994,
+      "first_with_second": 10977,
+      "sole_identification": 7831,
+      "second_identification": 5017,
+      "with_polish_identification": 6992
+    },
+    {
+      "rank": 11,
+      "nationality": "francuska",
+      "total": 14739,
+      "first_with_second": 2079,
+      "sole_identification": 1319,
+      "second_identification": 12660,
+      "with_polish_identification": 13148
+    },
+    {
+      "rank": 12,
+      "nationality": "łemkowska",
+      "total": 13607,
+      "first_with_second": 9226,
+      "sole_identification": 7346,
+      "second_identification": 4381,
+      "with_polish_identification": 5149
+    },
+    {
+      "rank": 13,
+      "nationality": "romska",
+      "total": 13303,
+      "first_with_second": 9026,
+      "sole_identification": 7096,
+      "second_identification": 4277,
+      "with_polish_identification": 5827
+    },
+    {
+      "rank": 14,
+      "nationality": "irlandzka",
+      "total": 11638,
+      "first_with_second": 944,
+      "sole_identification": 627,
+      "second_identification": 10694,
+      "with_polish_identification": 10866
+    },
+    {
+      "rank": 15,
+      "nationality": "litewska",
+      "total": 10287,
+      "first_with_second": 8088,
+      "sole_identification": 7291,
+      "second_identification": 2199,
+      "with_polish_identification": 2757
+    },
+    {
+      "rank": 16,
+      "nationality": "holenderska",
+      "total": 10254,
+      "first_with_second": 1089,
+      "sole_identification": 744,
+      "second_identification": 9165,
+      "with_polish_identification": 9339
+    },
+    {
+      "rank": 17,
+      "nationality": "norweska",
+      "total": 8967,
+      "first_with_second": 486,
+      "sole_identification": 345,
+      "second_identification": 8481,
+      "with_polish_identification": 8491
+    },
+    {
+      "rank": 18,
+      "nationality": "hiszpańska",
+      "total": 8526,
+      "first_with_second": 978,
+      "sole_identification": 715,
+      "second_identification": 7548,
+      "with_polish_identification": 7615
+    },
+    {
+      "rank": 19,
+      "nationality": "czeska",
+      "total": 7818,
+      "first_with_second": 4035,
+      "sole_identification": 3525,
+      "second_identification": 3783,
+      "with_polish_identification": 3705
+    },
+    {
+      "rank": 20,
+      "nationality": "szwedzka",
+      "total": 7046,
+      "first_with_second": 566,
+      "sole_identification": 380,
+      "second_identification": 6480,
+      "with_polish_identification": 6556
+    },
+    {
+      "rank": 21,
+      "nationality": "ormiańska",
+      "total": 6772,
+      "first_with_second": 5586,
+      "sole_identification": 4361,
+      "second_identification": 1186,
+      "with_polish_identification": 2140
+    },
+    {
+      "rank": 22,
+      "nationality": "belgijska",
+      "total": 6155,
+      "first_with_second": 542,
+      "sole_identification": 326,
+      "second_identification": 5613,
+      "with_polish_identification": 5766
+    },
+    {
+      "rank": 23,
+      "nationality": "kanadyjska",
+      "total": 6023,
+      "first_with_second": 537,
+      "sole_identification": 326,
+      "second_identification": 5486,
+      "with_polish_identification": 5593
+    },
+    {
+      "rank": 24,
+      "nationality": "słowacka",
+      "total": 5889,
+      "first_with_second": 4508,
+      "sole_identification": 3291,
+      "second_identification": 1381,
+      "with_polish_identification": 2333
+    },
+    {
+      "rank": 25,
+      "nationality": "grecka",
+      "total": 5451,
+      "first_with_second": 1139,
+      "sole_identification": 771,
+      "second_identification": 4312,
+      "with_polish_identification": 4548
+    },
+    {
+      "rank": 26,
+      "nationality": "tatarska",
+      "total": 5295,
+      "first_with_second": 4009,
+      "sole_identification": 3326,
+      "second_identification": 1286,
+      "with_polish_identification": 1507
+    },
+    {
+      "rank": 27,
+      "nationality": "wietnamska",
+      "total": 5271,
+      "first_with_second": 4198,
+      "sole_identification": 3314,
+      "second_identification": 1073,
+      "with_polish_identification": 1929
+    },
+    {
+      "rank": 28,
+      "nationality": "szkocka",
+      "total": 4054,
+      "first_with_second": 309,
+      "sole_identification": 208,
+      "second_identification": 3745,
+      "with_polish_identification": 3759
+    },
+    {
+      "rank": 29,
+      "nationality": "australijska",
+      "total": 3592,
+      "first_with_second": 309,
+      "sole_identification": 206,
+      "second_identification": 3283,
+      "with_polish_identification": 3319
+    },
+    {
+      "rank": 30,
+      "nationality": "karaimska",
+      "total": 3479,
+      "first_with_second": 3383,
+      "sole_identification": 3185,
+      "second_identification": 96,
+      "with_polish_identification": 127
+    },
+    {
+      "rank": 31,
+      "nationality": "austriacka",
+      "total": 3402,
+      "first_with_second": 371,
+      "sole_identification": 245,
+      "second_identification": 3031,
+      "with_polish_identification": 2992
+    },
+    {
+      "rank": 32,
+      "nationality": "duńska",
+      "total": 3393,
+      "first_with_second": 351,
+      "sole_identification": 253,
+      "second_identification": 3042,
+      "with_polish_identification": 3078
+    },
+    {
+      "rank": 33,
+      "nationality": "szwajcarska",
+      "total": 2907,
+      "first_with_second": 258,
+      "sole_identification": 163,
+      "second_identification": 2649,
+      "with_polish_identification": 2690
+    },
+    {
+      "rank": 34,
+      "nationality": "turecka",
+      "total": 2566,
+      "first_with_second": 1226,
+      "sole_identification": 861,
+      "second_identification": 1340,
+      "with_polish_identification": 1586
+    },
+    {
+      "rank": 35,
+      "nationality": "bułgarska",
+      "total": 2373,
+      "first_with_second": 1319,
+      "sole_identification": 866,
+      "second_identification": 1054,
+      "with_polish_identification": 1424
+    },
+    {
+      "rank": 36,
+      "nationality": "japońska",
+      "total": 2123,
+      "first_with_second": 371,
+      "sole_identification": 307,
+      "second_identification": 1752,
+      "with_polish_identification": 1740
+    },
+    {
+      "rank": 37,
+      "nationality": "węgierska",
+      "total": 2113,
+      "first_with_second": 679,
+      "sole_identification": 444,
+      "second_identification": 1434,
+      "with_polish_identification": 1564
+    },
+    {
+      "rank": 38,
+      "nationality": "góralska",
+      "total": 1997,
+      "first_with_second": 100,
+      "sole_identification": 72,
+      "second_identification": 1897,
+      "with_polish_identification": 1912
+    },
+    {
+      "rank": 39,
+      "nationality": "hinduska",
+      "total": 1941,
+      "first_with_second": 1129,
+      "sole_identification": 938,
+      "second_identification": 812,
+      "with_polish_identification": 949
+    },
+    {
+      "rank": 40,
+      "nationality": "kurpiowska",
+      "total": 1897,
+      "first_with_second": 26,
+      "sole_identification": 19,
+      "second_identification": 1871,
+      "with_polish_identification": 1869
+    },
+    {
+      "rank": 41,
+      "nationality": "kociewska",
+      "total": 1773,
+      "first_with_second": 71,
+      "sole_identification": 65,
+      "second_identification": 1702,
+      "with_polish_identification": 1692
+    },
+    {
+      "rank": 42,
+      "nationality": "islandzka",
+      "total": 1748,
+      "first_with_second": 75,
+      "sole_identification": 51,
+      "second_identification": 1673,
+      "with_polish_identification": 1657
+    },
+    {
+      "rank": 43,
+      "nationality": "chorwacka",
+      "total": 1656,
+      "first_with_second": 232,
+      "sole_identification": 159,
+      "second_identification": 1424,
+      "with_polish_identification": 1411
+    },
+    {
+      "rank": 44,
+      "nationality": "chińska",
+      "total": 1647,
+      "first_with_second": 909,
+      "sole_identification": 774,
+      "second_identification": 738,
+      "with_polish_identification": 818
+    },
+    {
+      "rank": 45,
+      "nationality": "portugalska",
+      "total": 1594,
+      "first_with_second": 386,
+      "sole_identification": 266,
+      "second_identification": 1208,
+      "with_polish_identification": 1260
+    },
+    {
+      "rank": 46,
+      "nationality": "arabska",
+      "total": 1413,
+      "first_with_second": 565,
+      "sole_identification": 337,
+      "second_identification": 848,
+      "with_polish_identification": 957
+    },
+    {
+      "rank": 47,
+      "nationality": "egipska",
+      "total": 1299,
+      "first_with_second": 629,
+      "sole_identification": 411,
+      "second_identification": 670,
+      "with_polish_identification": 856
+    },
+    {
+      "rank": 48,
+      "nationality": "mazurska",
+      "total": 1287,
+      "first_with_second": 367,
+      "sole_identification": 235,
+      "second_identification": 920,
+      "with_polish_identification": 957
+    },
+    {
+      "rank": 49,
+      "nationality": "rumuńska",
+      "total": 1256,
+      "first_with_second": 563,
+      "sole_identification": 370,
+      "second_identification": 693,
+      "with_polish_identification": 809
+    },
+    {
+      "rank": 50,
+      "nationality": "nigeryjska",
+      "total": 1157,
+      "first_with_second": 589,
+      "sole_identification": 408,
+      "second_identification": 568,
+      "with_polish_identification": 724
+    },
+    {
+      "rank": 51,
+      "nationality": "serbska",
+      "total": 1149,
+      "first_with_second": 446,
+      "sole_identification": 257,
+      "second_identification": 703,
+      "with_polish_identification": 817
+    },
+    {
+      "rank": 52,
+      "nationality": "brazylijska",
+      "total": 1097,
+      "first_with_second": 347,
+      "sole_identification": 232,
+      "second_identification": 750,
+      "with_polish_identification": 809
+    },
+    {
+      "rank": 53,
+      "nationality": "gruzińska",
+      "total": 1077,
+      "first_with_second": 586,
+      "sole_identification": 431,
+      "second_identification": 491,
+      "with_polish_identification": 581
+    },
+    {
+      "rank": 54,
+      "nationality": "albańska",
+      "total": 1044,
+      "first_with_second": 247,
+      "sole_identification": 165,
+      "second_identification": 797,
+      "with_polish_identification": 769
+    },
+    {
+      "rank": 55,
+      "nationality": "koreańska",
+      "total": 1040,
+      "first_with_second": 354,
+      "sole_identification": 296,
+      "second_identification": 686,
+      "with_polish_identification": 698
+    }
+  ],
+  "meta": {
+    "title": "Mniejszości narodowe i etniczne w Polsce (NSP 2021) - Free Download",
+    "description": "Liczba osób deklarujących przynależność do poszczególnych mniejszości narodowych i etnicznych w Polsce według Narodowego Spisu Powszechnego z 2021 roku. Contains 55 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mniejszości narodowe i etniczne w Polsce (NSP 2021) | ListBase",
+    "seo_description": "Download Mniejszości narodowe i etniczne w Polsce (NSP 2021) — 55 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 55 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
