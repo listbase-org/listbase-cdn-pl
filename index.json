@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-18T02:22:29.281Z",
-  "total_datasets": 638,
-  "total_records": 1100090,
+  "generated": "2026-12-18T02:22:37.217Z",
+  "total_datasets": 639,
+  "total_records": 1100183,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -15314,6 +15314,31 @@
         "xlsx": {
           "name": "pl-mistrzowie-polski-pilka-nozna_PL.xlsx",
           "size": 11281
+        }
+      }
+    },
+    {
+      "id": "pl-mistrzowie-polski-siatkowka-mezczyzn",
+      "name": "Mistrzostwa Polski w piłce siatkowej mężczyzn (1929–)",
+      "category": "sports",
+      "record_count": 93,
+      "columns": [
+        "season",
+        "champion",
+        "runner_up",
+        "third_place"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 16586,
+      "files": {
+        "csv": {
+          "name": "pl-mistrzowie-polski-siatkowka-mezczyzn_PL.csv",
+          "size": 6691
+        },
+        "xlsx": {
+          "name": "pl-mistrzowie-polski-siatkowka-mezczyzn_PL.xlsx",
+          "size": 9762
         }
       }
     },
