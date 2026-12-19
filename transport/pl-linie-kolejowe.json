@@ -1,0 +1,6768 @@
+{
+  "id": "pl-linie-kolejowe",
+  "name": "Lista linii kolejowych w Polsce",
+  "title": "Lista linii kolejowych w Polsce",
+  "description": "Lista linii kolejowych w Polsce z numerem, nazwą (relacją), zarządcą, rozstawem szyn, kategorią oraz informacją, czy linia jest czynna, czy rozebrana/nieczynna.",
+  "category": "transport",
+  "source": "https://pl.wikipedia.org/wiki/Lista_linii_kolejowych_w_Polsce",
+  "source_url": "https://pl.wikipedia.org/wiki/Lista_linii_kolejowych_w_Polsce",
+  "updated": "2026-12",
+  "record_count": 839,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "operator",
+      "label": "Operator",
+      "type": "string"
+    },
+    {
+      "key": "gauge",
+      "label": "Gauge",
+      "type": "string"
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "number"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "name": "Warszawa Zachodnia – Katowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "2",
+      "name": "Warszawa Zachodnia – Terespol",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "3",
+      "name": "Warszawa Zachodnia – Kunowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "4",
+      "name": "Grodzisk Mazowiecki – Zawiercie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "6",
+      "name": "Zielonka – Kuźnica Białostocka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "7",
+      "name": "Warszawa Wschodnia Osobowa – Dorohusk",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "8",
+      "name": "Warszawa Zachodnia – Kraków Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "9",
+      "name": "Warszawa Wschodnia Osobowa – Gdańsk Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "10",
+      "name": "Legionowo – Tłuszcz",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "11",
+      "name": "Skierniewice – Łowicz Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "12",
+      "name": "Skierniewice – Łuków",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "13",
+      "name": "Krusze – Pilawa",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "14",
+      "name": "Łódź Kaliska – Tuplice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "15",
+      "name": "Bednary – Łódź Kaliska",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "16",
+      "name": "Łódź Widzew – Kutno",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "17",
+      "name": "Łódź Fabryczna – Koluszki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "18",
+      "name": "Kutno – Piła Główna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "19",
+      "name": "Warszawa Główna Towarowa – Józefinów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "20",
+      "name": "Warszawa Główna Towarowa – Warszawa Praga",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "21",
+      "name": "Warszawa Wileńska – Wołomin Słoneczna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "22",
+      "name": "Tomaszów Mazowiecki – Radom Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "23",
+      "name": "Warszawa Główna – Warszawa Zachodnia T2/1G, 12/2G",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "24",
+      "name": "Piotrków Trybunalski – Zarzecze",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "25",
+      "name": "Łódź Kaliska – Dębica",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "26",
+      "name": "Łuków – Radom Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "27",
+      "name": "Nasielsk – Toruń Wschodni",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "28",
+      "name": "Wieliszew – Zegrze Południowe",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "29",
+      "name": "Tłuszcz – Ostrołęka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "30",
+      "name": "Łuków – Lublin Północny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "31",
+      "name": "Siedlce – Siemianówka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "32",
+      "name": "Czeremcha – Białystok",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "33",
+      "name": "Kutno – Brodnica",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "34",
+      "name": "Ostrołęka – Małkinia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "35",
+      "name": "Ostrołęka – Szczytno",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "36",
+      "name": "Ostrołęka – Łapy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "37",
+      "name": "Białystok – Zubki Białostockie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "38",
+      "name": "Białystok – Głomno",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "39",
+      "name": "Olecko – Suwałki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "40",
+      "name": "Sokółka – Suwałki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "41",
+      "name": "Ełk – Gołdap",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2/3",
+      "status": "czynna"
+    },
+    {
+      "number": "42",
+      "name": "Warszawa Główna – Warszawa Szczęśliwice T610/202/3,2/68",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "43",
+      "name": "Czeremcha – Brześć",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "44",
+      "name": "Mikołajów – Regny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "45",
+      "name": "Warszawa Wschodnia Osobowa – Warszawa Grochów T1G,2G",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "46",
+      "name": "Warszawa Zachodnia – Warszawa Czyste T201,2S",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "47",
+      "name": "Warszawa Śródmieście WKD – Grodzisk Mazowiecki Radońska – Grodzisk Mazowiecki EKD",
+      "operator": "WKD",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "48",
+      "name": "Podkowa Leśna Główna – Milanówek Grudów",
+      "operator": "WKD",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "49",
+      "name": "Śniadowo – Łomża",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "51",
+      "name": "Suwałki – Trakiszki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "52",
+      "name": "Lewki – Nieznany Bór Nieznany Bór – Białowieża Towarowa",
+      "operator": "PKP PLK Powiat hajnowski",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "53",
+      "name": "Tomaszów Mazowiecki – Spała",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "55",
+      "name": "Sokołów Podlaski – Siedlce",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "57",
+      "name": "Kuźnica Białostocka – Geniusze",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "59",
+      "name": "Granica państwa (Svislac) – Zabłotczyzna Zabłotczyzna – Chryzanów",
+      "operator": "PKP PLK Andrex-Logistics Andrzej Konończuk",
+      "gauge": "1520 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "60",
+      "name": "Kobylany – Terespol",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "61",
+      "name": "Kielce Główne – Fosowskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0/1",
+      "status": "czynna"
+    },
+    {
+      "number": "62",
+      "name": "Tunel – Sosnowiec Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1/3",
+      "status": "czynna"
+    },
+    {
+      "number": "63",
+      "name": "Dorohusk – Zawadówka Naftobaza",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "64",
+      "name": "Kozłów – Koniecpol",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "65",
+      "name": "Granica państwa (Hrubieszów) – Sławków LHS",
+      "operator": "PKP LHS",
+      "gauge": "1520 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "66",
+      "name": "Zwierzyniec Towarowy – Stalowa Wola Południe",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "67",
+      "name": "Lublin Główny – Świdnik",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "68",
+      "name": "Lublin Główny – Przeworsk",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "69",
+      "name": "Rejowiec – Hrebenne",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "70",
+      "name": "Włoszczowice – Chmielów k. Tarnobrzega",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "71",
+      "name": "Ocice – Rzeszów Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "72",
+      "name": "Zawada – Hrubieszów Miasto",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "73",
+      "name": "Sitkówka Nowiny – Busko-Zdrój",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "74",
+      "name": "Sobów – Stalowa Wola Rozwadów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "75",
+      "name": "Rytwiany – Połaniec",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "76",
+      "name": "Bąkowiec – Kozienice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "77",
+      "name": "Janików – Świerże Górne",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "78",
+      "name": "Sandomierz – Grębów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "79",
+      "name": "Padew – Wola Baranowska",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "80",
+      "name": "Furmany – Olendry",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "81",
+      "name": "Chełm – Włodawa",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "82",
+      "name": "Bąkowiec – Puławy Azoty",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "83",
+      "name": "Zawada – Zamość Bortatycze – Jarosławiec",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "84",
+      "name": "Grębów – Olendry",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "90",
+      "name": "Zebrzydowice – Cieszyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "91",
+      "name": "Kraków Główny – Medyka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "92",
+      "name": "Przemyśl – Medyka",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "93",
+      "name": "Trzebinia – Zebrzydowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "94",
+      "name": "Kraków Płaszów – Oświęcim",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "95",
+      "name": "Kraków Mydlniki – Podłęże",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "96",
+      "name": "Tarnów – Leluchów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "97",
+      "name": "Skawina – Żywiec",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "98",
+      "name": "Sucha Beskidzka – Chabówka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "99",
+      "name": "Chabówka – Zakopane",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "100",
+      "name": "Kraków Mydlniki – Kraków Bieżanów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "101",
+      "name": "Munina – Hrebenne",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "102",
+      "name": "Przemyśl Główny – Malhowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "103",
+      "name": "Trzebinia – Wadowice – Skawce",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "104",
+      "name": "Chabówka – Nowy Sącz",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "105",
+      "name": "Muszyna – Krynica-Zdrój",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "106",
+      "name": "Rzeszów Główny – Jasło",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "107",
+      "name": "Nowy Zagórz – Łupków",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "108",
+      "name": "Stróże – Krościenko",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "109",
+      "name": "Kraków Bieżanów – Wieliczka Rynek-Kopalnia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "110",
+      "name": "Gorlice Zagórzany – Gorlice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "114",
+      "name": "Trzebinia – Trzebinia Siersza Wodna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "115",
+      "name": "Tarnów – Szczucin",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "116",
+      "name": "Granica państwa (Werchrata) – Kaplisze",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "117",
+      "name": "Kalwaria Zebrzydowska Lanckorona – Bielsko-Biała Główna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "118",
+      "name": "Kraków Główny – Kraków Lotnisko",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "119",
+      "name": "Żurawica – Małkowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "120",
+      "name": "Hurko – Krówniki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "121",
+      "name": "Medyka – Chałupki Medyckie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "123",
+      "name": "Hurko – Krówniki",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "124",
+      "name": "Medyka – Chałupki Medyckie",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "125",
+      "name": "Żurawica – Małkowice",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "126",
+      "name": "Jaworzno Szczakowa – Chrzanów – Płaza – Bolęcin",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "127",
+      "name": "Radzionków – Tarnowskie Góry TGB T3",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "128",
+      "name": "Radzionków – Nakło Śląskie T4",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "129",
+      "name": "Tarnowskie Góry TGB – Kalety T3",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "130",
+      "name": "Tarnowskie Góry TGD – Kalety T4",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "131",
+      "name": "Chorzów Batory – Tczew",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "132",
+      "name": "Bytom – Wrocław Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0/2",
+      "status": "czynna"
+    },
+    {
+      "number": "133",
+      "name": "Dąbrowa Górnicza Ząbkowice – Kraków Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "134",
+      "name": "Jaworzno Szczakowa – Mysłowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "135",
+      "name": "Gliwice Łabędy – Pyskowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "136",
+      "name": "Kędzierzyn-Koźle – Opole Groszowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "137",
+      "name": "Katowice – Legnica",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0/1",
+      "status": "czynna"
+    },
+    {
+      "number": "138",
+      "name": "Oświęcim – Katowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "139",
+      "name": "Katowice – Zwardoń",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0/1",
+      "status": "czynna"
+    },
+    {
+      "number": "140",
+      "name": "Katowice Ligota – Nędza",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0/1",
+      "status": "czynna"
+    },
+    {
+      "number": "141",
+      "name": "Katowice Ligota – Gliwice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "142",
+      "name": "Katowice Ligota – Tychy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "143",
+      "name": "Kalety – Wrocław Mikołajów WP2",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "144",
+      "name": "Tarnowskie Góry – Opole Główne",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "145",
+      "name": "Chorzów Stary – Radzionków",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "146",
+      "name": "Wyczerpy – Chorzew Siemkowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "147",
+      "name": "Zabrze Biskupice – Gliwice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "148",
+      "name": "Pszczyna – Rybnik",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "149",
+      "name": "Zabrze Makoszowy – Leszczyny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "150",
+      "name": "Most Wisła – Chybie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0/1",
+      "status": "czynna"
+    },
+    {
+      "number": "151",
+      "name": "Kędzierzyn-Koźle – Chałupki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "152",
+      "name": "Pyskowice – Paczyna – Lubliniec",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "153",
+      "name": "Toszek Północ – Rudziniec Gliwicki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "154",
+      "name": "Łazy – Dąbrowa Górnicza Towarowa",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "155",
+      "name": "podg Kucelinka – Poraj",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "156",
+      "name": "Bukowno – Jaworzno Szczakowa",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "157",
+      "name": "Pawłowice Śląskie – Skoczów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "158",
+      "name": "Rybnik Towarowy – Chałupki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "159",
+      "name": "Orzesze – Żory – Pawłowice Śląskie – Wodzisław Śląski",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "160",
+      "name": "Zawiercie ZW – Dąbrowa Górnicza Ząbkowice ZA T3",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "161",
+      "name": "Katowice Szopienice Północne – Chorzów Stary",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "162",
+      "name": "Dąbrowa Górnicza Strzemieszyce – Dąbrowa Górnicza Huta Katowice – Dąbrowa Górnicza",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "163",
+      "name": "Sosnowiec Kazimierz – Sosnowiec Maczki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "164",
+      "name": "Chorzów Batory – Ruda Kochłowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "165",
+      "name": "Bytom Bobrek – Bytom Karb",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "166",
+      "name": "Ruda Wschodnia – Gliwice Sośnica",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "167",
+      "name": "Szobiszowice – Gliwice Port",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "168",
+      "name": "Gliwice – Gliwice Łabędy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "169",
+      "name": "Tychy – Orzesze Jaśkowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "171",
+      "name": "Dąbrowa Górnicza Towarowa – Panewnik",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "172",
+      "name": "Gierałtowice – Chudów – Orzesze",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "173",
+      "name": "Rybnik – Sumina",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "174",
+      "name": "Kędzierzyn-Koźle KKD – Kędzierzyn Koźle Port",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "175",
+      "name": "Kłodnica ( p.odg. ) – Strzelce Opolskie – Kluczbork",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "176",
+      "name": "Racibórz Markowice – Olza",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "177",
+      "name": "Racibórz – Głubczyce",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "178",
+      "name": "Zabrze Mikulczyce – Tworóg",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "179",
+      "name": "Tychy – Mysłowice Kosztowy MKSB1",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "180",
+      "name": "Dorota – Mysłowice Brzezinka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "181",
+      "name": "Herby Nowe – Oleśnica",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "182",
+      "name": "Tarnowskie Góry – Zawiercie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "183",
+      "name": "Dąbrowa Górnicza Ząbkowice – Będzin Grodziec – Brzeziny Śląskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "186",
+      "name": "Zawiercie – Dąbrowa Górnicza Ząbkowice T4",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "187",
+      "name": "Ruda Kochłowice – Ruda Czarny Las – Ruda Orzegów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "188",
+      "name": "Bytom Bobrek – Zabrze Biskupice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "189",
+      "name": "Ruda Chebzie – Zabrze Biskupice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "190",
+      "name": "Bielsko-Biała Główna – Cieszyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "191",
+      "name": "Goleszów – Wisła Głębce",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "192",
+      "name": "Syrynia – Pszów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "194",
+      "name": "Pietrowice Wielkie – Kietrz",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "195",
+      "name": "Kędzierzyn-Koźle Zachodnie – Polska Cerekiew – Baborów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "199",
+      "name": "Rudziniec Gliwicki – Kędzierzyn-Koźle KKA",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "200",
+      "name": "Gliwice – Gliwice Sośnica KWK Sośnica Makoszowy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "201",
+      "name": "Nowa Wieś Wielka – Gdynia Port",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "202",
+      "name": "Gdańsk Główny – Stargard",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0/1",
+      "status": "czynna"
+    },
+    {
+      "number": "203",
+      "name": "Tczew – Kostrzyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "204",
+      "name": "Malbork – Braniewo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "205",
+      "name": "Wielewo – Anielin Gradowo",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "206",
+      "name": "Inowrocław Rąbinek – Żnin – Drawski Młyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "207",
+      "name": "Toruń Wschodni – Malbork",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "208",
+      "name": "Działdowo – Chojnice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "209",
+      "name": "Brodnica – Kowalewo Pomorskie – Bydgoszcz Wschód",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "210",
+      "name": "Chojnice – Runowo Pomorskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "211",
+      "name": "Chojnice – Kościerzyna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "212",
+      "name": "Lipusz – Bytów – Korzybie",
+      "operator": "SKPL i PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "213",
+      "name": "Reda – Hel",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "214",
+      "name": "Somonino – Kartuzy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "215",
+      "name": "Laskowice Pomorskie – Bąk",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "216",
+      "name": "Działdowo – Olsztyn Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "217",
+      "name": "Bogaczewo – Wielkie Wieżno – Braniewo",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "218",
+      "name": "Myślice – Prabuty – Kwidzyn – Szlachta",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "219",
+      "name": "Olsztyn Główny – Ełk",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "220",
+      "name": "Olsztyn Główny – Bogaczewo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "221",
+      "name": "Olsztyn Gutkowo – Braniewo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "223",
+      "name": "Czerwonka – Ełk",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "225",
+      "name": "Nidzica – Wielbark",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "226",
+      "name": "Pruszcz Gdański – Gdańsk Port Północny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "227",
+      "name": "Gdańsk Główny – Gdańsk Zaspa Towarowa",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "228",
+      "name": "Rumia – Gdynia Port Oksywie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "229",
+      "name": "Pruszcz Gdański – Łeba",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "230",
+      "name": "Wejherowo – Garczegorze",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "231",
+      "name": "Inowrocław Rąbinek – Kruszwica – Mogilno",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "234",
+      "name": "Gdańsk Kokoszki – Stara Piła",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "235",
+      "name": "Gdańsk Kokoszki – Matarnia – Gdańsk Osowa",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "236",
+      "name": "Rogoźno Wielkopolskie – Bzowo Goraj",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "237",
+      "name": "Lębork – Maszewo Lęborskie – Bytów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "238",
+      "name": "Opalenie Tczewskie – Smętowo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "240",
+      "name": "Świecie nad Wisłą – Terespol Pomorski – Złotów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "241",
+      "name": "Tuchola – Koronowo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "243",
+      "name": "Skórcz – Jabłowo – Starogard Gdański",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "244",
+      "name": "Morzeszczyn – Gniew",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "245",
+      "name": "Aleksandrów Kujawski – Ciechocinek",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "246",
+      "name": "Toruń Wschodni – Olek – Chełmno",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "248",
+      "name": "Gdańsk Wrzeszcz – Gdańsk Osowa",
+      "operator": "PKP PLK i PKM",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "249",
+      "name": "Gdańsk Główny – Gdańsk Brzeźno – Gdańsk Nowy Port",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "250",
+      "name": "Gdańsk Główny – Rumia",
+      "operator": "PKP SKM i PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "252",
+      "name": "Zajączkowo Lubawskie – Lubawa",
+      "operator": "gmina Lubawa",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "253",
+      "name": "Gdańsk Rębiechowo – Rębiechowo",
+      "operator": "PKM",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "254",
+      "name": "Tropy – Braniewo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "256",
+      "name": "Szymankowo – Nowy Dwór Gdański",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "259",
+      "name": "Kętrzyn – Karolewo BSZ – Węgorzewo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "260",
+      "name": "Zajączkowo Tczewskie – Pruszcz Gdański",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "265",
+      "name": "Zajączkowo Tczewskie – Pszczółki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "271",
+      "name": "Wrocław Główny – Poznań Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "272",
+      "name": "Kluczbork – Poznań Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0/1",
+      "status": "czynna"
+    },
+    {
+      "number": "273",
+      "name": "Wrocław Główny – Szczecin Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "274",
+      "name": "Wrocław Świebodzki – Zgorzelec",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "275",
+      "name": "Wrocław Muchobór – Gubinek",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "276",
+      "name": "Wrocław Główny – Międzylesie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "277",
+      "name": "Opole Groszowice – Wrocław Brochów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "278",
+      "name": "Węgliniec – Zgorzelec",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "279",
+      "name": "Lubań Śląski – Węgliniec",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "280",
+      "name": "Opole Groszowice – Opole Główne",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "281",
+      "name": "Oleśnica – Chojnice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "282",
+      "name": "Miłkowice – Żary – Jasień",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0/1",
+      "status": "czynna"
+    },
+    {
+      "number": "283",
+      "name": "Jelenia Góra – Ławszowa – Żagań",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "284",
+      "name": "Legnica – Jerzmanice-Zdrój – Zawidów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "285",
+      "name": "Wrocław Główny – Świdnica Przedmieście – Jedlina-Zdrój",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "286",
+      "name": "Kłodzko Główne – Wałbrzych Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "287",
+      "name": "Opole Zachodnie – Nysa",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "288",
+      "name": "Nysa – Brzeg",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "289",
+      "name": "Legnica – Rudna Gwizdanów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "290",
+      "name": "Mikułowa – Granica państwa (Krzewina Zgorzelecka) – Bogatynia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "291",
+      "name": "Wałbrzych Szczawienko – Boguszów Gorce Wschód – Mieroszów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "292",
+      "name": "Jelcz Miłoszyce – Wrocław Osobowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "293",
+      "name": "Jełowa – Kluczbork",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "294",
+      "name": "Głubczyce – Racławice Śląskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "295",
+      "name": "Węgliniec – Bielawa Dolna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "296",
+      "name": "Wielkie Piekary – Miłkowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "297",
+      "name": "Nowy Świętów – Głuchołazy Zdrój",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "298",
+      "name": "Kamienna Góra – Sędzisław",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "299",
+      "name": "Kamienna Góra – Lubawka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "300",
+      "name": "Opole Główne – Opole Wschodnie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "301",
+      "name": "Opole Główne – Namysłów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "302",
+      "name": "Malczyce – Bolków – Marciszów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "303",
+      "name": "Rokitki – Chocianów – Kożuchów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "304",
+      "name": "Brzeg – Łagiewniki Dzierżoniowskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "306",
+      "name": "Gogolin – Krapkowice – Prudnik",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "307",
+      "name": "Namysłów – Kępno",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "308",
+      "name": "Kamienna Góra – Ogorzelec – Jelenia Góra",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "309",
+      "name": "Kłodzko Nowe – Kudowa-Zdrój",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "311",
+      "name": "Jelenia Góra – Szklarska Poręba Górna – Granica państwa (Jakuszyce)",
+      "operator": "PKP PLK i DSDiK we Wrocławiu",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "312",
+      "name": "Marciszów – Krzeniów – Jerzmanice-Zdrój",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "317",
+      "name": "Syców – Bukowa Śląska",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "322",
+      "name": "Kłodzko Nowe – Stronie Śląskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "324",
+      "name": "Krzewina Zgorzelecka – Ręczyn – Granica państwa (Hagenwerder)",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "325",
+      "name": "Baborów – Pilszcz",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "326",
+      "name": "Wrocław Psie Pole – Wrocław Zakrzów – Trzebnica",
+      "operator": "PKP PLK i DSDiK we Wrocławiu",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "327",
+      "name": "Nowa Ruda Słupiec – Ścinawka Średnia – Radków",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "329",
+      "name": "Szydłów – Gracze – Lipowa Śląska",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "333",
+      "name": "Głuchołazy – Granica państwa → Krnov CZ",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "336",
+      "name": "Mirsk – Świeradów Zdrój – Świeradów Nadleśnictwo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "337",
+      "name": "Lubań Śląski – Leśna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "340",
+      "name": "Mysłakowice – Karpacz",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "342",
+      "name": "Jerzmanice-Zdrój – Wilków Złotoryjski – Leszczyna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "343",
+      "name": "Głuchołazy – Granica państwa → Mikulovice CZ",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "344",
+      "name": "Wilka – Zawidów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "345",
+      "name": "Kamienna Góra – Pisarzowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "346",
+      "name": "Granica państwa (Liberec) – Granica państwa (Zittau)",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "348",
+      "name": "Trzciniec Zgorzelecki – Granica państwa (Zittau)",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "349",
+      "name": "Święta Katarzyna – Wrocław Kuźniki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "351",
+      "name": "Poznań Główny – Szczecin Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "352",
+      "name": "Swarzędz – Poznań Starołęka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "353",
+      "name": "Poznań Wschód – Żeleznodorożnyj",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "354",
+      "name": "Poznań Główny POD – Piła Główna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "355",
+      "name": "Ostrów Wielkopolski – Grabowno Wielkie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "356",
+      "name": "Poznań Wschód – Bydgoszcz Główna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "357",
+      "name": "Sulechów – Luboń k. Poznania",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "358",
+      "name": "Zbąszynek – Gubin",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "359",
+      "name": "Leszno – Zbąszyń",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "360",
+      "name": "Jarocin – Kąkolewo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "362",
+      "name": "Kobylin – Rawicz – Legnica Północna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "363",
+      "name": "Rokietnica – Międzychód – Skwierzyna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "364",
+      "name": "Wierzbno – Rzepin",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "366",
+      "name": "Miejska Górka – Kurzagóra – Kościan",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "367",
+      "name": "Zbąszynek – Gorzów Wielkopolski",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "368",
+      "name": "Szamotuły – Międzychód",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "369",
+      "name": "Mieszków – Śrem – Czempiń",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "370",
+      "name": "Zielona Góra – Żary",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "371",
+      "name": "Wolsztyn – Żagań",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1/3",
+      "status": "czynna"
+    },
+    {
+      "number": "372",
+      "name": "Bojanowo – Góra Śląska – Odrzycko",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "373",
+      "name": "Międzychód – Zbąszyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "374",
+      "name": "Bzowo Goraj – Mirosław Ujski – Piła Główna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "375",
+      "name": "Międzyrzecz – Toporów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "377",
+      "name": "Gniezno Winiary – Stawiany – Sława Wielkopolska",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "379",
+      "name": "Konotop – Cigacice – Sulechów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "380",
+      "name": "Jankowa Żagańska – Sanice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "382",
+      "name": "Pątnów Legnicki – Legnica LG5",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "389",
+      "name": "Żagań – Jankowa Żagańska",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "390",
+      "name": "Bzowo Goraj – Czarnków",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "393",
+      "name": "Cigacice – Cigacice Port",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "394",
+      "name": "Poznań Krzesiny – Kobylnica",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "395",
+      "name": "Zieliniec – Kiekrz",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "401",
+      "name": "Szczecin Dąbie SDB – Świnoujście Port",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "402",
+      "name": "Koszalin – Goleniów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "403",
+      "name": "Piła Północ – Ulikowo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "404",
+      "name": "Szczecinek – Kołobrzeg",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "405",
+      "name": "Piła Główna – Ustka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1/2",
+      "status": "czynna"
+    },
+    {
+      "number": "406",
+      "name": "Szczecin Główny – Trzebież Szczeciński",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "407",
+      "name": "Wysoka Kamieńska – Kamień Pomorski – Trzebiatów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "408",
+      "name": "Szczecin Główny – Stobno Szczecińskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "409",
+      "name": "Szczecin Gumieńce – Granica państwa (Tantow)",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "410",
+      "name": "Grzmiąca – Grotniki Drawskie – Choszczno – Kostrzyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "411",
+      "name": "Stargard – Pyrzyce – Siekierki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "413",
+      "name": "Człuchów – Przechlewo – Słosinko",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "415",
+      "name": "Gorzów Wielkopolski – Gorzów Wielkopolski Wieprzyce – Myślibórz",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "417",
+      "name": "Sobieradz – Granica PLK – Szczecin Dąbie – Szczecin Lotnisko",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "418",
+      "name": "Sławno – Darłowo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "421",
+      "name": "Połczyn Zdrój – Smardzko – Świdwin",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "422",
+      "name": "Pyrzyce – Głazów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "426",
+      "name": "Strzelce Krajeńskie Wschód – Strzelce Krajeńskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "427",
+      "name": "Mścice – Mielno Koszalińskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "428",
+      "name": "Szczecin Dąbie SDB – Szczecin Podjuchy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "429",
+      "name": "Stobno Szczecińskie – Dołuje – Nowe Warpno",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "430",
+      "name": "Barnówko – Kostrzyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "431",
+      "name": "Police – Police Chemia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "432",
+      "name": "Szczecin Wstowo – Szczecin Turzyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "433",
+      "name": "Szczecin Główny SG – Szczecin Gumieńce",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "434",
+      "name": "podg Mosty – Port Lotniczy Szczecin Goleniów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "435",
+      "name": "podg Mosty R1 – podg Mosty R2",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "436",
+      "name": "Czerwieńsk Południe – Czerwieńsk Wschód",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "440",
+      "name": "Warszawa Służewiec – Warszawa Lotnisko Chopina",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "445",
+      "name": "Warszawa Zachodnia – Warszawa Aleje Jerozolimskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "446",
+      "name": "Terespol – Granica państwa (Brest)",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "447",
+      "name": "Warszawa Zachodnia – Grodzisk Mazowiecki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "448",
+      "name": "Warszawa Zachodnia – Warszawa Rembertów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "449",
+      "name": "Warszawa Rembertów – Zielonka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "451",
+      "name": "Białowieża Towarowa – Białowieża Pałac",
+      "operator": "Powiat hajnowski",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "452",
+      "name": "Warszawa Wschodnia Osobowa – Warszawa Grochów T4G",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "453",
+      "name": "Terespol – Granica państwa (Briest) T3",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "456",
+      "name": "Warszawa Praga WPC – Legionowo T3",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "457",
+      "name": "Warszawa Włochy – Warszawa Włochy T3Ł",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "458",
+      "name": "Łódź Fabryczna – Łódź Widzew",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "501",
+      "name": "Warszawa Jagiellonka – Warszawa Targówek",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "502",
+      "name": "Warszawa Michałów – Warszawa Wschodnia Towarowa",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "503",
+      "name": "Warszawa Wileńska Marki – Warszawa Wschodnia Towarowa",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "504",
+      "name": "Warszawa Praga R22 – Warszawa Praga R25",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "505",
+      "name": "Warszawa Praga R28 – Warszawa Praga R30",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "506",
+      "name": "Warszawa Antoninów – Warszawa Gocławek",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "507",
+      "name": "Warszawa Główna Towarowa – Warszawa Gołąbki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "509",
+      "name": "Warszawa Główna Towarowa – Warszawa Gdańska",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "510",
+      "name": "Warszawa Główna Towarowa – Warszawa Aleje Jerozolimskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "511",
+      "name": "Chotomów – Legionowo Piaski",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "512",
+      "name": "Pruszków – Komorów",
+      "operator": "WKD",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "513",
+      "name": "Jasienica – Tłuszcz",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "515",
+      "name": "Białystok – Białystok Starosielce",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "516",
+      "name": "Turczyn – Białystok Starosielce",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "517",
+      "name": "Papiernia – Las Suwalski",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "520",
+      "name": "Doły – Ujrzanów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "521",
+      "name": "Mińsk Mazowiecki R4 – Mińsk Mazowiecki R101",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "522",
+      "name": "Mińsk Mazowiecki R102 – Mińsk Mazowiecki R45",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "523",
+      "name": "Trzaskoniec – Poważe",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "524",
+      "name": "Jaźwiny – Żołnierka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "525",
+      "name": "Czachówek Południowy – Czachówek Wschodni",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "526",
+      "name": "Czachówek Zachodni – Czachówek Południowy CZP11",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "527",
+      "name": "Czachówek Południowy CZP11 – Czachówek Wschodni",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "528",
+      "name": "Czachówek Zachodni – Czachówek Południowy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "529",
+      "name": "Miedniewice – Skierniewice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "530",
+      "name": "Skierniewice Park – Skierniewka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "531",
+      "name": "Łowicz Główny ŁG1 – Łowicz Przedmieście",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "532",
+      "name": "Łowicz Główny – Łowicz Przedmieście",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "533",
+      "name": "Arkadia – Placencja",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "534",
+      "name": "Koluszki – Mikołajów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "535",
+      "name": "Zieleń – Koluszki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "536",
+      "name": "Słotwiny – Bęzelin",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "537",
+      "name": "Żakowice Południowe – Słotwiny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "538",
+      "name": "Pękowice – Bęzelin",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "539",
+      "name": "Łódź Kaliska Towarowa – Retkinia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "540",
+      "name": "Łódź Chojny – Łódź Widzew",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "541",
+      "name": "Łódź Widzew – Łódź Olechów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "542",
+      "name": "Borszewice – Zduńska Wola Karsznice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "543",
+      "name": "Gajewniki – Dionizów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "544",
+      "name": "Zamków – Borysławice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "545",
+      "name": "Warszawa Michałów – Warszawa Grochów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "546",
+      "name": "Warszawa Wschodnia Towarowa – Warszawa Rembertów T6M",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "547",
+      "name": "Warszawa Podskarbińska – Warszawa Antoninów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "548",
+      "name": "Warszawa Gdańska R7 – Warszawa Gdańska R11",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "549",
+      "name": "Warszawa Gdańska R4 – Warszawa Gdańska R8",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "561",
+      "name": "Zadębie – Adampol",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "562",
+      "name": "Adampol – Lublin Tatary LTB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "565",
+      "name": "Charzewice – Stalowa Wola Rozwadów Towarowy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "566",
+      "name": "Skarżysko-Kamienna SKA – Skarżysko Kamienna SKE",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "567",
+      "name": "Piaski – Kielce Herbskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "568",
+      "name": "Sitkówka Nowiny – Szczukowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "569",
+      "name": "Radkowice – Brzeziny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "570",
+      "name": "Psary – Starzyny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "571",
+      "name": "Czarnca – Knapówka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "572",
+      "name": "Włoszczowa Północ – Żelisławice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "573",
+      "name": "Idzikowice – Radzice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "574",
+      "name": "Zapowiedź – Idzikowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "575",
+      "name": "Szeligi – Marków",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "576",
+      "name": "Wolanów – Rożki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "577",
+      "name": "Garbatka Letnisko – Sieciechów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "578",
+      "name": "Garbatka Letnisko – Wysokie Koło",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "579",
+      "name": "Stawy – Dęblin DB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "580",
+      "name": "Wieprz – Wisła",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "581",
+      "name": "Świdnik – Świdnik Port Lotniczy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "601",
+      "name": "Kraków Przedmieście – Kraków Towarowy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "602",
+      "name": "Kraków Przedmieście – Kraków Olsza",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "603",
+      "name": "Kraków Prokocim Towarowy PRD – Kraków Bonarka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "604",
+      "name": "Kraków Płaszów – Kraków Prokocim Towarowy PRA",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "605",
+      "name": "Kraków Płaszów – Kraków Prokocim Towarowy PRB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "606",
+      "name": "Kraków Prokocim Towarowy PRB – Kraków Bieżanów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "607",
+      "name": "Raciborowice – Dłubnia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "608",
+      "name": "Podłęże R 201 – Podłęże R 101",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "609",
+      "name": "Tarnów Filia – Tarnów Wschód",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "611",
+      "name": "Rzeszów Zachodni – Rzeszów Staroniwa",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "612",
+      "name": "Przeworsk – Przeworsk Gorliczyna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "613",
+      "name": "Żurawica ŻRC – Hurko",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "614",
+      "name": "Żurawica ŻRB – Hurko",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "615",
+      "name": "Przemyśl Główny – Przemyśl Bakończyce",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "617",
+      "name": "Zagórz R46 – Zagórz R101",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "618",
+      "name": "Jasło Towarowa – Sobniów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "619",
+      "name": "Stróże SR4 – Stróże SR3",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "621",
+      "name": "Kalwaria Zebrzydowska Północ – Kalwaria Zebrzydowska Zachód",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "624",
+      "name": "Kraków Zabłocie – Kraków Bonarka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "625",
+      "name": "Sucha Beskidzka Północ – Sucha Beskidzka Południe",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "629",
+      "name": "Kraków Główny – Kraków Bieżanów",
+      "operator": "PKP PLK ( linia w budowie )",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "651",
+      "name": "Radoszowy – Gottwald",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "652",
+      "name": "Katowice Muchowiec KMB – Podg Staszic – Katowice Murcki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "653",
+      "name": "Katowice Muchowiec – Katowice Ochojec KOC",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "654",
+      "name": "Szabelnia – Katowice Szopienice Północne",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "655",
+      "name": "Mysłowice MWB – Katowice Muchowiec KMA",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "656",
+      "name": "Katowice – Brynów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "657",
+      "name": "Katowice Szopienice Północne – Katowice Muchowiec KMA",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "658",
+      "name": "Stawiska Sk1 R3 – Stawiska Sk1 R2",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "660",
+      "name": "Sosnowiec Południowy – Sosnowiec Główny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "661",
+      "name": "Okradzionów – Kozioł",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "663",
+      "name": "Sosnowiec Kazimierz SKZ2 – Sosnowiec Kazimierz SKZ1",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "666",
+      "name": "Sosnowiec Maczki SMA – Jaworzno Szczakowa JSC",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "667",
+      "name": "Sosnowiec Maczki – Długoszyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "668",
+      "name": "Jaworzno Szczakowa JSB – Długoszyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "669",
+      "name": "Jaworzno Szczakowa JSE – Pieczyska T4P",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "670",
+      "name": "Borowa Górka – Jaworzno Szczakowa T4B",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "671",
+      "name": "Maciejów Północny – Gliwice GLA – Gliwice T3",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "672",
+      "name": "Maciejów Północny – Zabrze Makoszowy Kopalnia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "675",
+      "name": "Szobiszowice – Gliwice Port",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "676",
+      "name": "Gliwice Sośnica R1 – Gliwice Sośnica GSB – KWK Sośnica",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "677",
+      "name": "Zabrze Makoszowy Kopalnia – Mizerów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "678",
+      "name": "Borki – Katowice Dąbrówka Mała",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "679",
+      "name": "Chałupki – Granica państwa (Chałupki)",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "680",
+      "name": "Kędzierzyn-Koźle KKD – Kłodnica ( p.odg. )",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "681",
+      "name": "Nowa Wieś – Stare Koźle",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "682",
+      "name": "Nowa Wieś – Kędzierzyn-Koźle KKB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "684",
+      "name": "Borowiany – Krupski Młyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "685",
+      "name": "Droniowiczki – Jawornica",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "686",
+      "name": "Herby Nowe – Liswarta",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "687",
+      "name": "Kalina – Herby Stare",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "688",
+      "name": "Rybnik Towarowy RTA – Rybnik RBC",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "689",
+      "name": "Studzionka – Dębina",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "691",
+      "name": "Nędza Wieś – Turze",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "693",
+      "name": "Zabrzeg – Bronów R4",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "694",
+      "name": "Bronów – Bieniowiec",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "695",
+      "name": "Cieszyn R103 – Cieszyn R102",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "696",
+      "name": "Tychy Miasto – Tychy Lodowisko",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "698",
+      "name": "Mysłowice Kosztowy R103 – Mysłowice Kosztowy R205",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "699",
+      "name": "Oświęcim OwC Oświęcim OWC1",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "700",
+      "name": "Częstochowa – Częstochowa Stradom",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "701",
+      "name": "Częstochowa – Kucelinka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "702",
+      "name": "Częstochowa Towarowa – Częstochowa Stradom",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "703",
+      "name": "Kucelinka – Częstochowa Towarowa CTA",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "704",
+      "name": "Herby Stare – Herby Nowe",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "705",
+      "name": "Zawiercie R125 – Zawiercie R97",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "706",
+      "name": "Katowice Muchowiec KMB – Katowice Ochojec KOC1",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "707",
+      "name": "Katowice Muchowiec KMB – Staszic",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "709",
+      "name": "Kędzierzyn-Koźle – Stare Koźle",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "711",
+      "name": "Maciejów Północny – Gliwice T4",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "713",
+      "name": "Katowice – Chorzów Batory",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "714",
+      "name": "Jaworzno Szczakowa JSE – Pieczyska T3P",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "715",
+      "name": "Borowa Górka – Jaworzno Szczakowa T3B",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "716",
+      "name": "Piekary Śląskie Szarlej – Barbara",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "719",
+      "name": "Jęzor Centralny JCA – Sosnowiec Jęzor GT",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "720",
+      "name": "Sosnowiec Jęzor – Sosnowiec Jęzor GT",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "721",
+      "name": "Gdańsk Południowy – Motława Most",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "722",
+      "name": "Gdańsk Zaspa Towarowa ZP1 – Gdańsk Wiślany",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "723",
+      "name": "Gdynia Chylonia – Gdynia Port GPF",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "724",
+      "name": "Gdynia Port GPD – Gdynia Port GPO",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "725",
+      "name": "Gdynia Główna Osobowa R20 – Gdynia Port GPB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "726",
+      "name": "Tczew R52- Zajączkowo Tczewskie ZTB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "727",
+      "name": "Tczew – Malinowo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "728",
+      "name": "Tczew R60 – Zajączkowo Tczewskie ZTB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "729",
+      "name": "Górki – Zajączkowo Tczewskie",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "730",
+      "name": "Zajączkowo Tczewskie ZTD – Tczew Suchostrzygi",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "731",
+      "name": "Malinowo – Zajączkowo Tczewskie ZTB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "732",
+      "name": "Tczew Południe – Tczew Wisła",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "733",
+      "name": "Suchy Las – Wielbark Las",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "734",
+      "name": "Nieszawka – Toruń Towarowy TRB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "735",
+      "name": "Górki – Zajączkowo Tczewskie ZTA",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "736",
+      "name": "Grębocin – Katarzynka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "737",
+      "name": "Ponętów – Barłogi",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "739",
+      "name": "Zduńska Wola Karsznice – Zduńska Wola",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "740",
+      "name": "Ponętów – Zamków",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "741",
+      "name": "Mimowola – Jaksice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "742",
+      "name": "Inowrocław – Inowrocław Rąbinek",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "743",
+      "name": "Lipowa Tucholska – Szlachta",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "745",
+      "name": "Bydgoszcz Główna – Czyżkówko",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "747",
+      "name": "Szymany – Szymany Lotnisko",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "750",
+      "name": "Wrocław Brochów WBB – Wrocław Stadion",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "751",
+      "name": "Wrocław Gądów – Wrocław Zachodni",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "752",
+      "name": "Wrocław Gądów – Wrocław Popowice WP3",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "753",
+      "name": "Wrocław Grabiszyn – Wrocław Gądów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "754",
+      "name": "Wrocław Popowice WP1 – Wrocław Popowice WP",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "755",
+      "name": "Wrocław Popowice WP – Wrocław Popowice WP3",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "756",
+      "name": "Wrocław Stadion – Wrocław Popowice WP2",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "757",
+      "name": "Wrocław Świebodzki – Wrocław Muchobór",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "758",
+      "name": "Wrocław Stadion – Wrocław Muchobór",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "759",
+      "name": "Wrocław Gądów – Wrocław Nowy Dwór",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "760",
+      "name": "Wrocław Świebodzki – Wrocław Gądów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "761",
+      "name": "Wrocław Grabiszyn – Wrocław Świebodzki WSB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "763",
+      "name": "Wrocław Brochów WBB – Wrocław Główny WGA",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "764",
+      "name": "Siechnice – Wrocław Brochów WBBD",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "765",
+      "name": "Wrocław Brochów WBB – Lamowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "766",
+      "name": "Łukanów – Dąbrowa Oleśnicka",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "771",
+      "name": "Świdnica Przedmieście – Świdnica Miasto",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "772",
+      "name": "Strzegom Międzyrzecze – Strzegom Miasto",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "773",
+      "name": "Boguszów Gorce – Boguszów Gorce Towarowy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "774",
+      "name": "Marciszów Górny – Krużyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "775",
+      "name": "Jezierzany – Miłkowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "776",
+      "name": "Marciszów – Wojcieszów Górny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "778",
+      "name": "Krysin – Zgorzelec Miasto",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "779",
+      "name": "Studniska – Las",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "780",
+      "name": "Wilka 2 – Wilka 1",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "786",
+      "name": "Granica państwa (Krzewina Zgorzelecka) – Bogatynia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "801",
+      "name": "Poznań Starołęka PSK – Poznań Górczyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "802",
+      "name": "Poznań Starołęka PSK – Luboń k. Poznania",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "803",
+      "name": "Poznań Piątkowo (posterunek ruchu) – Suchy Las",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "804",
+      "name": "Poznań Antoninek – Nowa Wieś Poznańska",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "805",
+      "name": "Swarzędz – Stary Młyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "806",
+      "name": "Poznań Franowo PFD – Nowa Wieś Poznańska",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "807",
+      "name": "Sokołowo Wrzesińskie – Września",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "808",
+      "name": "Września – Podstolice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "809",
+      "name": "Barłogi – Borysławice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "810",
+      "name": "Zduńska Wola – Dionizów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "811",
+      "name": "Stary Staw – Franklinów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "812",
+      "name": "Kępno R5 – Hanulin R39",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "813",
+      "name": "Kępno Kp1 – Hanulin R5",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "814",
+      "name": "Kępno R38 – Hanulin R2",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "815",
+      "name": "Durzyn – Krotoszyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "816",
+      "name": "Krotoszyn – Osusz",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "819",
+      "name": "Chlastawa – Kosieczyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "820",
+      "name": "Chlastawa – Dąbrówka Zbąska",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "821",
+      "name": "Jerzmanice Lubuskie – Rzepin RZB11",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "822",
+      "name": "Rzepin RZB – Drzeńsko",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "823",
+      "name": "Poznań Franowo PFD – Stary Młyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "824",
+      "name": "Pokrzywno – Poznań Franowo PFD",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "826",
+      "name": "Jarocin R10 – Jarocin R16 T111",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "827",
+      "name": "Kostrzyn R5 – Kostrzyn R208 T13/15A",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "828",
+      "name": "Kostrzyn R207 – Kostrzyn R572/T100",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "829",
+      "name": "Warszawa Praga R95 – Warszawa Praga R96",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "830",
+      "name": "Łódź Olechów – Łódź Olechów (ŁOA – ŁOB – ŁOC)",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "831",
+      "name": "Łódź Olechów ŁOC – Łódź Olechów ŁOA",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "832",
+      "name": "Łódź Olechów – Łódź Olechów (ŁOC – ŁOLAS – Elektrowozownia)",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "833",
+      "name": "Warszawa Praga R41- Warszawa Praga R92",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "834",
+      "name": "Warszawa Praga R33 – Warszawa Praga R97",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "835",
+      "name": "Warszawa Praga WPE42 – Warszawa Praga (WPE42 – WPA)",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "836",
+      "name": "Białystok R4 – Białystok R192",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "838",
+      "name": "Warszawa Praga WPE41 – Warszawa Praga WPD",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "840",
+      "name": "Kielce Herbskie KHA – Kielce Herbskie KHB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "841",
+      "name": "Skarżysko Kamienna SKA – Skarżysko Kamienna R405",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "842",
+      "name": "Kielce Herbskie KHA R230 – Kielce Herbskie R237",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "843",
+      "name": "Legionowo R1 – Legionowo R2",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "844",
+      "name": "Warszawa Antoninów R10 – Warszawa Antoninów R20",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "851",
+      "name": "Szczecin Wstowo – Szczecin Gumieńce",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "854",
+      "name": "Szczecin Port Centralny SPB – Dziewoklicz",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "855",
+      "name": "Regalica – Szczecin Port Centralny SPA",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "857",
+      "name": "Szczecin Dąbie SDA – Szczecin Dąbie SDC",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "859",
+      "name": "Szczygłowice Kopalnia – KWK Szczygłowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "860",
+      "name": "Trzebinia TSA – Trzebinia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "861",
+      "name": "Żurawica ŻRA – Żurawica ŻRB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "862",
+      "name": "Rybnik Towarowy RTB – Radlin Obszary",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "863",
+      "name": "Knurów – KWK Budryk",
+      "operator": "PKP PLK i JSK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "864",
+      "name": "Katowice Ligota – KWK Wujek",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "865",
+      "name": "Magdalenka – Małaszewicze Centralne (MSC)",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "867",
+      "name": "Małaszewicze Centralne (MSC) – Małaszewicze (MSE)",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "869",
+      "name": "Wałbrzych Szczawienko – Wałbrzych Zespół Bocznic",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "871",
+      "name": "Wanda – KWK Michał",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "872",
+      "name": "Nowa Wieś – Kędzierzyn-Koźle KKC",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "873",
+      "name": "Pawłowice Śląskie – Pawłowice Górnicze",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "874",
+      "name": "Kleszczów – Ciepłownia",
+      "operator": "PKP PLK i JSK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "876",
+      "name": "Wodzisław Śląski – Radlin Marcel",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "877",
+      "name": "Radlin Obszary – Radlin Marcel",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "878",
+      "name": "Suszec Rudziczka – Suszec Kopalnia – KWK Krupiński",
+      "operator": "PKP PLK i JSK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "880",
+      "name": "Czerwionka – KWK Dębieńsko – Czerwionka Dębieńsko",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "882",
+      "name": "Oświęcim – KWK Czeczott",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "883",
+      "name": "Mysłakowice Kosztowy MKSC – KWK Wesoła",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "884",
+      "name": "Lędziny – KWK Ziemowit",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "885",
+      "name": "Nowy Bieruń – KWK Piast",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "886",
+      "name": "Dwory – Zakłady Chemiczne Dwory – Dwory-Monowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "887",
+      "name": "Jup R1 – KWK Julian",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "888",
+      "name": "Bytom Północny – KWk Centrum",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "890",
+      "name": "Bierawa – Zakłady Azotowe Kędzierzyn",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "891",
+      "name": "Raszowa – Zakłady Koksownicze Zdzieszowice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "893",
+      "name": "Zabrze Makoszowy – KWK Makoszowy – Zabrze Makoszowy Kopalnia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "894",
+      "name": "Ruda Bielszowice – KWK Halemba",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "895",
+      "name": "Gottwald – KWK Kleofas",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "896",
+      "name": "Panewnik – KWK Śląsk T2",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "897",
+      "name": "Panewnik – KWK Śląsk T1",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "898",
+      "name": "Staszic – KWK Staszic",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "900",
+      "name": "Ostrołęka – Goworki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "901",
+      "name": "Warszawa Wschodnia Towarowa – Warszawa Rembertów T5M",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "902",
+      "name": "Warszawa Wschodnia Osobowa – Warszawa Antoninów T2P",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "903",
+      "name": "Warszawa Podskarbińska – Warszawa Grochów T3G, 5G",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "906",
+      "name": "Chotyłów – Mętraki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "910",
+      "name": "Nowosady – Chryzanów",
+      "operator": "Andrex-Logistics Andrzej Konończuk",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "911",
+      "name": "Bernadczyzna – Oskierki",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "913",
+      "name": "Narewka – Planta",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "914",
+      "name": "Narewka – Wiącków",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "916",
+      "name": "Siemianówka – Wiącków",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "917",
+      "name": "Łódź Widzew – Łódź Widzew Janów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "918",
+      "name": "Warszawa Bema – Warszawa Zachodnia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "919",
+      "name": "Warszawa Zachodnia – Warszawa Ochota Postojowa",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "920",
+      "name": "Warszawa Zachodnia – Warszawa Zachodnia R217-578,R218-579",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "921",
+      "name": "Kutno – Kutno Azory Lokomotywownia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "923",
+      "name": "Buchwałowo S – Buchwałowo Wschód",
+      "operator": "PKP PLK",
+      "gauge": "1520 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "928",
+      "name": "Sokole – Sokole Naftobaza",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "930",
+      "name": "Lublin Główny – Lublin Tatary",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "931",
+      "name": "Hrubieszów Miasto – Hrubieszów Towarowy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "933",
+      "name": "Chmielów k. Tarnobrzega – Machów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "934",
+      "name": "Małogoszcz MŁ1 – Małogoszcz Park Towarowy",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "935",
+      "name": "Lublin LBA ( Stacja Postojowa ) – Lublin LBC (Lublin Główny)",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "936",
+      "name": "Skarżysko Kamienna SKB – Skarżysko Kamienna SY",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "937",
+      "name": "Warszawa Okęcie – Jeziorna",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "938",
+      "name": "Warszawa Jelonki – Radiowo",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "czynna"
+    },
+    {
+      "number": "940",
+      "name": "Kraków Nowa Huta NHB – Kraków Krzesławice",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "941",
+      "name": "Kraków Nowa Huta NHE – Kościelniki T1001",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "942",
+      "name": "Kościelniki – Kraków Nowa Huta NHB T1002",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "943",
+      "name": "Kraków Nowa Huta NHA – Kraków Nowa Huta NHC",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "944",
+      "name": "Kraków Nowa Huta NHA – Kraków Nowa Huta NHD",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "945",
+      "name": "Kraków Prokocim PRD – Kraków Prokocim PRB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "947",
+      "name": "Kraków Olsza – Kraków Łęg",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "950",
+      "name": "Tarnowskie Góry TGA1 – Tarnowskie Góry TGE",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "951",
+      "name": "Tarnowskie Góry TGA – Tarnowskie Góry TGE",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "954",
+      "name": "Tarnowskie Góry TGB – Tarnowskie Góry TGD (Grupa torów „C”)",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "956",
+      "name": "Kędzierzyn-Koźle KKC – Kędzierzyn-Koźle KKB 12",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "957",
+      "name": "Rybnik – Rybnik Towarowy RTF",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "958",
+      "name": "Rybnik Towarowy RT11 – Rybnik Towarowy RTB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "959",
+      "name": "Rybnik Towarowy RTD – Rybnik Towarowy RTE",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "960",
+      "name": "Gdynia Główna – Gdynia Postojowa",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "961",
+      "name": "Gdynia Postojowa GP14 – Gdynia Port GPC",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "963",
+      "name": "Gdynia Główna R81 – Gdynia Główna R95",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "964",
+      "name": "Gdynia Postojowa GP15 – Gdynia Chylonia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "965",
+      "name": "Gdańsk Port Północny R4 – Gdańsk Port Północny",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "966",
+      "name": "Działdowo R102 – Działdowo R101",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "967",
+      "name": "Iława R1 – Iława R142",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "968",
+      "name": "Iława R2 – Iława R51",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "970",
+      "name": "Mietków – Mietków Bocznica Majkoltrans",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "971",
+      "name": "Lubin Górniczy – Lubin Kopalnia PLK",
+      "operator": "PKP PLK , PMT Linie Kolejowe",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "972",
+      "name": "Pawłowice Małe – Pawłowice Małe Fabryczny",
+      "operator": "PKP PLK PMT Linie Kolejowe",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "973",
+      "name": "Bolesławiec – Wizów",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "974",
+      "name": "Rakowice Żwirownia – Rakowice ZKGM",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "975",
+      "name": "Węgliniec SKP – Węgliniec WG",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "976",
+      "name": "Boguszów Gorce Zachód – Czarny Bór",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "978",
+      "name": "Przywory Opolskie – Chorula Cementownia Górażdże",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "979",
+      "name": "Tarnowskie Góry TGC – Tarnowskie Góry TGC",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "980",
+      "name": "Czerwieńsk Osobowy CK – Czerwieńsk Towarowy T100",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "0",
+      "status": "czynna"
+    },
+    {
+      "number": "981",
+      "name": "Rzepin RZA R3 – Rzepin RZB11 R103 T44",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "982",
+      "name": "Zbąszynek R463 – Zbąszynek R47 T185a/117/8",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "983",
+      "name": "Jarocin R286 – Jarocin R152 T25",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "984",
+      "name": "Poznań Franowo PFB – Poznań Franowo PFA T209/200/150/103",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "987",
+      "name": "Tarnów Mościce – Mościce Azoty",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "988",
+      "name": "Przeworsk R66 – Przeworsk Towarowy R112",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "989",
+      "name": "Hurko – Medyka Towarowa R34",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "990",
+      "name": "Szczecin Port Centralny SPA – Szczecin Port Centralny SPD32",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "991",
+      "name": "Szczecin Port Centralny SPA – Szczecin Port Centralny Lokomotywownia",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "992",
+      "name": "Szczecin Port Centralny SPA – Szczecin Port Centralny SPC",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "993",
+      "name": "Szczecin Port Centralny SPB – Szczecin Port Centralny SPB Tor 400",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "994",
+      "name": "Szczecin Port Centralny SPB17 – Szczecin Port Centralny SPB15",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "995",
+      "name": "Szczecin Port Centralny SPD31 – Nabrzeże Starówka T846",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "996",
+      "name": "Lubiewo – Świnoujście SIB",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "997",
+      "name": "Świnoujście SIB – Baza Promów Morskich",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "2",
+      "status": "czynna"
+    },
+    {
+      "number": "998",
+      "name": "Szczecin Wstowo – Elektrownia Pomorzany",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "3",
+      "status": "czynna"
+    },
+    {
+      "number": "999",
+      "name": "Piła Główna – Piła Północ",
+      "operator": "PKP PLK",
+      "gauge": "1435 mm",
+      "category": "1",
+      "status": "czynna"
+    },
+    {
+      "number": "50",
+      "name": "Zambrów – Czerwony Bór",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "54",
+      "name": "Giżycko – Kruklanki",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "56",
+      "name": "Płock Radziwie – Płock Radziwie Port",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "58",
+      "name": "Granica państwa (Zubki Białostockie) – Waliły Las",
+      "operator": "",
+      "gauge": "1520 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "112",
+      "name": "Kraków Płaszów – Kraków Wisła",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "113",
+      "name": "Podłęże – Niepołomice",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "170",
+      "name": "Jastrzębie Zdrój Moszczenica – Zebrzydowice",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "184",
+      "name": "Dąbrowa Górnicza Strzemieszyce – Sosnowiec Zagórze",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "185",
+      "name": "Sosnowiec Główny – Sosnowiec Pogoń",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "193",
+      "name": "Racibórz Studzienna – Krzanowice Południowe",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "196",
+      "name": "Olesno Śląskie – Praszka",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "197",
+      "name": "Strzebiń – Woźniki Śląskie",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "198",
+      "name": "Pyskowice – Pyskowice Miasto",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "222",
+      "name": "Małdyty – Malbork",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "224",
+      "name": "Czerwonka – Sągnity",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "232",
+      "name": "Jabłonowo Pomorskie – Prabuty",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "233",
+      "name": "Pszczółki – Kościerzyna",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "239",
+      "name": "Mogilno – Orchowo",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "242",
+      "name": "Twarda Góra – Nowe",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "251",
+      "name": "Tama Brodzka – Iława Główna",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "251 (D29-1971)",
+      "name": "Nowy Świętów – Sławniowice Nyskie",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "256 (D29-1971)",
+      "name": "Nysa – Ścinawa Mała",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "257",
+      "name": "Ostróda – Miłomłyn",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "258",
+      "name": "Wiatrowiec Warmiński – Sępopol",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "259 (D29-1971)",
+      "name": "Otmuchów – Dziewiętlice",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "261",
+      "name": "Sątopy Samulewo – Reszel",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "262",
+      "name": "Szczytno – Biskupiec Reszelski",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "263",
+      "name": "Swarzewo – Krokowa",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "264",
+      "name": "Wąbrzeźno – Wąbrzeźno Miasto",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "305",
+      "name": "Grodziec Mały – Kolsko",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "310",
+      "name": "Kobierzyce – Piława Górna",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "313",
+      "name": "Otmuchów – Przeworno",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "314",
+      "name": "Bolesławiec Wschód – Modła",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "315",
+      "name": "Malczyce – Jawor",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "316",
+      "name": "Złotoryja – Rokitki",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "318",
+      "name": "Bielawa Zachodnia Dworzec Mały – Wolibórz – Radków",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "319",
+      "name": "Strzelin – Łagiewniki Dzierżoniowskie",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "320",
+      "name": "Kondratowice Dworzec Mały – Ząbkowice Śląskie Dworzec Mały",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "321",
+      "name": "Grodków Śląski – Głęboka Śląska",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "323",
+      "name": "Nowa Wieś Grodziska – Bolesławiec Wschód",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "328",
+      "name": "Nysa – Kałków Łąka",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "330",
+      "name": "Kamienna Góra – Okrzeszyn",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "331",
+      "name": "Jawor – Borów – Roztoka",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "334",
+      "name": "Kamieniec Ząbkowicki – Złoty Stok",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "335",
+      "name": "Henryków Dworzec Mały – Ciepłowody",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "338",
+      "name": "Fosowskie – Dobrodzień",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "339",
+      "name": "Ruszów – Gozdnica",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "341",
+      "name": "Bielawa Zachodnia – Dzierżoniów Śląski",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "d. 345",
+      "name": "Opole Wschodnie – Opole Port",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "347",
+      "name": "Malczyce – Malczyce Port",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "361",
+      "name": "Puszczykówko – Osowa Góra",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "365",
+      "name": "Stary Raduszec – Łęknica",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "376",
+      "name": "Kościan – Opalenica",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "378",
+      "name": "Gołańcz – Chodzież",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "381",
+      "name": "Oborniki Wielkopolskie – Wronki",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "383",
+      "name": "Ostrzeszów – Namysłaki",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "384",
+      "name": "Sulechów – Świebodzin",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "385",
+      "name": "Janowiec Wielkopolski – Skoki",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "386",
+      "name": "Kunowice – Cybinka",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "387",
+      "name": "Wschowa – Lipinka Głogowska",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "388",
+      "name": "Konin – Pątnów – Kazimierz Biskupi",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "390",
+      "name": "Miejska Górka – Pakosław",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "392",
+      "name": "Żnin – Szubin",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "412",
+      "name": "Wałcz – Krzyż",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "414",
+      "name": "Gorzów Wielkopolski Zieleniec – Chyrzyno",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "416",
+      "name": "Wałcz Raduń – Wierzchowo Pomorskie",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "419",
+      "name": "Pyrzyce – Gryfino",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "420",
+      "name": "Worowo – Wysoka Kamieńska",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "423",
+      "name": "Chwarstnica – Swobnica",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "424",
+      "name": "Goleniów – Maszewo",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "425",
+      "name": "Łubowo – Borne Sulinowo",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "d. 430",
+      "name": "Stare Bielice – Skwierzyna",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "450",
+      "name": "Kobylany – Wólka",
+      "operator": "",
+      "gauge": "1520 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "454",
+      "name": "Bór – Chotyłów",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "455",
+      "name": "Wólka – Kobylany",
+      "operator": "",
+      "gauge": "1520 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "480",
+      "name": "Układy Torowe Sektora Taboru",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "514",
+      "name": "Prostyń Bug – Treblinka",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "518",
+      "name": "Łęgówek – Lesk",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "563",
+      "name": "Rejowiec Zachodni – Rejowiec Południowy",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "564",
+      "name": "Kolonia (Zamojska) – Siedliska",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "610",
+      "name": "Dębica Towarowa – Dębica Wschodnia",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "616",
+      "name": "Jelinka – Kornie",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "620",
+      "name": "Basznia – Kaplisze",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "659",
+      "name": "Będzin – Sosnowiec Główny T3",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "662",
+      "name": "Dąbrowa Górnicza Huta Katowice – Dąbrowa Górnicza Piekło",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "664",
+      "name": "Sławków Południowy – Sławków",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "673",
+      "name": "Maciejów Północny – Gliwice T3",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "683",
+      "name": "Czarków – Borowiany",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "690",
+      "name": "Jastrzębie Zdrój Moszczenica R22 – Jastrzębie Zdrój Moszczenica R21",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "710",
+      "name": "Bytom – Bytom Bobrek",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "712",
+      "name": "Maciejów Południowy – Gliwice GLA",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "717",
+      "name": "Górki Ściernie – Fiat Auto Poland",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "738",
+      "name": "Lipusz R32 – Lipusz R31",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "744",
+      "name": "Lipowa Tucholska – Szlachta Zachód",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "746",
+      "name": "Gdynia Główna Osobowa – Gdynia Port GPB",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "762",
+      "name": "Wrocław Osobowice WO2 – Jeżyny",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "767",
+      "name": "Kuniów ( p.odg. ) – Smardy",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "768",
+      "name": "Ligota Dolna ( p.odg. ) – Gotartów (p.odg.)",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "769",
+      "name": "Opole Zachodnie OP2 – Opole Zachodnie OPZ1",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "777",
+      "name": "Bolesławiec Wschód – Bolesławiec",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "781",
+      "name": "Pieńsk – Granica państwa",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "782",
+      "name": "Małowice Wołowskie – Iwno",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "817",
+      "name": "Leszno Grzybowo – Leszno",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "818",
+      "name": "Leszno LOG – Marysiewice",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "825",
+      "name": "Jarocin SKP1 – Jarocin R285",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "837",
+      "name": "Białystok R613 – Białystok R192",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "839",
+      "name": "Warszawa Grochów R5 – Warszawa Grochów R535",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "845",
+      "name": "Inowrocław Rąbinek – Inowrocław Chemia",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "846",
+      "name": "Wisła Most – Gdańsk Grobla",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "847",
+      "name": "Konopat – Bocznica ZP",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "848",
+      "name": "Zarzecze – Biały Ług",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "865",
+      "name": "Magdalenka – Małaszewicze Centralne (MSC)",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "866",
+      "name": "Magdalenka – Małaszewicze Rozrządowa (MSR)",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "867",
+      "name": "Małaszewicze Centralne (MSC) – Małaszewicze (MSE)",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "868",
+      "name": "Warszawa Szczęśliwice R8000 – Warszawa Szczęśliwice",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "870",
+      "name": "Rozbark – ZGH Orzeł Biały",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "875",
+      "name": "Wodzisław Śląski – KWK 1 Maja",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "881",
+      "name": "Kaczyce – KWK Morcinek",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "889",
+      "name": "Chudów – Ornontowice Budryk",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "899",
+      "name": "Sosnowiec Dańdówka – KWK Sosnowiec",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "904",
+      "name": "Zaborze – Raniewo",
+      "operator": "",
+      "gauge": "1520 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "905",
+      "name": "Kowalewo – Bogdanów",
+      "operator": "",
+      "gauge": "1520 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "906",
+      "name": "Chotyłów – Mętraki",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "907",
+      "name": "Mętraki – Raniewo",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "908",
+      "name": "Chotyłów – Podsędków",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "909",
+      "name": "Bogdanów – Kowalewo",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "912",
+      "name": "Zabłotczyzna – Oskierki",
+      "operator": "",
+      "gauge": "1520 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "915",
+      "name": "Mikłaszewo – Planta",
+      "operator": "",
+      "gauge": "1520 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "922",
+      "name": "Sokółka – Buchwałowo",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "924",
+      "name": "Bocznica Straszewo N",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "925",
+      "name": "Bocznica Grzybowce N",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "926",
+      "name": "Bocznica Straszewo S",
+      "operator": "",
+      "gauge": "1520 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "927",
+      "name": "Bocznica Grzybowce S",
+      "operator": "",
+      "gauge": "1520 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "929",
+      "name": "Bocznica Krzywólka",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "932",
+      "name": "Olendry – Jeziórko",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "939",
+      "name": "Łódź Dąbrowa podg – Łódź Dąbrowa Przemysłowa (EC4)",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "948",
+      "name": "Kraków Towarowy – Kraków Główny T3",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "949",
+      "name": "Kraków Towarowy – Kraków Główny T4",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "962",
+      "name": "Gdynia Główna Osobowa – Gdynia Port GPF",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "969",
+      "name": "Jaworzno Szczakowa – Szyb Sobieski",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    },
+    {
+      "number": "977",
+      "name": "Opole Czarnowąsy – Bocznica Elektrowni Opole",
+      "operator": "",
+      "gauge": "1435 mm",
+      "category": "",
+      "status": "rozebrana/nieczynna"
+    }
+  ],
+  "meta": {
+    "title": "Lista linii kolejowych w Polsce - Free Download",
+    "description": "Lista linii kolejowych w Polsce z numerem, nazwą (relacją), zarządcą, rozstawem szyn, kategorią oraz informacją, czy linia jest czynna, czy rozebrana/nieczynna. Contains 839 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Lista linii kolejowych w Polsce | ListBase",
+    "seo_description": "Download Lista linii kolejowych w Polsce — 839 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 839 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Lista_linii_kolejowych_w_Polsce"
+    ]
+  }
+}

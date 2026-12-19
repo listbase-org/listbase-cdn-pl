@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-18T02:22:37.217Z",
-  "total_datasets": 639,
-  "total_records": 1100183,
+  "generated": "2026-12-19T02:28:35.428Z",
+  "total_datasets": 640,
+  "total_records": 1101022,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "units",
@@ -16752,6 +16752,33 @@
         "xlsx": {
           "name": "pl-koleje-waskotorowe_PL.xlsx",
           "size": 9280
+        }
+      }
+    },
+    {
+      "id": "pl-linie-kolejowe",
+      "name": "Lista linii kolejowych w Polsce",
+      "category": "transport",
+      "record_count": 839,
+      "columns": [
+        "number",
+        "name",
+        "operator",
+        "gauge",
+        "category",
+        "status"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Lista_linii_kolejowych_w_Polsce",
+      "updated": "2026-12",
+      "size": 163834,
+      "files": {
+        "csv": {
+          "name": "pl-linie-kolejowe_PL.csv",
+          "size": 65583
+        },
+        "xlsx": {
+          "name": "pl-linie-kolejowe_PL.xlsx",
+          "size": 40855
         }
       }
     },
