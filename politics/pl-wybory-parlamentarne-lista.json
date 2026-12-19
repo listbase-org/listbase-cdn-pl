@@ -1,0 +1,457 @@
+{
+  "id": "pl-wybory-parlamentarne-lista",
+  "name": "Wybory parlamentarne w Polsce — lista wyborów do Sejmu i Senatu",
+  "title": "Wybory parlamentarne w Polsce — lista wyborów do Sejmu i Senatu",
+  "description": "Zestawienie wyborów parlamentarnych w Polsce od 1919 roku: kadencja, data zarządzenia, data głosowania, liczba mandatów oraz charakterystyka systemu wyborczego, osobno dla Sejmu i Senatu.",
+  "category": "politics",
+  "source": "https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce",
+  "source_url": "https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce",
+  "updated": "2026-12",
+  "record_count": 44,
+  "columns": [
+    {
+      "key": "chamber",
+      "label": "Chamber",
+      "type": "string"
+    },
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    },
+    {
+      "key": "term",
+      "label": "Term",
+      "type": "string"
+    },
+    {
+      "key": "date_ordered",
+      "label": "Date Ordered",
+      "type": "string"
+    },
+    {
+      "key": "voting_date",
+      "label": "Voting Date",
+      "type": "string"
+    },
+    {
+      "key": "seats",
+      "label": "Seats",
+      "type": "string"
+    },
+    {
+      "key": "electoral_system",
+      "label": "Electoral System",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "chamber": "Sejm",
+      "period": "II Rzeczpospolita",
+      "term": "",
+      "date_ordered": "28.11.1918",
+      "voting_date": "26.01.1919",
+      "seats": "513 291",
+      "electoral_system": "Na podstawie dekretu z 28.11.1918 r. o ordynacji wyborczej do Sejmu Ustawodawczego . Wybory proporcjonalne w 70 okręgach wyborczych (3-16 mandatowych). Głosowanie na listy zamknięte. Mandaty rozdzielane w okręgach pomiędzy zgłoszone listy metodą D’Hondta i obsadzane kandydatami na podstawie kolejności umieszczenia ich nazwisk na liście. Brak ustawowego progu wyborczego . Z planowanych 513 posłów, 26 stycznia 1919 wybrano jedynie 291, na części terytorium kraju. Następnie przeprowadzano wybory w innych terminach. Szerzej: Wybory parlamentarne w Polsce w 1919 roku"
+    },
+    {
+      "chamber": "Sejm",
+      "period": "II Rzeczpospolita",
+      "term": "I",
+      "date_ordered": "18.08.1922",
+      "voting_date": "5.11.1922",
+      "seats": "444",
+      "electoral_system": "Na podstawie ustawy z dnia 28.07.1922 r. – Ordynacja wyborczej do Sejmu . Wybory proporcjonalne: 372 posłów wybieranych z list okręgowych, w 64 okręgach wyborczych (4-14 mandatowych). Głosowanie na listy zamknięte. Brak ustawowego progu wyborczego. Mandaty rozdzielane w okręgach pomiędzy zgłoszone listy metodą D’Hondta i obsadzane kandydatami na podstawie kolejności umieszczenia ich nazwisk na danej liście okręgowej. 72 posłów wybieranych z list państwowych. Mandaty rozdzielane metodą D’Hondta, pomiędzy listy które uzyskały mandaty w co najmniej 6 okręgach. Mandaty obsadzane kandydatami na podstawie kolejności umieszczenia ich nazwisk na danej liście państwowej. W przypadku wyboru tej samej osoby z więcej niż jednej listy okręgowej lub z listy okręgowej i listy państwowej – wybrany kandydat decydował, który mandat chce przyjąć."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "II Rzeczpospolita",
+      "term": "II",
+      "date_ordered": "3.12.1927",
+      "voting_date": "4.03.1928",
+      "seats": "444",
+      "electoral_system": "Tak jak w wyborach 1922 roku."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "II Rzeczpospolita",
+      "term": "III",
+      "date_ordered": "30.08.1930",
+      "voting_date": "16.11.1930",
+      "seats": "444",
+      "electoral_system": "Tak jak w wyborach 1922 roku ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "II Rzeczpospolita",
+      "term": "IV",
+      "date_ordered": "15.07.1935",
+      "voting_date": "8.09.1935",
+      "seats": "208",
+      "electoral_system": "Na podstawie ustawy z dnia 8 lipca 1935 r. – Ordynacja wyborcza do Sejmu . Wybory większościowe. Posłowie wybierani w 104 okręgach dwumandatowych, spośród kandydatów ustalonych przez zgromadzenia okręgowe . Wybór następował zwykłą większością głosów – mandaty uzyskiwali 2 kandydaci, którzy otrzymali największą liczbę, lecz co najmniej 10 000 głosów. Wyborca mógł oddać głos na 1 lub 2 kandydatów. Złożenie czystej karty, było równoznaczne z głosem na kandydatów umieszczonych na pierwszym i drugim miejscu na liście okręgowej."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "II Rzeczpospolita",
+      "term": "V",
+      "date_ordered": "13.09.1938",
+      "voting_date": "6.11.1938",
+      "seats": "208",
+      "electoral_system": "Tak jak w wyborach 1935 roku ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "PRL",
+      "term": "",
+      "date_ordered": "12.11.1946",
+      "voting_date": "19.01.1947",
+      "seats": "444",
+      "electoral_system": "Na podstawie ustawy z dnia 22 września 1946 r. – Ordynacja wyborcza do Sejmu Ustawodawczego . Wybory proporcjonalne: 372 posłów wybieranych z list okręgowych, w 52 okręgach wyborczych (3-12 mandatowych). Głosowanie na listy zamknięte. Brak ustawowego progu wyborczego. Mandaty rozdzielane w okręgach metodą D’Hondta pomiędzy zgłoszone listy i obsadzane kandydatami na podstawie kolejności umieszczenia ich nazwisk na danej liście okręgowej. 72 posłów wybieranych z list państwowych. Mandaty rozdzielane metodą D’Hondta, pomiędzy listy które uzyskały mandaty w co najmniej 6 okręgach. Mandaty obsadzane kandydatami na podstawie kolejności umieszczenia ich nazwisk na danej liście państwowej. W przypadku wyboru tej samej osoby z więcej niż jednej listy okręgowej lub z listy okręgowej i listy państwowej – wybrany kandydat decydował, który mandat chce przyjąć."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "PRL",
+      "term": "I",
+      "date_ordered": "5.08.1952",
+      "voting_date": "26.10.1952",
+      "seats": "425",
+      "electoral_system": "Na podstawie ustawy z dnia 1 sierpnia 1952 r. – Ordynacja wyborcza do Sejmu Polskiej Rzeczypospolitej Ludowej . Wybory większościowe w 67 okręgach wyborczych (4-15 mandatowych) . Kandydaci mogli być zgłaszani wyłącznie przez organizacje polityczne, zawodowe, spółdzielcze, ZSCh , ZMP i inne „masowe organizacje społeczne ludu pracującego”. Ordynacja dopuszczała rejestrację więcej niż jednej listy w okręgu wyborczym . Liczba kandydatów nie mogła przekraczać liczby mandatów w okręgu wyborczym. Oprócz kandydatów na posłów, można było zgłosić też zastępców kandydatów – w liczbie nieprzekraczającej połowy liczby mandatów w okręgu . Wyborcy mogli skreślać kandydatów z listy. Głos był uważany za oddany na wszystkich kandydatów nieskreślonych przez wyborcę. Wybór następował bezwzględną większością ważnych głosów, przy frekwencji przekraczającej 50% w okręgu. Jeżeli żaden z kandydatów w okręgu, ani z zastępów kandydatów nie uzyskał bezwzględnej większości ważnych głosów lub w głosowaniu wzięła udział mniej niż połowa uprawnionych – wybory w tym okręgu miały zostać powtórzone."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "PRL",
+      "term": "",
+      "date_ordered": "24.09.1956",
+      "voting_date": "16.12.1956",
+      "seats": "459",
+      "electoral_system": "Planowane wybory na podstawie Ordynacji wyborczej z 1952 r. Zostały odwołane, ze względu na uchwalenie przez Sejm nowej Ordynacji wyborczej (24.10.1956) ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "PRL",
+      "term": "II",
+      "date_ordered": "26.10.1956 1.02.1957",
+      "voting_date": "20.01.1957 17.03.1957",
+      "seats": "459",
+      "electoral_system": "Na podstawie ustawy z dnia 24 października 1956 r. Ordynacja wyborcza do Sejmu Polskiej Rzeczypospolitej Ludowej . Wybory większościowe w 116 okręgach wyborczych (3-7 mandatowych) . Kandydaci mogli być zgłaszani wyłącznie przez organizacje polityczne, zawodowe, spółdzielcze, ZSCh , ZMP i inne „masowe organizacje społeczne ludu pracującego”. Liczba kandydatów musiała przekraczać liczbę mandatów w okręgu wyborczym i nie mogła przekraczać tej liczby zwiększonej o 2/3. Ordynacja dopuszczała rejestrację więcej niż jednej listy w okręgu wyborczym . Wyborcy mogli skreślać kandydatów z listy. Głos był uważany za oddany na wszystkich kandydatów nieskreślonych przez wyborcę. Jeżeli liczba nieskreślonych przez wyborcę kandydatów przekraczała liczbę posłów wybieranych w okręgu, to głos był uznawany za oddany na kandydatów, których nazwiska były umieszczone na liście w pierwszej kolejności. Wybrani zostawali kandydaci, którzy otrzymali największą ilość głosów, jednocześnie uzyskując bezwzględną większość ważnych głosów, przy frekwencji przekraczającej 50% w okręgu. Jeżeli liczba kandydatów, którzy uzyskali bezwzględną większość ważnych głosów była niższa od liczby mandatów przeznaczonych dla okręgu lub w głosowaniu wzięła udział mniej niż połowa uprawnionych – wybory w tym okręgu miały zostać powtórzone."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "PRL",
+      "term": "III",
+      "date_ordered": "29.12.1960",
+      "voting_date": "16.04.1961",
+      "seats": "460",
+      "electoral_system": "Posłów wybierano w 80 okręgach wyborczych (4-7 mandatowych) . Poza tym, tak jak w wyborach 1957 roku ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "PRL",
+      "term": "IV",
+      "date_ordered": "26.02.1965",
+      "voting_date": "30.05.1965",
+      "seats": "460",
+      "electoral_system": "Posłów wybierano w 80 okręgach wyborczych (3-8 mandatowych) . Poza tym, tak jak w wyborach 1957 roku ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "PRL",
+      "term": "V",
+      "date_ordered": "14.03.1969",
+      "voting_date": "1.06.1969",
+      "seats": "460",
+      "electoral_system": "Tak jak w wyborach 1965 roku ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "PRL",
+      "term": "VI",
+      "date_ordered": "12.01.1972",
+      "voting_date": "19.03.1972",
+      "seats": "460",
+      "electoral_system": "Tak jak w wyborach 1965 roku"
+    },
+    {
+      "chamber": "Sejm",
+      "period": "PRL",
+      "term": "VII",
+      "date_ordered": "17.01.1976",
+      "voting_date": "21.03.1976",
+      "seats": "460",
+      "electoral_system": "Na podstawie ustawy z dnia 17 stycznia 1976 r. Ordynacja wyborcza do Sejmu Polskiej Rzeczypospolitej Ludowej i rad narodowych . Wybory większościowe w 71 okręgach wyborczych (3-10 mandatowych) . Listy okręgowe ustalały komitety stopnia wojewódzkiego Frontu Jedności Narodu . Liczba kandydatów na liście powinna przekraczać liczbę mandatów obsadzanych w okręgu, lecz nie więcej niż o połowę. Wyborcy mogli skreślać kandydatów z listy. Głos był uważany za oddany na wszystkich kandydatów nieskreślonych przez wyborcę. Jeżeli liczba nieskreślonych przez wyborcę kandydatów przekraczała liczbę posłów wybieranych w okręgu, to głos był uznawany za oddany na kandydatów, których nazwiska były umieszczone na liście w pierwszej kolejności. Wybrani zostawali kandydaci, którzy otrzymali największą ilość głosów, jednocześnie uzyskując bezwzględną większość ważnych głosów, przy frekwencji przekraczającej 50% w okręgu. Jeżeli liczba kandydatów, którzy uzyskali bezwzględną większość ważnych głosów była niższa od liczby mandatów przeznaczonych dla okręgu lub w głosowaniu wzięła udział mniej niż połowa uprawnionych – wybory w tym okręgu miały zostać powtórzone ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "PRL",
+      "term": "VIII",
+      "date_ordered": "17.01.1980",
+      "voting_date": "23.03.1980",
+      "seats": "460",
+      "electoral_system": "Posłów wybierano w 72 okręgach wyborczych (3-10 mandatowych) . Poza tym, tak jak w wyborach 1976 roku ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "PRL",
+      "term": "IX",
+      "date_ordered": "10.06.1985",
+      "voting_date": "13.10.1985",
+      "seats": "460",
+      "electoral_system": "Na podstawie ustawy z dnia 29 maja 1985 r. Ordynacja wyborcza do Sejmu Polskiej Rzeczypospolitej Ludowej . Wybory większościowe: 410 posłów wybieranych w 74 okręgach wyborczych (3-8 mandatowych) . Odrębne głosowanie na każdy mandat. Kandydatów (po 2 kandydatów na każdy mandat) wyłaniały wojewódzkie konwenty wyborcze , spośród kandydatów zaproponowanych przez wojewódzkie władze PZPR , ZSL , SD , PAX , ChSS , PZKS , PRON oraz związków zawodowych , społeczno-zawodowych organizacji rolników, socjalistycznych związków młodzieży, organizacji kombatanckich i kobiecych, jak również innych organizacji społecznych o zasięgu ogólnokrajowym. Wyborcy mogli skreślać kandydatów. Brak skreślenia oznaczał głos na tego kandydata, którego nazwisko było umieszczono w pierwszej kolejności. Głos przeciwko obu kandydatom był ważny. Wybrani zostali kandydaci, którzy uzyskali bezwzględną większość głosów ważnych spośród głosów oddanych na dany mandat, zaś frekwencja w okręgu wyborczym wyniosłą co najmniej 50%. W przypadku niższej frekwencji lub gdy żaden z kandydatów nie uzyskał bezwzględnej większości – przeprowadzano w tym okręgu ponowne wybory. 50 posłów wybieranych z krajowej listy wyborczej . Liczba kandydatów równa liczbie mandatów. Skład listy ustalany przez Krajowy Konwent Wyborczy , spośród kandydatów zgłoszonych przez Radę Krajową PRON. Wyborcy mogli skreślać kandydatów. Brak skreśleń na liście oznaczał głos na wszystkich kandydatów. Głos przeciwko wszystkim kandydatom był ważny. Wybrani zostali kandydaci, którzy uzyskali bezwzględną większość głosów ważnych spośród głosów oddanych na krajową listę wyborczą, jeżeli frekwencja w skali kraju wyniosła co najmniej 50%. W przypadku niższej frekwencji, miały zostać przeprowadzone ponowne wybory."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "PRL",
+      "term": "X",
+      "date_ordered": "13.04.1989 12.06.1989",
+      "voting_date": "4.06.1989 18.06.1989",
+      "seats": "460",
+      "electoral_system": "Na podstawie ustawy z dnia 7 kwietnia 1989 r. Ordynacja wyborcza do Sejmu Polskiej Rzeczypospolitej Ludowej X kadencji, na lata 1989–1993. Wybory większościowe: 425 posłów wybieranych w 108 okręgach (2-5 mandatowych), bez ograniczeń liczby kandydatów. Odrębne głosowanie na każdy mandat. W tym: 264 mandaty przeznaczone dla kandydatów, będących członkami: PZPR, ZSL, SD, Stowarzyszenia „PAX”, UChS oraz PZKS 161 mandatów przeznaczonych dla kandydatów bezpartyjnych. Wybór bezwzględną większością ważnie oddanych głosów ma dany mandat. Wyborcy mogli skreślać kandydatów. Głos przeciwko wszystkim kandydatom był ważny, zaś głos na więcej niż jednego kandydata był nieważny. W przypadku, gdy żaden z kandydatów w obrębie mandatu nie uzyskał wymaganej większości – w danym okręgu przeprowadzano ponowne głosowanie. Do ponownego głosowania zostawali dopuszczeni 2 kandydaci, którzy uzyskali największą liczbę głosów. W tym głosowaniu wybór następował zwykłą większością głosów. 35 posłów wybieranych z krajowej listy wyborczej. Prawo zgłoszenia kandydatów przysługiwało porozumieniu naczelnych władz: PZPR, ZSL, SD, Stowarzyszenia „PAX”, UChS, PZKS oraz PRON. Liczba kandydatów była równa liczbie mandatów obsadzanych z tej listy. Wyborcy mogli skreślać kandydatów. Brak skreśleń na liście oznaczał głos na wszystkich kandydatów. Głos przeciwko wszystkim kandydatom był ważny. Wybrani zostali kandydaci, którzy uzyskali bezwzględną większość głosów ważnych spośród głosów oddanych na krajową listę wyborczą. Przed ponownym głosowaniem nastąpiła nowelizacja ordynacji wyborczej . Do okręgów wyborczych dodano 33 mandaty przeznaczone dla kandydatów (po 2 na każdy mandat): PZPR, ZSL, SD, Stowarzyszenia „PAX”, UChS oraz PZKS. Wybór następował zwykłą większością głosów ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "III RP",
+      "term": "I",
+      "date_ordered": "3.07.1991",
+      "voting_date": "27.10.1991",
+      "seats": "460",
+      "electoral_system": "Na podstawie ustawy z dnia 28 czerwca 1991 r. Ordynacja wyborcza do Sejmu Rzeczypospolitej Polskiej . Wybory proporcjonalne: 391 posłów wybieranych z list okręgowych w 37 okręgach wyborczych (7-17 mandatowych), z możliwością blokowania list. Głosowanie na kandydatów umieszczonych na listach. Brak ustawowego progu wyborczego. Mandaty rozdzielane w okręgach pomiędzy zgłoszone listy i bloki list (traktowane jak jedna lista) metodą Hare’a-Niemeyera . Podział mandatów uzyskanych przez blok pomiędzy zblokowane listy dokonywany tą samą metodą. Mandaty przydzielone danej liście, obsadzane kandydatami z tej listy w kolejności uzyskanej przez nich liczby głosów. 69 posłów wybieranych z list ogólnopolskich, z możliwością blokowania tych list. Mandaty rozdzielane zmodyfikowaną metodą Sainte-Laguë , pomiędzy listy i bloki list które uzyskały mandaty w co najmniej 5 okręgach lub otrzymały co najmniej 5% ważnych głosów w skali kraju . Podział mandatów uzyskanych przez blok, pomiędzy zblokowane listy dokonywany tą samą metodą. Mandaty przydzielone danej liście ogólnopolskiej, obsadzane kandydatami z tej listy w kolejności umieszczenia ich na liście – z pominięciem kandydatów, którzy uzyskali mandaty z list okręgowych ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "III RP",
+      "term": "II",
+      "date_ordered": "2.06.1993",
+      "voting_date": "19.09.1993",
+      "seats": "460",
+      "electoral_system": "Na podstawie ustawy z dnia 28 maja 1993 r. Ordynacja wyborcza do Sejmu Rzeczypospolitej Polskiej . Wybory proporcjonalne: 391 posłów wybieranych z list okręgowych w 52 okręgach wyborczych (3-17 mandatowych). Głosowanie na kandydatów umieszczonych na listach. Mandaty rozdzielane w okręgach metodą D’Hondta pomiędzy listy, które uzyskały co najmniej 5% ważnych głosów w skali kraju (8% w przypadku list zgłoszonych przez koalicje wyborcze) . Mandaty przydzielone danej liście, obsadzane kandydatami z tej listy w kolejności uzyskanej przez nich liczby głosów. 69 posłów wybieranych z list ogólnopolskich. Mandaty rozdzielane metodą D’Hondta pomiędzy listy, które uzyskały co najmniej 7% ważnych głosów w skali kraju . Mandaty przydzielone danej liście ogólnopolskiej, obsadzane kandydatami z tej listy w kolejności umieszczenia ich na liście – z pominięciem kandydatów, którzy uzyskali mandaty z list okręgowych ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "III RP",
+      "term": "III",
+      "date_ordered": "25.06.1997",
+      "voting_date": "21.09.1997",
+      "seats": "460",
+      "electoral_system": "Tak jak w wyborach 1993 roku ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "III RP",
+      "term": "IV",
+      "date_ordered": "25.06.2001",
+      "voting_date": "23.09.2001",
+      "seats": "460",
+      "electoral_system": "Na podstawie ustawy z 12 kwietnia 2001 r. Ordynacja wyborcza do Sejmu Rzeczypospolitej Polskiej i do Senatu Rzeczypospolitej Polskiej . Wybory proporcjonalne w 41 okręgach wyborczych (7-19 mandatowych). Głosowanie na kandydatów umieszczonych na listach. Mandaty rozdzielane w okręgach zmodyfikowaną metodą Sainte-Laguë pomiędzy listy zgłoszone przez komitety wyborcze i komitety wyborcze wyborców, które uzyskały co najmniej 5% ważnych głosów w skali kraju (8% w przypadku list zgłoszonych przez koalicyjne komitety wyborcze) . Mandaty przydzielone danej liście, obsadzane kandydatami z tej listy w kolejności uzyskanej przez nich liczby głosów ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "III RP",
+      "term": "V",
+      "date_ordered": "23.05.2005",
+      "voting_date": "25.09.2005",
+      "seats": "460",
+      "electoral_system": "Mandaty rozdzielane w okręgach metodą D’Hondta . Poza tym, tak jak w wyborach 2001 roku ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "III RP",
+      "term": "VI",
+      "date_ordered": "7.09.2007",
+      "voting_date": "21.10.2007",
+      "seats": "460",
+      "electoral_system": "Tak jak w wyborach 2005 roku ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "III RP",
+      "term": "VII",
+      "date_ordered": "4.08.2011",
+      "voting_date": "9.10.2011",
+      "seats": "460",
+      "electoral_system": "Na podstawie ustawy z 5 stycznia 2011 r. - Kodeks wyborczy . Wybory proporcjonalne w 41 okręgach wyborczych (7-20 mandatowych). Głosowanie na kandydatów umieszczonych na listach. Mandaty rozdzielane w okręgach metodą D’Hondta pomiędzy listy zgłoszone przez komitety wyborcze partii politycznych i komitety wyborcze wyborców, które uzyskały co najmniej 5% ważnych głosów w skali kraju lub 8% w przypadku list zgłoszonych przez koalicyjne komitety wyborcze . Mandaty przydzielone danej liście okręgowej, są obsadzane kandydatami z tej listy, w kolejności uzyskanej przez nich liczby głosów ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "III RP",
+      "term": "VIII",
+      "date_ordered": "17.07.2015",
+      "voting_date": "25.10.2015",
+      "seats": "460",
+      "electoral_system": "Tak jak w wyborach 2011 roku ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "III RP",
+      "term": "IX",
+      "date_ordered": "6.08.2019",
+      "voting_date": "13.10.2019",
+      "seats": "460",
+      "electoral_system": "Tak jak w wyborach 2011 roku ."
+    },
+    {
+      "chamber": "Sejm",
+      "period": "III RP",
+      "term": "X",
+      "date_ordered": "8.08.2023",
+      "voting_date": "15.10.2023",
+      "seats": "460",
+      "electoral_system": "Tak jak w wyborach 2011 roku ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "II Rzeczpospolita",
+      "term": "I",
+      "date_ordered": "18.08.1922",
+      "voting_date": "12.11.1922",
+      "seats": "111",
+      "electoral_system": "Na podstawie ustawy z dnia 28 lipca.1922 – Ordynacja wyborcza do Senatu . Wybory proporcjonalne: 93 senatorów wybieranych w 17 okręgach wyborczych (3-9 mandatowych). Głosowanie na listy zamknięte. Brak ustawowego progu wyborczego. Mandaty rozdzielane w okręgach pomiędzy zgłoszone listy metodą D’Hondta i obsadzane kandydatami na podstawie kolejności umieszczenia ich nazwisk na danej liście okręgowej. 18 senatorów wybieranych z list państwowych. Mandaty rozdzielane metodą D’Hondta, pomiędzy listy które uzyskały mandaty w co najmniej 3 okręgach. Mandaty były obsadzane kandydatami na podstawie kolejności umieszczenia ich nazwisk na danej liście państwowej. W przypadku wyboru tej samej osoby z więcej niż jednej listy okręgowej lub z listy okręgowej i listy państwowej – wybrany kandydat decydował, który mandat chce przyjąć ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "II Rzeczpospolita",
+      "term": "II",
+      "date_ordered": "3.12.1927",
+      "voting_date": "11.03.1928",
+      "seats": "111",
+      "electoral_system": "Tak jak w wyborach 1922 roku ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "II Rzeczpospolita",
+      "term": "III",
+      "date_ordered": "30.08.1930",
+      "voting_date": "23.11.1930",
+      "seats": "111",
+      "electoral_system": "Tak jak w wyborach 1922 roku ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "II Rzeczpospolita",
+      "term": "IV",
+      "date_ordered": "15.07.1935",
+      "voting_date": "25.08.1935 1.09.1935 15.09.1935 23.09.1935",
+      "seats": "96",
+      "electoral_system": "Na podstawie ustawy z dnia 8 lipca 1935 r. – Ordynacja wyborcza do Senatu . 32 senatorów powoływanych przez Prezydenta Rzeczypospolitej 64 senatorów wybieranych w wyborach pośrednich, w 17 okręgach (2-6 mandatowych) Wyborcy do Senatu na zebraniach obwodowych wybierali delegatów do wojewódzkich kolegów wyborczych (każde zebranie wybierało jednego delegata). Delegata wybierano, spośród kandydatów zgłoszonych przez uczestników zebrania, bezwzględną większością ważnie oddanych głosów. W razie gdy żaden z kandydatów nie uzyskał tej większości, głosowanie powtarzano. Gdy w drugim głosowaniu nie wybrano delegata, przeprowadzono trzecie głosowanie – w którym wybór następował zwykłą większością głosów spośród 3 kandydatów, którzy uzyskali najwięcej głosów w 2. głosowaniu. Wojewódzkie kolegium wyborcze wybierało komisję, która ustalała listę kandydatów na senatorów. Liczba kandydatów na liście nie mogła przekraczać dwukrotności liczby senatorów wybieranych przez dane kolegium. Grupa co najmniej 20 delegatów, mogła zażądać dopisania do listy dodatkowego kandydata. Ostateczna lista kandydatów byłą poddawana pod głosowanie. Delegat mógł oddać głos na kandydatów, w liczbie nie przekraczającej ilości senatorów wybieranych przez dane kolegium. Wybranym zostawał kandydat, który otrzymał głosy bezwzględnej większości ważnie głosujących. Głos przeciwko wszystkim kandydatom, był nieważny. Gdyby w tym głosowaniu nie wybrano żadnego senatora lub mniejszą liczbę senatorów od przypadającej na dane województwo, przeprowadzano drugie głosowanie. Do tego głosowania dopuszczano kandydatów, w liczbie dwukrotnie większej od liczby pozostałych do obsadzenia mandatów. Delegat mógł oddać głos na kandydatów, w liczbie nie przekraczającej ilości pozostałych wakatów. Wybór następował zwykłą większością głosów."
+    },
+    {
+      "chamber": "Senat",
+      "period": "II Rzeczpospolita",
+      "term": "V",
+      "date_ordered": "13.09.1938",
+      "voting_date": "23.10.1939 30.10.1939 13.11.1938 22.11.1938",
+      "seats": "96",
+      "electoral_system": "Tak jak w wyborach 1935 roku ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "PRL i III RP",
+      "term": "I",
+      "date_ordered": "13.04.1989",
+      "voting_date": "4.06.1989 18.06.1989",
+      "seats": "100",
+      "electoral_system": "Na podstawie ustawy z dnia 7 kwietnia 1989 r. Ordynacja wyborcza do Senatu Polskiej Rzeczypospolitej Ludowej . Wybory większościowe w 49 okręgach wyborczych – województwach (2-3 mandatowych) . Wyborcy mogli skreślać kandydatów. Głos polegający na skreśleniu wszystkich kandydatów był ważny – zaś głos pozostawiający nieskreśloną większą liczbę kandydatów od ilości mandatów obsadzanych w okręgu, był nieważny. Za wybranych uważano tych 2 kandydatów (w okręgu trójmandatowym – 3), którzy uzyskali najwięcej głosów, pod warunkiem uzyskania przez nich bezwzględnej większości ważnie oddanych głosów. W przypadku nieobsadzenia w okręgu wszystkich mandatów, w okręgu tym przeprowadzano ponowne głosowanie. Do ponownego głosowania dopuszczano, tych spośród niewybranych kandydatów – którzy uzyskali kolejno największą ilość głosów, w liczbie dwukrotnie większej od ilości nieobsadzonych mandatów. W ponownym głosowaniu, wybór następował zwykłą większością głosów ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "PRL i III RP",
+      "term": "II",
+      "date_ordered": "3.07.1991",
+      "voting_date": "27.10.1991",
+      "seats": "100",
+      "electoral_system": "Na podstawie ustawy z dnia 10 maja 1991 r. Ordynacja wyborcza do Senatu Rzeczypospolitej Polskiej. Wybory większościowe w 49 okręgach wyborczych – województwach (2-3 mandatowych) . Wyborca mógł zaznaczać kandydatów umieszczonych na liście. Głos czysty lub oddany na większą liczbę kandydatów, niż ilość senatorów wybieranych w okręgu – był nieważny. Wybór następował zwykłą większością głosów (wybrani zostawali kandydaci, którzy uzyskali kolejno największą liczbę głosów) ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "PRL i III RP",
+      "term": "III",
+      "date_ordered": "2.06.1993",
+      "voting_date": "19.09.1993",
+      "seats": "100",
+      "electoral_system": "Tak jak w wyborach 1991 roku ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "PRL i III RP",
+      "term": "IV",
+      "date_ordered": "25.06.1997",
+      "voting_date": "21.09.1997",
+      "seats": "100",
+      "electoral_system": "Tak jak w wyborach 1991 roku ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "PRL i III RP",
+      "term": "V",
+      "date_ordered": "25.06.2001",
+      "voting_date": "23.09.2001",
+      "seats": "100",
+      "electoral_system": "Na podstawie ustawy z dnia 12 kwietnia 2001 r. Ordynacja wyborcza do Sejmu Rzeczypospolitej Polskiej i do Senatu Rzeczypospolitej Polskiej . Wybory większościowe w 40 okręgach wyborczych (2-4 mandatowych). Wyborca mógł zaznaczać kandydatów umieszczonych na liście. Głos czysty lub oddany na większą liczbę kandydatów, niż ilość senatorów wybieranych w okręgu – był nieważny. Wybór następował zwykłą większością głosów (wybrani zostawali kandydaci, którzy uzyskali kolejno największą liczbę głosów) ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "PRL i III RP",
+      "term": "VI",
+      "date_ordered": "23.05.2005",
+      "voting_date": "25.09.2005",
+      "seats": "100",
+      "electoral_system": "Tak jak w wyborach 2001 roku ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "PRL i III RP",
+      "term": "VII",
+      "date_ordered": "7.09.2007",
+      "voting_date": "21.10.2007",
+      "seats": "100",
+      "electoral_system": "Tak jak w wyborach 2001 roku ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "PRL i III RP",
+      "term": "VIII",
+      "date_ordered": "4.08.2011",
+      "voting_date": "9.10.2011",
+      "seats": "100",
+      "electoral_system": "Na podstawie ustawy z dnia 5 stycznia 2011 r. - Kodeks wyborczy . Wybory większościowe w 100 jednomandatowych okręgach wyborczych . Głos czysty lub oddany na więcej niż jednego kandydata, jest nieważny. Wybór następuje zwykłą większością głosów (wybrany zostaje kandydat, który otrzymał największą liczbę głosów) ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "PRL i III RP",
+      "term": "IX",
+      "date_ordered": "3.08.2015",
+      "voting_date": "25.10.2015",
+      "seats": "100",
+      "electoral_system": "Tak jak w wyborach 2011 roku ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "PRL i III RP",
+      "term": "X",
+      "date_ordered": "6.08.2019",
+      "voting_date": "13.10.2019",
+      "seats": "100",
+      "electoral_system": "Tak jak w wyborach 2011 roku ."
+    },
+    {
+      "chamber": "Senat",
+      "period": "PRL i III RP",
+      "term": "XI",
+      "date_ordered": "8.08.2023",
+      "voting_date": "15.10.2023",
+      "seats": "100",
+      "electoral_system": "Tak jak w wyborach 2011 roku ."
+    }
+  ],
+  "meta": {
+    "title": "Wybory parlamentarne w Polsce — lista wyborów do Sejmu i Senatu - Free Download",
+    "description": "Zestawienie wyborów parlamentarnych w Polsce od 1919 roku: kadencja, data zarządzenia, data głosowania, liczba mandatów oraz charakterystyka systemu wyborczego, osobno dla Sejmu i Senatu. Contains 44 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Wybory parlamentarne w Polsce — lista wyborów do Sejmu i Senatu | ListBase",
+    "seo_description": "Download Wybory parlamentarne w Polsce — lista wyborów do Sejmu i Senatu — 44 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 44 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce"
+    ]
+  }
+}

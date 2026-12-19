@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-19T02:28:46.614Z",
-  "total_datasets": 641,
-  "total_records": 1101069,
+  "generated": "2026-12-19T02:28:57.374Z",
+  "total_datasets": 642,
+  "total_records": 1101113,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -6540,6 +6540,34 @@
         "xlsx": {
           "name": "pl-wybory-do-parlamentu-europejskiego-2024-wyniki_PL.xlsx",
           "size": 7269
+        }
+      }
+    },
+    {
+      "id": "pl-wybory-parlamentarne-lista",
+      "name": "Wybory parlamentarne w Polsce — lista wyborów do Sejmu i Senatu",
+      "category": "politics",
+      "record_count": 44,
+      "columns": [
+        "chamber",
+        "period",
+        "term",
+        "date_ordered",
+        "voting_date",
+        "seats",
+        "electoral_system"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce",
+      "updated": "2026-12",
+      "size": 31927,
+      "files": {
+        "csv": {
+          "name": "pl-wybory-parlamentarne-lista_PL.csv",
+          "size": 23242
+        },
+        "xlsx": {
+          "name": "pl-wybory-parlamentarne-lista_PL.xlsx",
+          "size": 12772
         }
       }
     },
