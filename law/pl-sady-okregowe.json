@@ -1,0 +1,224 @@
+{
+  "id": "pl-sady-okregowe",
+  "name": "Sądy okręgowe w Polsce",
+  "title": "Sądy okręgowe w Polsce",
+  "description": "Lista sądów okręgowych w Polsce.",
+  "category": "law",
+  "source": "https://pl.wikipedia.org/wiki/Sąd_okręgowy",
+  "source_url": "https://pl.wikipedia.org/wiki/Sąd_okręgowy",
+  "updated": "2026-12",
+  "record_count": 47,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "court",
+      "label": "Court",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "court": "Sąd Okręgowy w Białymstoku"
+    },
+    {
+      "number": "2",
+      "court": "Sąd Okręgowy w Bielsku-Białej"
+    },
+    {
+      "number": "3",
+      "court": "Sąd Okręgowy w Bydgoszczy"
+    },
+    {
+      "number": "4",
+      "court": "Sąd Okręgowy w Częstochowie"
+    },
+    {
+      "number": "5",
+      "court": "Sąd Okręgowy w Elblągu"
+    },
+    {
+      "number": "6",
+      "court": "Sąd Okręgowy w Gdańsku"
+    },
+    {
+      "number": "7",
+      "court": "Sąd Okręgowy w Gliwicach"
+    },
+    {
+      "number": "8",
+      "court": "Sąd Okręgowy w Gorzowie Wielkopolskim"
+    },
+    {
+      "number": "9",
+      "court": "Sąd Okręgowy w Jeleniej Górze"
+    },
+    {
+      "number": "10",
+      "court": "Sąd Okręgowy w Kaliszu"
+    },
+    {
+      "number": "11",
+      "court": "Sąd Okręgowy w Katowicach"
+    },
+    {
+      "number": "12",
+      "court": "Sąd Okręgowy w Kielcach"
+    },
+    {
+      "number": "13",
+      "court": "Sąd Okręgowy w Koninie"
+    },
+    {
+      "number": "14",
+      "court": "Sąd Okręgowy w Koszalinie"
+    },
+    {
+      "number": "15",
+      "court": "Sąd Okręgowy w Krakowie"
+    },
+    {
+      "number": "16",
+      "court": "Sąd Okręgowy w Krośnie"
+    },
+    {
+      "number": "17",
+      "court": "Sąd Okręgowy w Legnicy"
+    },
+    {
+      "number": "18",
+      "court": "Sąd Okręgowy w Lublinie"
+    },
+    {
+      "number": "19",
+      "court": "Sąd Okręgowy w Łodzi"
+    },
+    {
+      "number": "20",
+      "court": "Sąd Okręgowy w Łomży"
+    },
+    {
+      "number": "21",
+      "court": "Sąd Okręgowy w Nowym Sączu"
+    },
+    {
+      "number": "22",
+      "court": "Sąd Okręgowy w Olsztynie"
+    },
+    {
+      "number": "23",
+      "court": "Sąd Okręgowy w Opolu"
+    },
+    {
+      "number": "24",
+      "court": "Sąd Okręgowy w Ostrołęce"
+    },
+    {
+      "number": "25",
+      "court": "Sąd Okręgowy w Piotrkowie Trybunalskim"
+    },
+    {
+      "number": "26",
+      "court": "Sąd Okręgowy w Płocku"
+    },
+    {
+      "number": "27",
+      "court": "Sąd Okręgowy w Poznaniu"
+    },
+    {
+      "number": "28",
+      "court": "Sąd Okręgowy w Przemyślu"
+    },
+    {
+      "number": "29",
+      "court": "Sąd Okręgowy w Radomiu"
+    },
+    {
+      "number": "30",
+      "court": "Sąd Okręgowy w Rybniku"
+    },
+    {
+      "number": "31",
+      "court": "Sąd Okręgowy w Rzeszowie"
+    },
+    {
+      "number": "32",
+      "court": "Sąd Okręgowy w Siedlcach"
+    },
+    {
+      "number": "33",
+      "court": "Sąd Okręgowy w Sieradzu"
+    },
+    {
+      "number": "34",
+      "court": "Sąd Okręgowy w Słupsku"
+    },
+    {
+      "number": "35",
+      "court": "Sąd Okręgowy w Sosnowcu"
+    },
+    {
+      "number": "36",
+      "court": "Sąd Okręgowy w Suwałkach"
+    },
+    {
+      "number": "37",
+      "court": "Sąd Okręgowy w Szczecinie"
+    },
+    {
+      "number": "38",
+      "court": "Sąd Okręgowy w Świdnicy"
+    },
+    {
+      "number": "39",
+      "court": "Sąd Okręgowy w Tarnobrzegu"
+    },
+    {
+      "number": "40",
+      "court": "Sąd Okręgowy w Tarnowie"
+    },
+    {
+      "number": "41",
+      "court": "Sąd Okręgowy w Toruniu"
+    },
+    {
+      "number": "42",
+      "court": "Sąd Okręgowy w Warszawie"
+    },
+    {
+      "number": "43",
+      "court": "Sąd Okręgowy Warszawa-Praga w Warszawie"
+    },
+    {
+      "number": "44",
+      "court": "Sąd Okręgowy we Włocławku"
+    },
+    {
+      "number": "45",
+      "court": "Sąd Okręgowy we Wrocławiu"
+    },
+    {
+      "number": "46",
+      "court": "Sąd Okręgowy w Zamościu"
+    },
+    {
+      "number": "47",
+      "court": "Sąd Okręgowy w Zielonej Górze"
+    }
+  ],
+  "meta": {
+    "title": "Sądy okręgowe w Polsce - Free Download",
+    "description": "Lista sądów okręgowych w Polsce. Contains 47 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sądy okręgowe w Polsce | ListBase",
+    "seo_description": "Download Sądy okręgowe w Polsce — 47 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 47 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Sąd_okręgowy"
+    ]
+  }
+}

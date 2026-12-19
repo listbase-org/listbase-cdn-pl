@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-19T02:28:35.428Z",
-  "total_datasets": 640,
-  "total_records": 1101022,
+  "generated": "2026-12-19T02:28:46.614Z",
+  "total_datasets": 641,
+  "total_records": 1101069,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "math",
@@ -5853,6 +5853,29 @@
         "xlsx": {
           "name": "pl-sady-apelacyjne_PL.xlsx",
           "size": 7252
+        }
+      }
+    },
+    {
+      "id": "pl-sady-okregowe",
+      "name": "Sądy okręgowe w Polsce",
+      "category": "law",
+      "record_count": 47,
+      "columns": [
+        "number",
+        "court"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Sąd_okręgowy",
+      "updated": "2026-12",
+      "size": 4879,
+      "files": {
+        "csv": {
+          "name": "pl-sady-okregowe_PL.csv",
+          "size": 1659
+        },
+        "xlsx": {
+          "name": "pl-sady-okregowe_PL.xlsx",
+          "size": 7771
         }
       }
     },
