@@ -1,0 +1,135 @@
+{
+  "id": "pl-ogrody-zoologiczne",
+  "name": "Ogrody zoologiczne w Polsce",
+  "title": "Ogrody zoologiczne w Polsce",
+  "description": "Lista ogrodów zoologicznych w Polsce z rokiem założenia, powierzchnią oraz liczbą zwierząt i gatunków.",
+  "category": "tourism",
+  "source": "https://pl.wikipedia.org/wiki/Ogrody_zoologiczne_w_Polsce",
+  "source_url": "https://pl.wikipedia.org/wiki/Ogrody_zoologiczne_w_Polsce",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "year_founded",
+      "label": "Year Founded",
+      "type": "number"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "number"
+    },
+    {
+      "key": "animals",
+      "label": "Animals",
+      "type": "number"
+    },
+    {
+      "key": "species",
+      "label": "Species",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Ogród Zoologiczny we Wrocławiu",
+      "year_founded": "1865",
+      "area_ha": "33",
+      "animals": "10500",
+      "species": "1132"
+    },
+    {
+      "name": "Stare Zoo w Poznaniu",
+      "year_founded": "1874",
+      "area_ha": "4",
+      "animals": "2432",
+      "species": "368"
+    },
+    {
+      "name": "Ogród Zoologiczny w Opolu",
+      "year_founded": "1912",
+      "area_ha": "30",
+      "animals": "1000",
+      "species": "227"
+    },
+    {
+      "name": "Ogród Zoologiczny w Zamościu",
+      "year_founded": "1918",
+      "area_ha": "14",
+      "animals": "2524",
+      "species": "312"
+    },
+    {
+      "name": "Ogród Zoologiczny w Warszawie",
+      "year_founded": "1926",
+      "area_ha": "39",
+      "animals": "3646",
+      "species": "489"
+    },
+    {
+      "name": "Ogród Zoologiczny w Krakowie",
+      "year_founded": "1929",
+      "area_ha": "17",
+      "animals": "1500",
+      "species": "260"
+    },
+    {
+      "name": "Miejski Ogród Zoologiczny w Łodzi",
+      "year_founded": "1938",
+      "area_ha": "17",
+      "animals": "3350",
+      "species": "677"
+    },
+    {
+      "name": "Ogród Zoologiczny w Płocku",
+      "year_founded": "1951",
+      "area_ha": "17",
+      "animals": "3665",
+      "species": "319"
+    },
+    {
+      "name": "Ogród Zoologiczny w Gdańsku",
+      "year_founded": "1954",
+      "area_ha": "124",
+      "animals": "1200",
+      "species": "220"
+    },
+    {
+      "name": "Śląski Ogród Zoologiczny w Chorzowie",
+      "year_founded": "1954",
+      "area_ha": "47",
+      "animals": "2681",
+      "species": "312"
+    },
+    {
+      "name": "Ogród Zoobotaniczny w Toruniu",
+      "year_founded": "1965",
+      "area_ha": "4",
+      "animals": "260",
+      "species": "100"
+    },
+    {
+      "name": "Nowe Zoo w Poznaniu",
+      "year_founded": "1974",
+      "area_ha": "121",
+      "animals": "2432",
+      "species": "368"
+    }
+  ],
+  "meta": {
+    "title": "Ogrody zoologiczne w Polsce - Free Download",
+    "description": "Lista ogrodów zoologicznych w Polsce z rokiem założenia, powierzchnią oraz liczbą zwierząt i gatunków. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ogrody zoologiczne w Polsce | ListBase",
+    "seo_description": "Download Ogrody zoologiczne w Polsce — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Ogrody_zoologiczne_w_Polsce"
+    ]
+  }
+}

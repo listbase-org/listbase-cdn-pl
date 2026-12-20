@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-20T02:20:24.208Z",
-  "total_datasets": 643,
-  "total_records": 1101126,
+  "generated": "2026-12-20T02:20:36.384Z",
+  "total_datasets": 644,
+  "total_records": 1101138,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -16611,6 +16611,32 @@
         "xlsx": {
           "name": "pl-latarnie-morskie_PL.xlsx",
           "size": 8251
+        }
+      }
+    },
+    {
+      "id": "pl-ogrody-zoologiczne",
+      "name": "Ogrody zoologiczne w Polsce",
+      "category": "tourism",
+      "record_count": 12,
+      "columns": [
+        "name",
+        "year_founded",
+        "area_ha",
+        "animals",
+        "species"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Ogrody_zoologiczne_w_Polsce",
+      "updated": "2026-12",
+      "size": 3535,
+      "files": {
+        "csv": {
+          "name": "pl-ogrody-zoologiczne_PL.csv",
+          "size": 738
+        },
+        "xlsx": {
+          "name": "pl-ogrody-zoologiczne_PL.xlsx",
+          "size": 7300
         }
       }
     },
