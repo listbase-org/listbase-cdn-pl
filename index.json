@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-20T02:20:36.384Z",
-  "total_datasets": 644,
-  "total_records": 1101138,
+  "generated": "2026-12-20T02:20:48.502Z",
+  "total_datasets": 645,
+  "total_records": 1101150,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -2577,6 +2577,28 @@
         "xlsx": {
           "name": "pl-restauracje-michelin_PL.xlsx",
           "size": 71203
+        }
+      }
+    },
+    {
+      "id": "pl-rodzaje-pierogow-nadzienia",
+      "name": "Rodzaje pierogów według nadzienia",
+      "category": "food",
+      "record_count": 12,
+      "columns": [
+        "filling"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Pierogi_gotowane",
+      "updated": "2026-12",
+      "size": 2147,
+      "files": {
+        "csv": {
+          "name": "pl-rodzaje-pierogow-nadzienia_PL.csv",
+          "size": 464
+        },
+        "xlsx": {
+          "name": "pl-rodzaje-pierogow-nadzienia_PL.xlsx",
+          "size": 6919
         }
       }
     },
