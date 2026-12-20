@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-19T02:28:57.374Z",
-  "total_datasets": 642,
-  "total_records": 1101113,
+  "generated": "2026-12-20T02:20:24.208Z",
+  "total_datasets": 643,
+  "total_records": 1101126,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -16309,6 +16309,32 @@
         "xlsx": {
           "name": "pl-kalendarz-imienin_PL.xlsx",
           "size": 36558
+        }
+      }
+    },
+    {
+      "id": "pl-kalendarz-zydowski-miesiace",
+      "name": "Miesiące kalendarza żydowskiego",
+      "category": "time",
+      "record_count": 13,
+      "columns": [
+        "month",
+        "number",
+        "length_days",
+        "gregorian_equivalent",
+        "event_or_holiday"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Kalendarz_%C5%BCydowski",
+      "updated": "2026-12",
+      "size": 4728,
+      "files": {
+        "csv": {
+          "name": "pl-kalendarz-zydowski-miesiace_PL.csv",
+          "size": 1441
+        },
+        "xlsx": {
+          "name": "pl-kalendarz-zydowski-miesiace_PL.xlsx",
+          "size": 7784
         }
       }
     },

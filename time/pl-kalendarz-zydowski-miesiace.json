@@ -1,0 +1,142 @@
+{
+  "id": "pl-kalendarz-zydowski-miesiace",
+  "name": "Miesiące kalendarza żydowskiego",
+  "title": "Miesiące kalendarza żydowskiego",
+  "description": "Miesiące kalendarza żydowskiego z numerem, długością w dniach, odpowiednikiem w kalendarzu gregoriańskim oraz przypadającymi świętami.",
+  "category": "time",
+  "source": "https://pl.wikipedia.org/wiki/Kalendarz_%C5%BCydowski",
+  "source_url": "https://pl.wikipedia.org/wiki/Kalendarz_%C5%BCydowski",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "month",
+      "label": "Month",
+      "type": "string"
+    },
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "length_days",
+      "label": "Length Days",
+      "type": "number"
+    },
+    {
+      "key": "gregorian_equivalent",
+      "label": "Gregorian Equivalent",
+      "type": "string"
+    },
+    {
+      "key": "event_or_holiday",
+      "label": "Event Or Holiday",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "month": "Nisan",
+      "number": "1",
+      "length_days": "30",
+      "gregorian_equivalent": "marzec - kwiecień",
+      "event_or_holiday": "15-22 nisan – 7 dni Pesach"
+    },
+    {
+      "month": "Ijar",
+      "number": "2",
+      "length_days": "29",
+      "gregorian_equivalent": "kwiecień - maj",
+      "event_or_holiday": "5 ijar – święto Niepodległości (od 1948) 18 ijar – Lag ba-Omer (Dzień Liczenia Omeru)"
+    },
+    {
+      "month": "Siwan",
+      "number": "3",
+      "length_days": "30",
+      "gregorian_equivalent": "maj - czerwiec",
+      "event_or_holiday": "6-7 siwan – Szawuot (w 7. tyg. po Pesach)"
+    },
+    {
+      "month": "Tamuz",
+      "number": "4",
+      "length_days": "29",
+      "gregorian_equivalent": "czerwiec - lipiec",
+      "event_or_holiday": "17 tamuz – Sziwa Asar be-Tamuz , post upamiętniający zdobycie i zburzenie Jerozolimy"
+    },
+    {
+      "month": "Aw",
+      "number": "5",
+      "length_days": "30",
+      "gregorian_equivalent": "lipiec - sierpień",
+      "event_or_holiday": "9 aw – Tisza be-Aw upamiętniający zburzenie obu świątyń"
+    },
+    {
+      "month": "Elul",
+      "number": "6",
+      "length_days": "29",
+      "gregorian_equivalent": "sierpień - wrzesień",
+      "event_or_holiday": ""
+    },
+    {
+      "month": "Tiszri",
+      "number": "7",
+      "length_days": "30",
+      "gregorian_equivalent": "wrzesień - październik",
+      "event_or_holiday": "1, 2 tiszri – Rosz ha-Szana 3 tiszri – Post Gedaliasza ( Tzom Gedaliah ) 10 tiszri – Jom Kipur , 15-21 tiszri – 7 dni: Sukkot zakończone Szmini Aceret (22 tiszri) oraz Simchat Tora (23 tiszri)"
+    },
+    {
+      "month": "Cheszwan",
+      "number": "8",
+      "length_days": "29 lub 30",
+      "gregorian_equivalent": "październik - listopad",
+      "event_or_holiday": ""
+    },
+    {
+      "month": "Kislew",
+      "number": "9",
+      "length_days": "29 lub 30",
+      "gregorian_equivalent": "listopad - grudzień",
+      "event_or_holiday": "25 kislew – początek Chanuki"
+    },
+    {
+      "month": "Tewet",
+      "number": "10",
+      "length_days": "29",
+      "gregorian_equivalent": "grudzień - styczeń",
+      "event_or_holiday": "2-3 tewet – zakończenie Chanuki, 10 tewet – Asara be-Tewet (post dziesiątego dnia tego miesiąca upamiętniający oblężenie Jerozolimy)"
+    },
+    {
+      "month": "Szwat",
+      "number": "11",
+      "length_days": "30",
+      "gregorian_equivalent": "styczeń - luty",
+      "event_or_holiday": "15 szwat – Tu bi-szwat"
+    },
+    {
+      "month": "Adar",
+      "number": "12",
+      "length_days": "29 lub 30",
+      "gregorian_equivalent": "luty - marzec",
+      "event_or_holiday": "13 adar – Post Estery ( Taʾanit Esther ) 14, 15 adar – Purim ; czytanie Księgi Estery"
+    },
+    {
+      "month": "Adar II",
+      "number": "13",
+      "length_days": "29",
+      "gregorian_equivalent": "marzec - kwiecień",
+      "event_or_holiday": ""
+    }
+  ],
+  "meta": {
+    "title": "Miesiące kalendarza żydowskiego - Free Download",
+    "description": "Miesiące kalendarza żydowskiego z numerem, długością w dniach, odpowiednikiem w kalendarzu gregoriańskim oraz przypadającymi świętami. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Miesiące kalendarza żydowskiego | ListBase",
+    "seo_description": "Download Miesiące kalendarza żydowskiego — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Kalendarz_%C5%BCydowski"
+    ]
+  }
+}
