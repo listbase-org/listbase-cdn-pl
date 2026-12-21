@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-21T02:24:16.812Z",
-  "total_datasets": 646,
-  "total_records": 1101183,
+  "generated": "2026-12-21T02:24:32.962Z",
+  "total_datasets": 647,
+  "total_records": 1101754,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -5155,6 +5155,29 @@
         "xlsx": {
           "name": "pl-bitwy-na-ziemiach-polskich-do-1900_PL.xlsx",
           "size": 16111
+        }
+      }
+    },
+    {
+      "id": "pl-dawne-miasta-polski",
+      "name": "Dawne miasta Polski – miejscowości, które utraciły prawa miejskie",
+      "category": "history",
+      "record_count": 571,
+      "columns": [
+        "place",
+        "town_rights_period_and_notes"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Lista_dawnych_miast_Polski_w_zestawieniu_alfabetycznym",
+      "updated": "2026-12",
+      "size": 70542,
+      "files": {
+        "csv": {
+          "name": "pl-dawne-miasta-polski_PL.csv",
+          "size": 30558
+        },
+        "xlsx": {
+          "name": "pl-dawne-miasta-polski_PL.xlsx",
+          "size": 22643
         }
       }
     },
