@@ -1,0 +1,206 @@
+{
+  "id": "pl-obrzedowosc-doroczna",
+  "name": "Obrzędowość doroczna w Polsce – najpopularniejsze obrzędy według pór roku",
+  "title": "Obrzędowość doroczna w Polsce – najpopularniejsze obrzędy według pór roku",
+  "description": "Najpopularniejsze obrzędy i święta doroczne obchodzone w Polsce, uporządkowane według pór roku, z krótkim opisem.",
+  "category": "time",
+  "source": "https://pl.wikipedia.org/wiki/Obrz%C4%99dowo%C5%9B%C4%87_doroczna",
+  "source_url": "https://pl.wikipedia.org/wiki/Obrz%C4%99dowo%C5%9B%C4%87_doroczna",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "season",
+      "label": "Season",
+      "type": "string"
+    },
+    {
+      "key": "custom",
+      "label": "Custom",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "season": "zimowy",
+      "custom": "Adwent",
+      "description": "okres poprzedzający Boże Narodzenie, mający być czasem oczekiwania na jego nadejście. W tym okresie w Kościele katolickim odbywają się tzw. roraty, czyli rodzaj krótkiego nabożeństwa, często zaczynającego się wczesnym rankiem, na które dzieci przychodzą z własnoręcznie wykonanymi lampionami. W kościele i w niektórych domach przygotowuje się wieniec adwentowy, w który wtyka się cztery świece, z których każdą zapala się kolejnej niedzieli adwentu."
+    },
+    {
+      "season": "zimowy",
+      "custom": "Andrzejki (noc z 29 na 30 listopada)",
+      "description": "obchodzona w wigilię dnia św. Andrzeja noc wróżb, niegdyś odprawianych przez niezamężne dziewczęta, dzisiaj już przez młodzież obojga płci i będącymi pretekstem do organizowania ostatnich przed postem zabaw. Młodzi leją w ten dzień wosk przez klucz, czy sprawdzają czyj but pierwszy przekroczy próg w tradycyjnej wróżbie."
+    },
+    {
+      "season": "zimowy",
+      "custom": "Świętego Mikołaja (6 grudnia)",
+      "description": "wspomnienie świętego, arcybiskupa Myr Licyjskich, charakterystyczną tradycją związaną z tym dniem jest obdarowywanie dzieci słodyczami, często pozostawianymi przez opiekunów we wcześniej dokładnie przygotowanych i wyczyszczonych przez dzieci ich butach."
+    },
+    {
+      "season": "zimowy",
+      "custom": "Wigilia Bożego Narodzenia (24 grudnia)",
+      "description": "uznane przez ludzi za najważniejsze święto. Tradycyjnie powinno się wtedy stroić choinkę, a wieczorem, z momentem pierwszej gwiazdki zasiąść z najbliższymi do wigilijnej wieczerzy. Do zwyczajów związanych z tym świętem należy też odpowiednie przygotowanie wieczerzy, dzielenie się opłatkiem, czytanie fragmentu Pisma Świętego upamiętniającego narodzenie Chrystusa i wzajemne obdarowywanie się prezentami, w wersji, w którą wierzą dzieci – przyjście św. Mikołaja, w niektórych regionach Polski Gwiazdora, czy Dziadka Mroza."
+    },
+    {
+      "season": "zimowy",
+      "custom": "Boże Narodzenie (25 grudnia)",
+      "description": ""
+    },
+    {
+      "season": "zimowy",
+      "custom": "Bożonarodzeniowe kolędowanie (chodzenie z gwiazdą, chodzenie z kuroniem)",
+      "description": ""
+    },
+    {
+      "season": "zimowy",
+      "custom": "Sylwester",
+      "description": "wigilia Nowego Roku"
+    },
+    {
+      "season": "zimowy",
+      "custom": "Nowy Rok",
+      "description": ""
+    },
+    {
+      "season": "zimowy",
+      "custom": "Święto Trzech Króli (6 stycznia)",
+      "description": ""
+    },
+    {
+      "season": "zimowy",
+      "custom": "Matki Boskiej Gromnicznej (2 lutego)",
+      "description": ""
+    },
+    {
+      "season": "zimowy",
+      "custom": "Świętego Błażeja (3 lutego)",
+      "description": ""
+    },
+    {
+      "season": "zimowy",
+      "custom": "Świętego Walentego (14 lutego)",
+      "description": ""
+    },
+    {
+      "season": "zimowy",
+      "custom": "Karnawał",
+      "description": ""
+    },
+    {
+      "season": "zimowy",
+      "custom": "Środa Popielcowa",
+      "description": ""
+    },
+    {
+      "season": "wiosenny",
+      "custom": "Wielki post",
+      "description": ""
+    },
+    {
+      "season": "wiosenny",
+      "custom": "Topienie Marzanny",
+      "description": ""
+    },
+    {
+      "season": "wiosenny",
+      "custom": "Zwiastowanie Najświętszej Marii Panny (25 marca)",
+      "description": ""
+    },
+    {
+      "season": "wiosenny",
+      "custom": "Niedziela Palmowa",
+      "description": ""
+    },
+    {
+      "season": "wiosenny",
+      "custom": "Wielki Tydzień",
+      "description": ""
+    },
+    {
+      "season": "wiosenny",
+      "custom": "Wielkanoc",
+      "description": "drugie poza Bożym Narodzeniem najpopularniejsze w Polsce święto, w Kościele poprzedzone tzw. Triduum Paschalnym. W wigilię Wielkanocy święci w kościołach święci się pokarmy, spożywane w niedzielę Wielkiej Nocy w czasie odświętnego śniadania. W wigilię, w niektórych regionach Polski, na przykład na Kaszubach czy w Wielkopolsce dzieci przygotowują koszyczek, wierząc, że w nocy zając zostawi w nim dla nich słodycze, na Podlasiu zaś istnieje tradycja wzajemnego obdarowywania się kolorowymi jajkami. Z Wielkanocą wiąże się też zwyczaj lanego poniedziałku, czy śmigusa-dyngusa – dnia oblewania wodą, czy niektórych miejscach „śmigania” się po nogach witkami wierzbowymi, a nawet gałązkami jałowca."
+    },
+    {
+      "season": "wiosenny",
+      "custom": "Świętego Wojciecha (23 kwietnia)",
+      "description": ""
+    },
+    {
+      "season": "wiosenny",
+      "custom": "Zielone Świątki",
+      "description": ""
+    },
+    {
+      "season": "wiosenny",
+      "custom": "Boże Ciało i oktawa Bożego Ciała",
+      "description": "Boże Ciało, czyli Święto Ciała i Krwi Pańskiej, w Kościele Katolickim uczczone jest odświętną procesją przebiegającą ulicami miejscowości, w której się odbywa i zatrzymująca się na „stacjach”, gdzie odczytywane są fragmenty Pisma Świętego, przystanki odbywają się przy przygotowywanych wcześniej ołtarzach przystrojonych młodymi brzózkami, których gałązki, ludzie, a głównie dzieci zrywały w trakcie procesji. Zielone gałązki, podobnie jak wite z ziół w oktawie Bożego Ciała wianki miały w ludowych wierzeniach moc, te pierwsze wetknięte w ziemię pola miały zapewnić ochronę przed anomaliami pogodowymi, wianków używano do odstraszania piorunów, czy leczenia różnych chorób."
+    },
+    {
+      "season": "letni",
+      "custom": "Świętego Jana (Noc Kupały, Sobótka) (23 czerwca)",
+      "description": "obchodzona w czasie równonocy wiosennej, zwyczaj wywodzący się jeszcze z czasów pogańskich, w tę noc wróżono, palono i skakano przez ogniska, szukano magicznego kwiatu paproci, a dziewczęta puszczały na wodę wianki, które złowione przez chłopców mogły być podstawą do akceptowanego przez społeczność związku."
+    },
+    {
+      "season": "letni",
+      "custom": "Świętych Piotra i Pawła (29 czerwca)",
+      "description": ""
+    },
+    {
+      "season": "letni",
+      "custom": "Przemienienie Pańskie (6 sierpnia)",
+      "description": ""
+    },
+    {
+      "season": "letni",
+      "custom": "Matki Boskiej Zielnej (15 sierpnia)",
+      "description": ""
+    },
+    {
+      "season": "letni",
+      "custom": "Dożynki",
+      "description": "święto obchodzone szczególnie na wsiach po zakończeniu żniw, będące podziękowaniem za udany plon i jednocześnie wyrazem radości zakończonej pracy. Rozpoczyna się uroczystością kościelną, a kończy radosnym festynem, któremu często towarzyszą pokazy artystyczne grup związanych z gminą, często zespołów ludowych."
+    },
+    {
+      "season": "letni",
+      "custom": "Świętego Rocha (16 sierpnia)",
+      "description": ""
+    },
+    {
+      "season": "jesienny",
+      "custom": "Matki Boskiej Siewnej (8 września)",
+      "description": ""
+    },
+    {
+      "season": "jesienny",
+      "custom": "Wszystkich Świętych (1 listopada)",
+      "description": ""
+    },
+    {
+      "season": "jesienny",
+      "custom": "Zaduszki (2 listopada)",
+      "description": ""
+    },
+    {
+      "season": "jesienny",
+      "custom": "Świętego Marcina (11 listopada)",
+      "description": ""
+    }
+  ],
+  "meta": {
+    "title": "Obrzędowość doroczna w Polsce – najpopularniejsze obrzędy według pór roku - Free Download",
+    "description": "Najpopularniejsze obrzędy i święta doroczne obchodzone w Polsce, uporządkowane według pór roku, z krótkim opisem. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Obrzędowość doroczna w Polsce – najpopularniejsze obrzędy według pór roku | ListBase",
+    "seo_description": "Download Obrzędowość doroczna w Polsce – najpopularniejsze obrzędy według pór roku — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Obrz%C4%99dowo%C5%9B%C4%87_doroczna"
+    ]
+  }
+}
