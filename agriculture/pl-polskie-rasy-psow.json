@@ -1,0 +1,66 @@
+{
+  "id": "pl-polskie-rasy-psow",
+  "name": "Polskie rasy psów",
+  "title": "Polskie rasy psów",
+  "description": "Lista polskich ras psów z nazwą angielską i numerem wzorca FCI.",
+  "category": "agriculture",
+  "source": "https://pl.wikipedia.org/wiki/Polskie_rasy_psa",
+  "source_url": "https://pl.wikipedia.org/wiki/Polskie_rasy_psa",
+  "updated": "2026-12",
+  "record_count": 5,
+  "columns": [
+    {
+      "key": "breed_pl",
+      "label": "Breed Pl",
+      "type": "string"
+    },
+    {
+      "key": "breed_en",
+      "label": "Breed En",
+      "type": "string"
+    },
+    {
+      "key": "fci_standard_no",
+      "label": "Fci Standard No",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "breed_pl": "Chart polski",
+      "breed_en": "Polish Greyhound",
+      "fci_standard_no": "333"
+    },
+    {
+      "breed_pl": "Gończy polski",
+      "breed_en": "Polish Hunting Dog",
+      "fci_standard_no": "354"
+    },
+    {
+      "breed_pl": "Ogar polski",
+      "breed_en": "Polish Hound",
+      "fci_standard_no": "52"
+    },
+    {
+      "breed_pl": "Owczarek podhalański",
+      "breed_en": "Polish Tatra Sheepdog",
+      "fci_standard_no": "252"
+    },
+    {
+      "breed_pl": "Polski owczarek nizinny",
+      "breed_en": "Polish Lowland Sheepdog",
+      "fci_standard_no": "251"
+    }
+  ],
+  "meta": {
+    "title": "Polskie rasy psów - Free Download",
+    "description": "Lista polskich ras psów z nazwą angielską i numerem wzorca FCI. Contains 5 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Polskie rasy psów | ListBase",
+    "seo_description": "Download Polskie rasy psów — 5 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 5 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Polskie_rasy_psa"
+    ]
+  }
+}

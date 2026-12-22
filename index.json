@@ -1,12 +1,12 @@
 {
   "lang": "pl",
-  "generated": "2026-12-22T02:22:02.410Z",
-  "total_datasets": 648,
-  "total_records": 1101777,
+  "generated": "2026-12-22T02:22:06.037Z",
+  "total_datasets": 649,
+  "total_records": 1101782,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -270,6 +270,30 @@
         "xlsx": {
           "name": "pl-poglowie-zwierzat-wojewodztwa_PL.xlsx",
           "size": 7782
+        }
+      }
+    },
+    {
+      "id": "pl-polskie-rasy-psow",
+      "name": "Polskie rasy psów",
+      "category": "agriculture",
+      "record_count": 5,
+      "columns": [
+        "breed_pl",
+        "breed_en",
+        "fci_standard_no"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Polskie_rasy_psa",
+      "updated": "2026-12",
+      "size": 1892,
+      "files": {
+        "csv": {
+          "name": "pl-polskie-rasy-psow_PL.csv",
+          "size": 272
+        },
+        "xlsx": {
+          "name": "pl-polskie-rasy-psow_PL.xlsx",
+          "size": 6891
         }
       }
     },
