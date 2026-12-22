@@ -1,0 +1,324 @@
+{
+  "id": "pl-najwieksze-banki-w-polsce",
+  "name": "Największe banki działające w Polsce",
+  "title": "Największe banki działające w Polsce",
+  "description": "Lista największych banków działających w Polsce według aktywów, z inwestorem dominującym, rokiem powstania, zatrudnieniem i wskaźnikiem ROE.",
+  "category": "finance",
+  "source": "https://pl.wikipedia.org/wiki/Lista_banków_działających_w_Polsce",
+  "source_url": "https://pl.wikipedia.org/wiki/Lista_banków_działających_w_Polsce",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "string"
+    },
+    {
+      "key": "bank",
+      "label": "Bank",
+      "type": "string"
+    },
+    {
+      "key": "assets_bn_pln",
+      "label": "Assets Bn Pln",
+      "type": "number"
+    },
+    {
+      "key": "majority_investor",
+      "label": "Majority Investor",
+      "type": "string"
+    },
+    {
+      "key": "majority_share_pct",
+      "label": "Majority Share Pct",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "employees",
+      "label": "Employees",
+      "type": "string"
+    },
+    {
+      "key": "market_cap_bn_pln",
+      "label": "Market Cap Bn Pln",
+      "type": "string"
+    },
+    {
+      "key": "roe_pct",
+      "label": "Roe Pct",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": "1.",
+      "bank": "Powszechna Kasa Oszczędności Bank Polski (łącznie z Inteligo )",
+      "assets_bn_pln": "473",
+      "majority_investor": "Skarb Państwa",
+      "majority_share_pct": "29,43",
+      "founded": "1919",
+      "employees": "25 400",
+      "market_cap_bn_pln": "45,42",
+      "roe_pct": "16,0"
+    },
+    {
+      "rank": "2.",
+      "bank": "Bank Polska Kasa Opieki",
+      "assets_bn_pln": "310",
+      "majority_investor": "PZU",
+      "majority_share_pct": "20,00",
+      "founded": "1929",
+      "employees": "12 734",
+      "market_cap_bn_pln": "33,00",
+      "roe_pct": "25,2"
+    },
+    {
+      "rank": "3.",
+      "bank": "Erste Bank Polska",
+      "assets_bn_pln": "278",
+      "majority_investor": "Erste Group",
+      "majority_share_pct": "69,34",
+      "founded": "1988",
+      "employees": "9700",
+      "market_cap_bn_pln": "56,10",
+      "roe_pct": "19,3"
+    },
+    {
+      "rank": "4.",
+      "bank": "mBank",
+      "assets_bn_pln": "200",
+      "majority_investor": "Commerzbank AG",
+      "majority_share_pct": "69,25",
+      "founded": "1986",
+      "employees": "6738",
+      "market_cap_bn_pln": "13,41",
+      "roe_pct": "11,9"
+    },
+    {
+      "rank": "5.",
+      "bank": "ING Bank Śląski",
+      "assets_bn_pln": "187",
+      "majority_investor": "ING Groep",
+      "majority_share_pct": "75,00",
+      "founded": "1988",
+      "employees": "8700",
+      "market_cap_bn_pln": "42,97",
+      "roe_pct": "13,6"
+    },
+    {
+      "rank": "6.",
+      "bank": "BNP Paribas Bank Polska",
+      "assets_bn_pln": "132",
+      "majority_investor": "BNP Paribas",
+      "majority_share_pct": "88,33",
+      "founded": "1975",
+      "employees": "8504",
+      "market_cap_bn_pln": "7,97",
+      "roe_pct": "1,5"
+    },
+    {
+      "rank": "7.",
+      "bank": "Bank Millennium",
+      "assets_bn_pln": "97",
+      "majority_investor": "Banco Comercial Portugues",
+      "majority_share_pct": "50,10",
+      "founded": "1989",
+      "employees": "6942",
+      "market_cap_bn_pln": "5,65",
+      "roe_pct": "13,8"
+    },
+    {
+      "rank": "8.",
+      "bank": "Alior Bank",
+      "assets_bn_pln": "86",
+      "majority_investor": "PZU",
+      "majority_share_pct": "31,91",
+      "founded": "2008",
+      "employees": "b.d.",
+      "market_cap_bn_pln": "11,93",
+      "roe_pct": "26,2"
+    },
+    {
+      "rank": "9.",
+      "bank": "Bank Handlowy w Warszawie",
+      "assets_bn_pln": "72",
+      "majority_investor": "Citibank Overseas Investment Corporation",
+      "majority_share_pct": "75,00",
+      "founded": "1870",
+      "employees": "2965",
+      "market_cap_bn_pln": "14,09",
+      "roe_pct": "30,7"
+    },
+    {
+      "rank": "10.",
+      "bank": "VeloBank",
+      "assets_bn_pln": "47",
+      "majority_investor": "Promontoria Holding 418 B.V.",
+      "majority_share_pct": "100",
+      "founded": "2022",
+      "employees": "b.d.",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "b.d."
+    },
+    {
+      "rank": "11.",
+      "bank": "Credit Agricole Bank Polska",
+      "assets_bn_pln": "34",
+      "majority_investor": "Credit Agricole",
+      "majority_share_pct": "75,00",
+      "founded": "1991",
+      "employees": "b.d.",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "b.d."
+    },
+    {
+      "rank": "12.",
+      "bank": "Deutsche Bank Polska",
+      "assets_bn_pln": "28",
+      "majority_investor": "Deutsche Bank",
+      "majority_share_pct": "100,00",
+      "founded": "1991",
+      "employees": "318",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "(-32,1)"
+    },
+    {
+      "rank": "13.",
+      "bank": "SGB-Bank",
+      "assets_bn_pln": "27",
+      "majority_investor": "174 banki spółdzielcze zrzeszone w SGB",
+      "majority_share_pct": "93,05",
+      "founded": "1992",
+      "employees": "669",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "3,1"
+    },
+    {
+      "rank": "14.",
+      "bank": "Bank Polskiej Spółdzielczości",
+      "assets_bn_pln": "27",
+      "majority_investor": "307 banków spółdzielczych zrzeszone w BPS",
+      "majority_share_pct": "74,50",
+      "founded": "2002",
+      "employees": "724",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "3,7"
+    },
+    {
+      "rank": "15.",
+      "bank": "Bank Ochrony Środowiska",
+      "assets_bn_pln": "22",
+      "majority_investor": "NFOŚiGW",
+      "majority_share_pct": "58,05",
+      "founded": "1991",
+      "employees": "1239",
+      "market_cap_bn_pln": "1,6",
+      "roe_pct": "5,3"
+    },
+    {
+      "rank": "16.",
+      "bank": "Santander Consumer Bank",
+      "assets_bn_pln": "17",
+      "majority_investor": "Santander Consumer Finance",
+      "majority_share_pct": "60,00",
+      "founded": "2002",
+      "employees": "1335",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "9,7"
+    },
+    {
+      "rank": "17.",
+      "bank": "Bank BPH",
+      "assets_bn_pln": "14",
+      "majority_investor": "GE Investments Poland",
+      "majority_share_pct": "99,40",
+      "founded": "1988",
+      "employees": "191",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "(-124,5)"
+    },
+    {
+      "rank": "18.",
+      "bank": "Bank Pocztowy",
+      "assets_bn_pln": "9",
+      "majority_investor": "Poczta Polska",
+      "majority_share_pct": "74,99",
+      "founded": "1990",
+      "employees": "1116",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "49,5"
+    },
+    {
+      "rank": "19.",
+      "bank": "Nest Bank",
+      "assets_bn_pln": "6",
+      "majority_investor": "Porto Group Holdings Limited",
+      "majority_share_pct": "100,00",
+      "founded": "1995",
+      "employees": "844",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "8,2"
+    },
+    {
+      "rank": "20.",
+      "bank": "Toyota Bank Polska",
+      "assets_bn_pln": "4",
+      "majority_investor": "Toyota Kreditbank GmbH",
+      "majority_share_pct": "100,00",
+      "founded": "2000",
+      "employees": "135",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "10,6"
+    },
+    {
+      "rank": "21.",
+      "bank": "DNB Bank Polska",
+      "assets_bn_pln": "4",
+      "majority_investor": "DNB Bank ASA",
+      "majority_share_pct": "100,00",
+      "founded": "2001",
+      "employees": "132",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "b.d."
+    },
+    {
+      "rank": "22.",
+      "bank": "Bank Nowy",
+      "assets_bn_pln": "2",
+      "majority_investor": "Wielkopolska Spółdzielnia Nowa",
+      "majority_share_pct": "100,00",
+      "founded": "2020",
+      "employees": "b.d.",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "b.d."
+    },
+    {
+      "rank": "23.",
+      "bank": "Plus Bank",
+      "assets_bn_pln": "1",
+      "majority_investor": "Karswell Ltd",
+      "majority_share_pct": "39,61",
+      "founded": "1991",
+      "employees": "86",
+      "market_cap_bn_pln": "b.d.",
+      "roe_pct": "84,6"
+    }
+  ],
+  "meta": {
+    "title": "Największe banki działające w Polsce - Free Download",
+    "description": "Lista największych banków działających w Polsce według aktywów, z inwestorem dominującym, rokiem powstania, zatrudnieniem i wskaźnikiem ROE. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Największe banki działające w Polsce | ListBase",
+    "seo_description": "Download Największe banki działające w Polsce — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Lista_banków_działających_w_Polsce"
+    ]
+  }
+}

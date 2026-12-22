@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-21T02:24:32.962Z",
-  "total_datasets": 647,
-  "total_records": 1101754,
+  "generated": "2026-12-22T02:22:02.410Z",
+  "total_datasets": 648,
+  "total_records": 1101777,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -2316,6 +2316,36 @@
         "xlsx": {
           "name": "pl-ministrowie-finansow_PL.xlsx",
           "size": 8913
+        }
+      }
+    },
+    {
+      "id": "pl-najwieksze-banki-w-polsce",
+      "name": "Największe banki działające w Polsce",
+      "category": "finance",
+      "record_count": 23,
+      "columns": [
+        "rank",
+        "bank",
+        "assets_bn_pln",
+        "majority_investor",
+        "majority_share_pct",
+        "founded",
+        "employees",
+        "market_cap_bn_pln",
+        "roe_pct"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Lista_banków_działających_w_Polsce",
+      "updated": "2026-12",
+      "size": 9028,
+      "files": {
+        "csv": {
+          "name": "pl-najwieksze-banki-w-polsce_PL.csv",
+          "size": 2208
+        },
+        "xlsx": {
+          "name": "pl-najwieksze-banki-w-polsce_PL.xlsx",
+          "size": 8711
         }
       }
     },
