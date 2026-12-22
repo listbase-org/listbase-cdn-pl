@@ -1,0 +1,281 @@
+{
+  "id": "pl-tradycyjne-potrawy-kuchni-polskiej",
+  "name": "Tradycyjne i współczesne potrawy kuchni polskiej",
+  "title": "Tradycyjne i współczesne potrawy kuchni polskiej",
+  "description": "Lista tradycyjnych oraz współczesnych potraw kuchni polskiej wraz z krótkimi opisami.",
+  "category": "food",
+  "source": "https://pl.wikipedia.org/wiki/Kuchnia_polska",
+  "source_url": "https://pl.wikipedia.org/wiki/Kuchnia_polska",
+  "updated": "2026-12",
+  "record_count": 48,
+  "columns": [
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "dish",
+      "label": "Dish",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "group": "tradycyjne",
+      "dish": "baba (babka) wielkanocna",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "barszcz czerwony",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "zupy z zakwasem z mąki: żurek , barszcz biały, zalewajka",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "bigos",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "chłodnik litewski",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "czernina",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "faworki",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "grochówka",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "galareta drobiowa lub wieprzowa",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "jarzyny po polsku ( à la polonaise )",
+      "description": "warzywa gotowane w wodzie, podawane z bułką tartą zarumienioną na maśle"
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "karp , sandacz po polsku , węgorz i inne ryby słodkowodne",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "kapusta kiszona i ogórek kiszony",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "kapuśniak",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "kasza gryczana i rozmaite inne kasze",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "kaszanka",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "kluski",
+      "description": "także pyzy i kołduny (np. z kiszoną kapustą, jagodami, twarogiem czy skwarkami)"
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "kompot",
+      "description": "chłodny napój owocowy"
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "kopytka",
+      "description": "rodzaj klusek"
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "kutia",
+      "description": "jadana dziś głównie na Wigilię"
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "makowiec",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "mazurki",
+      "description": "jadane dziś głównie na Wielkanoc"
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "nalewka",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "pączki",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "piernik",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "pierogi",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "racuchy",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "rolada",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "rosół z kością lub bez, gotowany wywar na mięsie lub z samych warzyw",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "szary sos polski",
+      "description": "znany pod tą nazwą w całej Europie XVII w."
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "wątroba siekana smażona",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "zupa grzybowa",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "zupa ogórkowa",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne",
+      "dish": "zupa szczawiowa",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "befsztyk tatarski",
+      "description": "popularna potrawa z surowego mięsa"
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "golonka gotowana",
+      "description": "popularna także w Niemczech (zwana Schweinehaxe )"
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "gulasz",
+      "description": "i inne potrawy z papryką, znane z Węgier i Bałkanów"
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "flaczki",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "kalafior gotowany, podawany z zasmażką z masła i bułki tartej (patrz: jarzyny po polsku )",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "mizeria",
+      "description": "pochodząca z Francji, podawana do kurczaka smażonego lub pieczonego"
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "naleśniki",
+      "description": "potrawa wykształcona pod wpływem francuskim z dawnych placków i podpłomyków"
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "kotlet schabowy w panierce, podawany z warzywami i ziemniakami (podobny do sznycla wiedeńskiego)",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "spaghetti i makarony włoskie",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "ryż pieczony na słodko z jabłkami i cynamonem",
+      "description": ""
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "stek",
+      "description": "pochodzący z Francji"
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "szpekuchy",
+      "description": "potrawa kuchni kresowej, pieczone pierożki ze smalcem ,"
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "sztuka mięsa z sosem",
+      "description": "gotowana wołowina podawana w sosie chrzanowym"
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "ziemniaki",
+      "description": "we wszelkich postaciach (gotowane, smażone, także kluski i placki), które przeważnie zastąpiły kasze"
+    },
+    {
+      "group": "tradycyjne – wpływy obce",
+      "dish": "zupa pomidorowa",
+      "description": "zupa włoska, często z polskimi kluskami lanymi albo z ryżem czy makaronem"
+    }
+  ],
+  "meta": {
+    "title": "Tradycyjne i współczesne potrawy kuchni polskiej - Free Download",
+    "description": "Lista tradycyjnych oraz współczesnych potraw kuchni polskiej wraz z krótkimi opisami. Contains 48 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tradycyjne i współczesne potrawy kuchni polskiej | ListBase",
+    "seo_description": "Download Tradycyjne i współczesne potrawy kuchni polskiej — 48 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 48 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Kuchnia_polska"
+    ]
+  }
+}
