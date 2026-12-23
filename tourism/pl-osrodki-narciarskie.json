@@ -1,0 +1,514 @@
+{
+  "id": "pl-osrodki-narciarskie",
+  "name": "Ośrodki narciarskie w Polsce",
+  "title": "Ośrodki narciarskie w Polsce",
+  "description": "Ośrodki narciarskie w Polsce według województw, powiatów i gmin.",
+  "category": "tourism",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 78,
+  "columns": [
+    {
+      "key": "Województwo",
+      "label": "WojewóDztwo",
+      "type": "string"
+    },
+    {
+      "key": "Powiat",
+      "label": "Powiat",
+      "type": "string"
+    },
+    {
+      "key": "Gmina",
+      "label": "Gmina",
+      "type": "string"
+    },
+    {
+      "key": "Nazwa ośrodka narciarskiego",
+      "label": "Nazwa OśRodka Narciarskiego",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "Województwo": "dolnośląskie",
+      "Powiat": "karkonoski",
+      "Gmina": "Szklarska Poręba",
+      "Nazwa ośrodka narciarskiego": "Szrenica Ski Arena"
+    },
+    {
+      "Województwo": "dolnośląskie",
+      "Powiat": "karkonoski",
+      "Gmina": "Karpacz",
+      "Nazwa ośrodka narciarskiego": "Kompleks Narciarski Kopa w Karpaczu"
+    },
+    {
+      "Województwo": "dolnośląskie",
+      "Powiat": "karkonoski",
+      "Gmina": "Karpacz",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Biały Jar w Karpaczu"
+    },
+    {
+      "Województwo": "dolnośląskie",
+      "Powiat": "kłodzki",
+      "Gmina": "Stronie Śląskie",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarski Czarna Góra"
+    },
+    {
+      "Województwo": "dolnośląskie",
+      "Powiat": "kłodzki",
+      "Gmina": "Stronie Śląskie",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Kamienica"
+    },
+    {
+      "Województwo": "dolnośląskie",
+      "Powiat": "kłodzki",
+      "Gmina": "Duszniki-Zdrój",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Zieleniec"
+    },
+    {
+      "Województwo": "dolnośląskie",
+      "Powiat": "lubański",
+      "Gmina": "Świeradów-Zdrój",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Ski & Sun Świeradów-Zdrój"
+    },
+    {
+      "Województwo": "dolnośląskie",
+      "Powiat": "wałbrzyski",
+      "Gmina": "Boguszów-Gorce",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Sportowo-Rekreacyjny Góra Dzikowiec w Boguszowie-Gorcach"
+    },
+    {
+      "Województwo": "lubelskie",
+      "Powiat": "janowski",
+      "Gmina": "Chrzanów",
+      "Nazwa ośrodka narciarskiego": "Narciarski Raj w Chrzanowie"
+    },
+    {
+      "Województwo": "łódzkie",
+      "Powiat": "radomszczański",
+      "Gmina": "Kamieńsk",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Sportu i Rekreacji Góra Kamieńsk"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "gorlicki",
+      "Gmina": "Sękowa",
+      "Nazwa ośrodka narciarskiego": "SkiPark Magura na Magurze Małastowskiej"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "limanowski",
+      "Gmina": "Laskowa",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Laskowa-Kamionna"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "limanowski",
+      "Gmina": "Limanowa",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Limanowa-Ski"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "limanowski",
+      "Gmina": "Mszana Dolna",
+      "Nazwa ośrodka narciarskiego": "Kasina Ski & Bike Park w Kasinie Wielkiej"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "limanowski",
+      "Gmina": "Niedźwiedź",
+      "Nazwa ośrodka narciarskiego": "Ostoja Górska Koninki w Porębie Wielkiej"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "myślenicki",
+      "Gmina": "Myślenice",
+      "Nazwa ośrodka narciarskiego": "Sport Arena Myślenice"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "myślenicki",
+      "Gmina": "Sułkowice",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Szklana Góra Ski w Harbutowicach"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "nowosądecki",
+      "Gmina": "Krynica Zdrój",
+      "Nazwa ośrodka narciarskiego": "Słotwiny Arena Ski & Bike Park w Krynicy"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "nowosądecki",
+      "Gmina": "Krynica Zdrój",
+      "Nazwa ośrodka narciarskiego": "Kompleks Narciarski Słotwiny w Krynicy"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "nowosądecki",
+      "Gmina": "Krynica Zdrój",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarski Henryk-Ski w Krynicy"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "nowosądecki",
+      "Gmina": "Krynica Zdrój",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Jaworzyna Krynicka"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "nowosądecki",
+      "Gmina": "Krynica Zdrój",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Tylicz"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "nowosądecki",
+      "Gmina": "Krynica Zdrój",
+      "Nazwa ośrodka narciarskiego": "Centrum Narciarskie Master-Ski w Tyliczu"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "nowosądecki",
+      "Gmina": "Piwniczna-Zdrój - Muszyna",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Dwie Doliny Muszyna-Wierchomla"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "nowosądecki",
+      "Gmina": "Rytro",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarsko-Rekreacyjny Ryterski Raj w Rytrze"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "nowotarski",
+      "Gmina": "Czorsztyn",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarski Czorsztyn-Ski w Kluszkowcach"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "nowotarski",
+      "Gmina": "Spytkowice",
+      "Nazwa ośrodka narciarskiego": "Kompleks Beskid Spytkowice"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "nowotarski",
+      "Gmina": "Szczawnica",
+      "Nazwa ośrodka narciarskiego": "Arena Narciarska Jaworki-Homole"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "nowotarski",
+      "Gmina": "Szczawnica",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Palenica w Szczawnicy"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "suski",
+      "Gmina": "Zawoja",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Turystyczno-Narciarski Mosorny Groń w Zawoi"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Bukowina Tatrzańska",
+      "Nazwa ośrodka narciarskiego": "Wyciągi Narciarskie Bania w Białce Tatrzańskiej"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Bukowina Tatrzańska",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Kaniówka w Białce Tatrzańskiej"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Bukowina Tatrzańska",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarski Kotelnica Białczańska w Białce Tatrzańskiej"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Bukowina Tatrzańska",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Rusiń-ski w Bukowinie Tatrzańskiej"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Bukowina Tatrzańska",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Turnia w Bukowinie Tatrzańskiej"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Bukowina Tatrzańska",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Grapa-Litwinka w Czarnej Górze"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Bukowina Tatrzańska",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarski Koziniec w Czarnej Górze"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Bukowina Tatrzańska",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Jurgów"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Kościelisko",
+      "Nazwa ośrodka narciarskiego": "Butorowy Wierch"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Kościelisko",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Witów-Ski w Witowie"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Poronin",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Małe Ciche"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Poronin",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Suche"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Zakopane",
+      "Nazwa ośrodka narciarskiego": "Kasprowy Wierch"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Zakopane",
+      "Nazwa ośrodka narciarskiego": "Gubałówka"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Zakopane",
+      "Nazwa ośrodka narciarskiego": "Centrum Narciarskie Nosal w Zakopanem"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Zakopane",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarsko-Rekreacyjny Harenda w Zakopanem"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "tatrzański",
+      "Gmina": "Zakopane",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Polana Szymoszkowa w Zakopanem"
+    },
+    {
+      "Województwo": "małopolskie",
+      "Powiat": "wadowicki",
+      "Gmina": "Andrychów",
+      "Nazwa ośrodka narciarskiego": "Ośrodek narciarski Czarny Groń w Rzykach"
+    },
+    {
+      "Województwo": "mazowieckie",
+      "Powiat": "Warszawa",
+      "Gmina": "Warszawa",
+      "Nazwa ośrodka narciarskiego": "Całoroczny Stok Narciarski Szczęśliwice"
+    },
+    {
+      "Województwo": "podkarpackie",
+      "Powiat": "bieszczadzki",
+      "Gmina": "Ustrzyki Dolne",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Laworta w Ustrzykach Dolnych"
+    },
+    {
+      "Województwo": "podkarpackie",
+      "Powiat": "krośnieński",
+      "Gmina": "Rymanów",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Sportów Zimowych KiczeraSki w Puławach Górnych"
+    },
+    {
+      "Województwo": "podkarpackie",
+      "Powiat": "Przemyśl",
+      "Gmina": "Przemyśl",
+      "Nazwa ośrodka narciarskiego": "Przemyski Ośrodek Sportu i Rekreacji"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "bielski",
+      "Gmina": "Bielsko-Biała",
+      "Nazwa ośrodka narciarskiego": "Bielsko-Bialski Ośrodek Rekreacyjno-Narciarski „Dębowiec”"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "bielski",
+      "Gmina": "Bielsko-Biała",
+      "Nazwa ośrodka narciarskiego": "Kolej gondolowa na Szyndzielnię"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "bielski",
+      "Gmina": "Szczyrk",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarski COS OPO w Szczyrku"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "bielski",
+      "Gmina": "Szczyrk",
+      "Nazwa ośrodka narciarskiego": "Szczyrk Mountain Resort"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "bielski",
+      "Gmina": "Szczyrk",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarski Beskid Sport Arena w Szczyrku"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "cieszyński",
+      "Gmina": "Istebna",
+      "Nazwa ośrodka narciarskiego": "Kompleks Zagroń Istebna"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "cieszyński",
+      "Gmina": "Istebna",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarski Złoty Groń w Istebnej"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "cieszyński",
+      "Gmina": "Ustroń",
+      "Nazwa ośrodka narciarskiego": "Ośrodek narciarski Kolej Linowa Czantoria w Ustroniu"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "cieszyński",
+      "Gmina": "Ustroń",
+      "Nazwa ośrodka narciarskiego": "Kolej Linowa Palenica w Ustroniu"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "cieszyński",
+      "Gmina": "Ustroń",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Poniwiec Mała Czantoria w Ustroniu"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "cieszyński",
+      "Gmina": "Wisła",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Cieńków w Wiśle"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "cieszyński",
+      "Gmina": "Wisła",
+      "Nazwa ośrodka narciarskiego": "Wyciągi Narciarskie Klepki Wisła Malinka"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "cieszyński",
+      "Gmina": "Wisła",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarski Nowa Osada w Wiśle"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "cieszyński",
+      "Gmina": "Wisła",
+      "Nazwa ośrodka narciarskiego": "Skolnity Ski & Bike Park w Wiśle"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "cieszyński",
+      "Gmina": "Wisła",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Soszów w Wiśle"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "cieszyński",
+      "Gmina": "Wisła",
+      "Nazwa ośrodka narciarskiego": "Stacja narciarska Stok w Wiśle"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "cieszyński",
+      "Gmina": "Wisła",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarski Stożek w Wiśle"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "żywiecki",
+      "Gmina": "Czernichów",
+      "Nazwa ośrodka narciarskiego": "Góra Żar w Międzybrodziu Żywieckim"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "żywiecki",
+      "Gmina": "Jeleśnia",
+      "Nazwa ośrodka narciarskiego": "Ośrodek Narciarski Pilsko w Korbielowie"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "żywiecki",
+      "Gmina": "Jeleśnia",
+      "Nazwa ośrodka narciarskiego": "Kolej Baba w Korbielowie Kamiennej"
+    },
+    {
+      "Województwo": "śląskie",
+      "Powiat": "żywiecki",
+      "Gmina": "Rajcza",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Zwardoń Ski"
+    },
+    {
+      "Województwo": "świętokrzyskie",
+      "Powiat": "ostrowiecki",
+      "Gmina": "Bałtów",
+      "Nazwa ośrodka narciarskiego": "Stacja Narciarska Szwajcaria Bałtowska"
+    },
+    {
+      "Województwo": "warmińsko-mazurskie",
+      "Powiat": "gołdapski",
+      "Gmina": "Gołdap",
+      "Nazwa ośrodka narciarskiego": "Centrum Sportowo-Rekreacyjne Piękna Góra w Gołdapi"
+    },
+    {
+      "Województwo": "warmińsko-mazurskie",
+      "Powiat": "mrągowski",
+      "Gmina": "Mikołajki",
+      "Nazwa ośrodka narciarskiego": "Stok narciarski GołębiewSKI w Mikołajkach"
+    },
+    {
+      "Województwo": "wielkopolskie",
+      "Powiat": "Poznań",
+      "Gmina": "Poznań",
+      "Nazwa ośrodka narciarskiego": "Całoroczne Centrum Narciarstwa MaltaSki"
+    },
+    {
+      "Województwo": "wielkopolskie",
+      "Powiat": "chodzieski",
+      "Gmina": "Chodzież",
+      "Nazwa ośrodka narciarskiego": "Stok Narciarski ChodzieSki"
+    }
+  ],
+  "meta": {
+    "title": "Ośrodki narciarskie w Polsce - Free Download",
+    "description": "Ośrodki narciarskie w Polsce według województw, powiatów i gmin. Contains 78 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ośrodki narciarskie w Polsce | ListBase",
+    "seo_description": "Download Ośrodki narciarskie w Polsce — 78 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 78 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

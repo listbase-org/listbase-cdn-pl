@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-23T02:32:00.076Z",
-  "total_datasets": 651,
-  "total_records": 1101971,
+  "generated": "2026-12-23T02:32:12.040Z",
+  "total_datasets": 652,
+  "total_records": 1102049,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -16808,6 +16808,31 @@
         "xlsx": {
           "name": "pl-ogrody-zoologiczne_PL.xlsx",
           "size": 7300
+        }
+      }
+    },
+    {
+      "id": "pl-osrodki-narciarskie",
+      "name": "Ośrodki narciarskie w Polsce",
+      "category": "tourism",
+      "record_count": 78,
+      "columns": [
+        "Województwo",
+        "Powiat",
+        "Gmina",
+        "Nazwa ośrodka narciarskiego"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 16163,
+      "files": {
+        "csv": {
+          "name": "pl-osrodki-narciarskie_PL.csv",
+          "size": 6556
+        },
+        "xlsx": {
+          "name": "pl-osrodki-narciarskie_PL.xlsx",
+          "size": 9763
         }
       }
     },
