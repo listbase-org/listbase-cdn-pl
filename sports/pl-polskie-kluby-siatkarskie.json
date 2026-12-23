@@ -1,0 +1,746 @@
+{
+  "id": "pl-polskie-kluby-siatkarskie",
+  "name": "Polskie kluby siatkarskie",
+  "title": "Polskie kluby siatkarskie",
+  "description": "Polskie kluby siatkarskie: zespół, liga oraz informacja, czy drużyna jest męska czy żeńska.",
+  "category": "sports",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 141,
+  "columns": [
+    {
+      "key": "Zespół",
+      "label": "Zespół",
+      "type": "string"
+    },
+    {
+      "key": "Liga",
+      "label": "Liga",
+      "type": "string"
+    },
+    {
+      "key": "Męski/żeński",
+      "label": "MęSki/żEńSki",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "Zespół": "Aluron CMC Warta Zawiercie",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Asseco Resovia Rzeszów",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Barkom Każany Lwów",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "BOGDANKA LUK Lublin",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Indykpol AZS Olsztyn",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Inpost ChKS Chełm",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "JSW Jastrzębski Węgiel",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Cuprum Stilon Gorzów",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "PGE GiEK Skra Bełchatów",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "PGE Projekt Warszawa",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Steam Hemarpol Politechnika Częstochowa",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Ślepsk Malow Suwałki",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Energa Trefl Gdańsk",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "ZAKSA Kędzierzyn-Koźle",
+      "Liga": "PlusLiga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "BKS BOSTIK ZGO Bielsko-Biała",
+      "Liga": "Tauron Liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "ECO HARPOON LOS Nowy Dwór Mazowiecki",
+      "Liga": "Tauron Liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "PGE Grot Budowlani Łódź",
+      "Liga": "Tauron Liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Lotto Chemik Police",
+      "Liga": "Tauron Liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "ITA TOOLS STAL Mielec",
+      "Liga": "Tauron Liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "#VolleyWrocław",
+      "Liga": "Tauron Liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Developres Rzeszów",
+      "Liga": "Tauron Liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "ŁKS Commercecon Łódź",
+      "Liga": "Tauron Liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Metalkas Pałac Bydgoszcz",
+      "Liga": "Tauron Liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Moya Radomka Radom",
+      "Liga": "Tauron Liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Sokół & Hagric Mogilno",
+      "Liga": "Tauron Liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "UNI Opole",
+      "Liga": "Tauron Liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "BKS Bydgoszcz",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "CUK Anioły Toruń",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Karton-Pak Astra Nowa Sól",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "GKS Katowice",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "KKS Mickiewicz Kluczbork",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "KPS Siedlce",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Lechia Tomaszów Mazowiecki",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "MCKiS Jaworzno",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Necko Augustów",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Nowak-Mosty MKS Będzin",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Pierrot Czarni Radom",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "PSG Stal Nysa",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "PZL LEONARDO Avia Świdnik",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "SMS PZPS Spała",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Sparta Grodzisk Mazowiecki",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "TS BBTS Bielsko-Biała",
+      "Liga": "PLS 1. Liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Klub Siatkarski Piła",
+      "Liga": "I liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Energa MKS Kalisz",
+      "Liga": "I liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Credo Płomień Sosnowiec",
+      "Liga": "I liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "BAS Kombinat Budowlany Białystok",
+      "Liga": "I liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Karpaty - PANS Krosno",
+      "Liga": "I liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "KSG Warszawa",
+      "Liga": "I liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "PGE LTS Legionovia Legionowo",
+      "Liga": "I liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "NTSK PANS Komunalnik Nysa",
+      "Liga": "I liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "MKS COPCO Imielin",
+      "Liga": "I liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "PMKS Nike Węgrów",
+      "Liga": "I liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "SMS PZPS Szczyrk",
+      "Liga": "I liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "UJ CM Solna Wieliczka",
+      "Liga": "I liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "MLKS ABO Energy Gubin",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "PGE Akademia Siatkówki Stilon",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "AKS AZS UR Rzeszów",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "AT Jastrzębski Węgiel",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Avia Solar Sędziszów Małopolski",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "AZS AGH Kraków",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "AZS UWM Olsztyn",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Bugaj Volley Radomsko",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "DOFU Bielawianka-Bester Bielawa",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "KPS Chełmiec ANS AS Wałbrzych",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Eco-Team AZS UJD Stoelzle Częstochowa",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Enea Energetyk Poznań",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Enea KKS Kozienice",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Gwardia Wrocław",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Elektromet Huragan VC Błonie",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Ikar Legnica",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "IM Rekord Volley Jelcz-Laskowice",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Karpaty - PANS Krosno",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "UMKS Kęczanin Kęty",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "KPS Płock",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "KRISHOME Września",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Camper Wyszków",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Metro Family Warszawa",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Ogrobet Bejenka Budownictwo LUKS WILKI Wilczyn",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "MTS Międzyrzec Podlaski",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "MKS Andrychów",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "MKS Wisłok Strzyżów",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "MOS Wola Tramwaje Warszawskie",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "LOMS Joker Piła",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "ProNutiva SKK Belsk Duży",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "REA BAS Białystok",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "SMS PZPS Spała II",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "SPS Cargill Słupca",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "SPS Modeko Brzeg Dolny",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Stoczniowiec Politechnika Gdańska",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "SST Lubcza Racławówka",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "STS Olimpia Sulęcin",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "SUS Travel Elephant Trzebiatów",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "SwK KARTPOL Kobyłka",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Tarnovia Volleyball Tarnowo Podgórne",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "TKS Tychy",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Energa Trefl Gdańsk II",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "TS Volley Rybnik",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Volley Team Żychlin",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "BS Żagań WKS Sobieski Żagań",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "WKS Wieluń",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "Volley Hermes Dąbrowa Górnicza",
+      "Liga": "II liga",
+      "Męski/żeński": "męski"
+    },
+    {
+      "Zespół": "EWL #VolleyWrocław II",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "FETRA KSG AZS Warszawa",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "BIOFARM Szamotulanin Szamotuły",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Easy Wrap Volley Kobyłka",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Energa MKS Kalisz II",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Enea Energetyk Poznań",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Gedania Politechnika Gdańsk",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "GLKS Barycz Janków Przygodzki",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "JohnnyBros AZS Uniwersytet Gdański",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "UMKS Kęczanin Kęty",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Klub Sportowy Pajęczno",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "AZS AWF Varsovia Warszawa",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "AZS-AWF Wrocław",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "AZS Lublin",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Częstochowianka Częstochowa",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Marba Sędziszów Małopolski",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Pałac Bydgoszcz II",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Polonia Łaziska Górne",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "KSZO SMS Ostrowiec Świętokrzyski",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Amagraf Libero VIP Aleksandrów Łódzki",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "MBS WTS Solna Wieliczka II",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "MKS Chełmiec Wodociągi Wałbrzych",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "MKS Maraton Krzeszowice",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "MKS MOS Płomień Sosnowiec",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "MKS MOS Wieliczka",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "MKS Paradiso Łańcut",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "MUKS Krótka Mysiadło",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "MUKS Poprad Stary Sącz",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "MUKS Sari Żory",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Skarpa Toruń",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "SMS Ostrów Łaskovia Łask",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "SMS PZPS Szczyrk",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "TKS Tomasovia Tomaszów Lubelski",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "Rockfin TSS Gdańsk",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "UKS SMS Police",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "UKS \"Sokół 43\" AZS AWF Katowice",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "UKS ZSMS Poznań",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "TPS Bielsk Podlaski",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "WSKonsorcjum UKS OPP Powiat Kołobrzeski",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    },
+    {
+      "Zespół": "ŁKS AZS UMED Łódź",
+      "Liga": "II liga",
+      "Męski/żeński": "żeński"
+    }
+  ],
+  "meta": {
+    "title": "Polskie kluby siatkarskie - Free Download",
+    "description": "Polskie kluby siatkarskie: zespół, liga oraz informacja, czy drużyna jest męska czy żeńska. Contains 141 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Polskie kluby siatkarskie | ListBase",
+    "seo_description": "Download Polskie kluby siatkarskie — 141 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 141 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

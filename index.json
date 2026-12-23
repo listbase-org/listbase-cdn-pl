@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-22T02:22:10.137Z",
-  "total_datasets": 650,
-  "total_records": 1101830,
+  "generated": "2026-12-23T02:32:00.076Z",
+  "total_datasets": 651,
+  "total_records": 1101971,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -15537,6 +15537,30 @@
         "xlsx": {
           "name": "pl-plebiscyt-przegladu-sportowego-zwyciezcy_PL.xlsx",
           "size": 9177
+        }
+      }
+    },
+    {
+      "id": "pl-polskie-kluby-siatkarskie",
+      "name": "Polskie kluby siatkarskie",
+      "category": "sports",
+      "record_count": 141,
+      "columns": [
+        "Zespół",
+        "Liga",
+        "Męski/żeński"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 17932,
+      "files": {
+        "csv": {
+          "name": "pl-polskie-kluby-siatkarskie_PL.csv",
+          "size": 6565
+        },
+        "xlsx": {
+          "name": "pl-polskie-kluby-siatkarskie_PL.xlsx",
+          "size": 10748
         }
       }
     },
