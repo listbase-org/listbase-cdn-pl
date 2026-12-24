@@ -1,0 +1,338 @@
+{
+  "id": "pl-biogazownie",
+  "name": "Biogazownie w Polsce",
+  "title": "Biogazownie w Polsce",
+  "description": "Lista biogazowni w Polsce z mocą, lokalizacją, rokiem uruchomienia i produkcją gazu.",
+  "category": "environment",
+  "source": "https://pl.wikipedia.org/wiki/Lista_biogazowni_w_Polsce",
+  "source_url": "https://pl.wikipedia.org/wiki/Lista_biogazowni_w_Polsce",
+  "updated": "2026-12",
+  "record_count": 41,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "gas_production",
+      "label": "Gas Production",
+      "type": "string"
+    },
+    {
+      "key": "capacity",
+      "label": "Capacity",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "year_commissioned",
+      "label": "Year Commissioned",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Biogazownia w Drzonowie",
+      "gas_production": "",
+      "capacity": "1 MW",
+      "location": "Drzonowo",
+      "year_commissioned": "w budowie"
+    },
+    {
+      "name": "Biogazownia w Rzeczycach",
+      "gas_production": "",
+      "capacity": "1 MW - 2 MW",
+      "location": "Rzeczyce (województwo śląskie)",
+      "year_commissioned": "w budowie"
+    },
+    {
+      "name": "Biogazownia w Siedliszczkach",
+      "gas_production": "",
+      "capacity": "0,99 MW",
+      "location": "Siedliszczki (powiat świdnicki)",
+      "year_commissioned": "2011"
+    },
+    {
+      "name": "Biogazownia w Łebczu",
+      "gas_production": "",
+      "capacity": "",
+      "location": "Łebcz",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Mełnie",
+      "gas_production": "",
+      "capacity": "1.6 MW",
+      "location": "Mełno (powiat grudziądzki)",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Kożanówce",
+      "gas_production": "",
+      "capacity": "",
+      "location": "Kożanówka (gmina Rossosz)",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Przypisówce",
+      "gas_production": "",
+      "capacity": "",
+      "location": "Przypisówka",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Łęgutach",
+      "gas_production": "",
+      "capacity": "",
+      "location": "Łęguty",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Buczku",
+      "gas_production": "",
+      "capacity": "1,67 MW",
+      "location": "Buczek (powiat świecki)",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Szarleju",
+      "gas_production": "",
+      "capacity": "3,2 MW",
+      "location": "Szarlej (województwo kujawsko-pomorskie)",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Konopnicy",
+      "gas_production": "",
+      "capacity": "1,99 MW",
+      "location": "Konopnica (powiat rawski)",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Borzęciczkach",
+      "gas_production": "",
+      "capacity": "1 MW",
+      "location": "",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Gorzesławiu",
+      "gas_production": "",
+      "capacity": "1,6 MW",
+      "location": "",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Uhninie",
+      "gas_production": "",
+      "capacity": "1,27 MW",
+      "location": "",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Skarżynie",
+      "gas_production": "",
+      "capacity": "1,56 MW",
+      "location": "",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Łanach Wielkich",
+      "gas_production": "",
+      "capacity": "0,526 MWe i 0,540 MWt",
+      "location": "",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Żórawinie",
+      "gas_production": "",
+      "capacity": "2,0 MW",
+      "location": "Żerniki Wielkie (gmina: Żórawina, powiat: wrocławski, województwo: dolnośląskie)",
+      "year_commissioned": "2014"
+    },
+    {
+      "name": "Biogazownia w Zalesiu",
+      "gas_production": "",
+      "capacity": "1 MW",
+      "location": "",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Wojnowie",
+      "gas_production": "",
+      "capacity": "0,5 MWe",
+      "location": "",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Kostkowicach",
+      "gas_production": "",
+      "capacity": "0,6 MW",
+      "location": "",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Giżynie",
+      "gas_production": "",
+      "capacity": "1,063 MWe i 1,103 MWt",
+      "location": "",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Grzmiącej",
+      "gas_production": "",
+      "capacity": "1,6 MWe i 1,6 MWt",
+      "location": "",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Kalsku",
+      "gas_production": "",
+      "capacity": "0,996 MWe i 0,920 MWt",
+      "location": "",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Świdnicy",
+      "gas_production": "",
+      "capacity": "0,9 MWe i 1,1 MWt",
+      "location": "",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Piekoszowie",
+      "gas_production": "",
+      "capacity": "1 MWe",
+      "location": "Piekoszów",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Boleszynie",
+      "gas_production": "",
+      "capacity": "1 MWe",
+      "location": "Boleszyn (województwo warmińsko-mazurskie)",
+      "year_commissioned": "2011/2012"
+    },
+    {
+      "name": "Biogazownia w Świelinie",
+      "gas_production": "",
+      "capacity": "0,625 MWe i 0,686 MWt",
+      "location": "Świelino",
+      "year_commissioned": "2010"
+    },
+    {
+      "name": "Biogazownia w Uniechówku",
+      "gas_production": "",
+      "capacity": "1,063 MWe i 1,2 MWt",
+      "location": "Uniechówek",
+      "year_commissioned": "2011"
+    },
+    {
+      "name": "Biogazownia w Skrzatuszu",
+      "gas_production": "",
+      "capacity": "0,526 MWe i 0,5 MWt",
+      "location": "Skrzatusz",
+      "year_commissioned": "2011"
+    },
+    {
+      "name": "Biogazownia w Niedoradzu",
+      "gas_production": "",
+      "capacity": "0,252 MWe i 0,291 MWe",
+      "location": "Niedoradz",
+      "year_commissioned": "2009"
+    },
+    {
+      "name": "Biogazownia w Nacławiu",
+      "gas_production": "",
+      "capacity": "0,625 MWe i 0,692 MWt",
+      "location": "Nacław (województwo zachodniopomorskie)",
+      "year_commissioned": "2010"
+    },
+    {
+      "name": "Biogazownia w Płaszczycy",
+      "gas_production": "",
+      "capacity": "0,625 MWe i 0,692 MWt",
+      "location": "Płaszczyca",
+      "year_commissioned": "2008"
+    },
+    {
+      "name": "Biogazownia w Pawłówku",
+      "gas_production": "",
+      "capacity": "0,946 MWe i 1,034 MWt",
+      "location": "Pawłówko (powiat człuchowski)",
+      "year_commissioned": "2005"
+    },
+    {
+      "name": "Biogazownia w Koczale",
+      "gas_production": "",
+      "capacity": "2,126 MWe",
+      "location": "Koczała",
+      "year_commissioned": ""
+    },
+    {
+      "name": "Biogazownia w Liszkowie",
+      "gas_production": "",
+      "capacity": "2,1 MWe",
+      "location": "Liszkowo (województwo kujawsko-pomorskie)",
+      "year_commissioned": "2009"
+    },
+    {
+      "name": "Biogazownia w Jarnołtowie",
+      "gas_production": "",
+      "capacity": "0,250 MW",
+      "location": "Jarnołtowo",
+      "year_commissioned": "2015"
+    },
+    {
+      "name": "Biogazownia w GOŚ Łódź",
+      "gas_production": "",
+      "capacity": "2,7 MWe i 3,5 MWt",
+      "location": "Łódź",
+      "year_commissioned": "2004"
+    },
+    {
+      "name": "Biogazownia Rypin",
+      "gas_production": "",
+      "capacity": "1,875 MWe i 1,813 MWt",
+      "location": "Starorypin Prywatny",
+      "year_commissioned": "2013"
+    },
+    {
+      "name": "Elektrownia Biogazowa CYCHRY",
+      "gas_production": "",
+      "capacity": "",
+      "location": "Konin / Maliniec",
+      "year_commissioned": "2015"
+    },
+    {
+      "name": "PGB Energetyka 8 Sp. z o.o",
+      "gas_production": "4,38 mln m³",
+      "capacity": "0,999 MWe",
+      "location": "Wicie",
+      "year_commissioned": "2021"
+    },
+    {
+      "name": "Biogazownia Rolnicza FHUT MASTERROAD",
+      "gas_production": "864tys m3",
+      "capacity": "0,150 MW",
+      "location": "Ujazd (powiat bocheński)",
+      "year_commissioned": "2015"
+    }
+  ],
+  "meta": {
+    "title": "Biogazownie w Polsce - Free Download",
+    "description": "Lista biogazowni w Polsce z mocą, lokalizacją, rokiem uruchomienia i produkcją gazu. Contains 41 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Biogazownie w Polsce | ListBase",
+    "seo_description": "Download Biogazownie w Polsce — 41 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 41 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Lista_biogazowni_w_Polsce"
+    ]
+  }
+}

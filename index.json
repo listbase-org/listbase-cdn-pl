@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-24T02:20:40.287Z",
-  "total_datasets": 655,
-  "total_records": 1102360,
+  "generated": "2026-12-24T02:20:48.951Z",
+  "total_datasets": 656,
+  "total_records": 1102401,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -1683,6 +1683,32 @@
         "xlsx": {
           "name": "pl-zlote-lwy-laureaci_PL.xlsx",
           "size": 8814
+        }
+      }
+    },
+    {
+      "id": "pl-biogazownie",
+      "name": "Biogazownie w Polsce",
+      "category": "environment",
+      "record_count": 41,
+      "columns": [
+        "name",
+        "gas_production",
+        "capacity",
+        "location",
+        "year_commissioned"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Lista_biogazowni_w_Polsce",
+      "updated": "2026-12",
+      "size": 9162,
+      "files": {
+        "csv": {
+          "name": "pl-biogazownie_PL.csv",
+          "size": 2849
+        },
+        "xlsx": {
+          "name": "pl-biogazownie_PL.xlsx",
+          "size": 8675
         }
       }
     },
