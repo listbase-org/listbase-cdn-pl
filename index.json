@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-24T02:20:31.292Z",
-  "total_datasets": 654,
-  "total_records": 1102185,
+  "generated": "2026-12-24T02:20:40.287Z",
+  "total_datasets": 655,
+  "total_records": 1102360,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -2076,6 +2076,39 @@
         "xlsx": {
           "name": "pl-wodne-elektrownie_PL.xlsx",
           "size": 10881
+        }
+      }
+    },
+    {
+      "id": "pl-zanieczyszczenie-powietrza-w-miastach",
+      "name": "Zanieczyszczenie powietrza pyłami PM2,5 i PM10 w miastach Polski",
+      "category": "environment",
+      "record_count": 175,
+      "columns": [
+        "city",
+        "voivodeship",
+        "pm25_2013_eea",
+        "pm25_2020_who",
+        "pm25_2020_iqair",
+        "pm25_2021_iqair",
+        "pm25_2022_gios",
+        "pm25_2022_iqair",
+        "pm25_2023_iqair",
+        "pm10_2013_eea",
+        "pm10_2020_who",
+        "pm10_2022_gios"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Lista_miast_w_Polsce_o_najbardziej_zanieczyszczonym_powietrzu",
+      "updated": "2026-12",
+      "size": 68419,
+      "files": {
+        "csv": {
+          "name": "pl-zanieczyszczenie-powietrza-w-miastach_PL.csv",
+          "size": 13592
+        },
+        "xlsx": {
+          "name": "pl-zanieczyszczenie-powietrza-w-miastach_PL.xlsx",
+          "size": 17151
         }
       }
     },
