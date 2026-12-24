@@ -1,0 +1,202 @@
+{
+  "id": "pl-laureaci-olimpiady-matematycznej",
+  "name": "Laureaci Olimpiady Matematycznej w Polsce (2000/2001–2025/2026)",
+  "title": "Laureaci Olimpiady Matematycznej w Polsce (2000/2001–2025/2026)",
+  "description": "Zestawienie laureatów kolejnych edycji Olimpiady Matematycznej w Polsce wraz z rokiem szkolnym i szkołami, z których pochodzili.",
+  "category": "math",
+  "source": "https://pl.wikipedia.org/wiki/Olimpiada_Matematyczna",
+  "source_url": "https://pl.wikipedia.org/wiki/Olimpiada_Matematyczna",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "string"
+    },
+    {
+      "key": "school_year",
+      "label": "School Year",
+      "type": "string"
+    },
+    {
+      "key": "winners",
+      "label": "Winners",
+      "type": "string"
+    },
+    {
+      "key": "schools",
+      "label": "Schools",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edition": "LXXVII",
+      "school_year": "2025/2026",
+      "winners": "Maksymilian Czyżewski, Antoni Mazur, Robert Rośczak, Michał Wolny",
+      "schools": "XIV LO im S. Staszica w Warszawie, V LO im. A. Witkowskiego w Krakowie , I LO im. Mikołaja Kopernika w Łodzi"
+    },
+    {
+      "edition": "LXXVI",
+      "school_year": "2024/2025",
+      "winners": "Mateusz Wawrzyniak i Magdalena Pudełko",
+      "schools": "Akademickie Liceum Politechniki Wrocławskiej i V LO im. A. Witkowskiego w Krakowie"
+    },
+    {
+      "edition": "LXXV",
+      "school_year": "2023/2024",
+      "winners": "Konstanty Smolira",
+      "schools": "LO im. Królowej Jadwigi w Lublinie"
+    },
+    {
+      "edition": "LXXIV",
+      "school_year": "2022/2023",
+      "winners": "Mateusz Gabzdyl",
+      "schools": "V LO w Bielsku-Białej"
+    },
+    {
+      "edition": "LXXIII",
+      "school_year": "2021/2022",
+      "winners": "Antoni Buraczewski",
+      "schools": "III LO im. A. Mickiewicza we Wrocławiu"
+    },
+    {
+      "edition": "LXXII",
+      "school_year": "2020/2021",
+      "winners": "Juliusz Banecki",
+      "schools": "Gdańskie Liceum Autonomiczne"
+    },
+    {
+      "edition": "LXXI",
+      "school_year": "2019/2020",
+      "winners": "Kosma Kasprzak",
+      "schools": "XXXVIII Dwujęzyczne LO w Poznaniu"
+    },
+    {
+      "edition": "LXX",
+      "school_year": "2018/2019",
+      "winners": "Juliusz Banecki",
+      "schools": "Gdańskie Liceum Autonomiczne"
+    },
+    {
+      "edition": "LXIV",
+      "school_year": "2017/2018",
+      "winners": "Daniel Murawski",
+      "schools": "XIV LO im. S. Staszica w Warszawie"
+    },
+    {
+      "edition": "LXVIII",
+      "school_year": "2016/2017",
+      "winners": "Mariusz Trela",
+      "schools": "V LO w Krakowie"
+    },
+    {
+      "edition": "LXVII",
+      "school_year": "2015/2016",
+      "winners": "Piotr Ambroszczyk, Radomił Baran, Grzegorz Dłużewski, Adam Klukowski, Mateusz Kobak, Jakub Ochnik, Paweł Piwek",
+      "schools": "II LO im. M. Skłodowskiej-Curie w Końskich"
+    },
+    {
+      "edition": "LXVI",
+      "school_year": "2014/2015",
+      "winners": "Konrad Jan Paluszek",
+      "schools": "XIV LO im. S. Staszica w Warszawie"
+    },
+    {
+      "edition": "LXV",
+      "school_year": "2013/2014",
+      "winners": "Karol Kaszuba",
+      "schools": "XIV LO im. S. Staszica w Warszawie"
+    },
+    {
+      "edition": "LXIV",
+      "school_year": "2012/2013",
+      "winners": "Konrad Jan Paluszek, Kamil Rychlewicz",
+      "schools": "XIV LO im. S. Staszica w Warszawie, I Liceum Ogólnokształcące im. M. Kopernika w Łodzi"
+    },
+    {
+      "edition": "LXIII",
+      "school_year": "2011/2012",
+      "winners": "Maciej Dulęba",
+      "schools": "XIV LO im. P. Belgijskiej we Wrocławiu"
+    },
+    {
+      "edition": "LXII",
+      "school_year": "2010/2011",
+      "winners": "Filip Borowiec",
+      "schools": "I LO im. S. Żeromskiego w Kielcach"
+    },
+    {
+      "edition": "LXI",
+      "school_year": "2009/2010",
+      "winners": "Damian Orlef",
+      "schools": "III LO w Zabrzu"
+    },
+    {
+      "edition": "LX",
+      "school_year": "2008/2009",
+      "winners": "Jakub Oćwieja",
+      "schools": "V LO w Bielsku-Białej"
+    },
+    {
+      "edition": "LIX",
+      "school_year": "2007/2008",
+      "winners": "Przemysław Mazur",
+      "schools": "II LO im. Króla Jana III Sobieskiego w Krakowie"
+    },
+    {
+      "edition": "LVIII",
+      "school_year": "2006/2007",
+      "winners": "Przemysław Mazur",
+      "schools": "II LO im. Króla Jana III Sobieskiego w Krakowie"
+    },
+    {
+      "edition": "LVII",
+      "school_year": "2005/2006",
+      "winners": "Przemysław Mazur",
+      "schools": "II LO im. Króla Jana III Sobieskiego w Krakowie"
+    },
+    {
+      "edition": "LVI",
+      "school_year": "2004/2005",
+      "winners": "Michał Pilipczuk",
+      "schools": "XIV LO im. S. Staszica w Warszawie"
+    },
+    {
+      "edition": "LV",
+      "school_year": "2003/2004",
+      "winners": "Mateusz Michałek",
+      "schools": ""
+    },
+    {
+      "edition": "LIV",
+      "school_year": "2002/2003",
+      "winners": "Marcin Pilipczuk",
+      "schools": "XIV LO im. S. Staszica w Warszawie"
+    },
+    {
+      "edition": "LIII",
+      "school_year": "2001/2002",
+      "winners": "Paweł Parys",
+      "schools": "II LO im. S. Staszica w Tarnowskich Górach"
+    },
+    {
+      "edition": "LII",
+      "school_year": "2000/2001",
+      "winners": "Jakub Byszewski",
+      "schools": "I LO im. J. Słowackiego w Chorzowie"
+    }
+  ],
+  "meta": {
+    "title": "Laureaci Olimpiady Matematycznej w Polsce (2000/2001–2025/2026) - Free Download",
+    "description": "Zestawienie laureatów kolejnych edycji Olimpiady Matematycznej w Polsce wraz z rokiem szkolnym i szkołami, z których pochodzili. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Laureaci Olimpiady Matematycznej w Polsce (2000/2001–2025/2026) | ListBase",
+    "seo_description": "Download Laureaci Olimpiady Matematycznej w Polsce (2000/2001–2025/2026) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Olimpiada_Matematyczna"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-23T02:32:21.914Z",
-  "total_datasets": 653,
-  "total_records": 1102159,
+  "generated": "2026-12-24T02:20:31.292Z",
+  "total_datasets": 654,
+  "total_records": 1102185,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "dataset_count": 3
+      "dataset_count": 4
     },
     {
       "id": "music",
@@ -6178,6 +6178,31 @@
         "xlsx": {
           "name": "math-laplace-transform_PL.xlsx",
           "size": 8629
+        }
+      }
+    },
+    {
+      "id": "pl-laureaci-olimpiady-matematycznej",
+      "name": "Laureaci Olimpiady Matematycznej w Polsce (2000/2001–2025/2026)",
+      "category": "math",
+      "record_count": 26,
+      "columns": [
+        "edition",
+        "school_year",
+        "winners",
+        "schools"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Olimpiada_Matematyczna",
+      "updated": "2026-12",
+      "size": 6318,
+      "files": {
+        "csv": {
+          "name": "pl-laureaci-olimpiady-matematycznej_PL.csv",
+          "size": 2325
+        },
+        "xlsx": {
+          "name": "pl-laureaci-olimpiady-matematycznej_PL.xlsx",
+          "size": 8216
         }
       }
     },
