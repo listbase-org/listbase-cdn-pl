@@ -1,0 +1,1564 @@
+{
+  "id": "pl-nazwy-kolorow",
+  "name": "Nazwy kolorów w języku polskim",
+  "title": "Nazwy kolorów w języku polskim",
+  "description": "Lista nazw kolorów w języku polskim wraz z kodem HEX, składowymi RGB, opisem barwy i adnotacjami.",
+  "category": "language",
+  "source": "https://pl.wikipedia.org/wiki/Lista_kolor%C3%B3w",
+  "source_url": "https://pl.wikipedia.org/wiki/Lista_kolor%C3%B3w",
+  "updated": "2026-12",
+  "record_count": 167,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "hex",
+      "label": "Hex",
+      "type": "string"
+    },
+    {
+      "key": "r",
+      "label": "R",
+      "type": "number"
+    },
+    {
+      "key": "g",
+      "label": "G",
+      "type": "number"
+    },
+    {
+      "key": "b",
+      "label": "B",
+      "type": "number"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "akwamaryna",
+      "hex": "#7FFFD4",
+      "r": "127",
+      "g": "255",
+      "b": "212",
+      "description": "\"morska woda\", odcień zielononiebieski, barwa szlachetnej odmiany berylu o tej samej nazwie",
+      "note": ""
+    },
+    {
+      "name": "alabastrowy",
+      "hex": "#FAFFFA",
+      "r": "250",
+      "g": "255",
+      "b": "250",
+      "description": "jedna z najczystszych bieli, kolor minerału",
+      "note": ""
+    },
+    {
+      "name": "amarantowy",
+      "hex": "#E61C66",
+      "r": "230",
+      "g": "28",
+      "b": "102",
+      "description": "szkarłatny, jasna czerwień wpadająca w róż z odcieniem fioletowym",
+      "note": "amarantowy na fladze"
+    },
+    {
+      "name": "ametystowy",
+      "hex": "#9966CC",
+      "r": "153",
+      "g": "102",
+      "b": "204",
+      "description": "purpurowofioletowy, kolor ametystu",
+      "note": "mineralogia"
+    },
+    {
+      "name": "antracytowy",
+      "hex": "#364135",
+      "r": "54",
+      "g": "65",
+      "b": "53",
+      "description": "szaro-czarny, kolor minerału",
+      "note": "mineralogia"
+    },
+    {
+      "name": "atramentowy",
+      "hex": "#003153",
+      "r": "0",
+      "g": "49",
+      "b": "83",
+      "description": "granatowy lub ciemnoniebieski, siny",
+      "note": ""
+    },
+    {
+      "name": "bahama yellow",
+      "hex": "#F9E04B",
+      "r": "249",
+      "g": "224",
+      "b": "75",
+      "description": "ciemnożółty, wpadający w pomarańczowy",
+      "note": ""
+    },
+    {
+      "name": "bananowy",
+      "hex": "#FEFE33",
+      "r": "254",
+      "g": "254",
+      "b": "51",
+      "description": "intensywnie żółty",
+      "note": ""
+    },
+    {
+      "name": "beżowy",
+      "hex": "#C2B280",
+      "r": "194",
+      "g": "178",
+      "b": "128",
+      "description": "kawa z dodatkiem mleka",
+      "note": ""
+    },
+    {
+      "name": "biały",
+      "hex": "#FFFFFF",
+      "r": "255",
+      "g": "255",
+      "b": "255",
+      "description": "najjaśniejszy; suma wszystkich kolorów",
+      "note": "white"
+    },
+    {
+      "name": "biskupi",
+      "hex": "#FF0080",
+      "r": "255",
+      "g": "0",
+      "b": "128",
+      "description": "kolor szat biskupa , różowofioletowy",
+      "note": ""
+    },
+    {
+      "name": "błękit królewski",
+      "hex": "#4169E1",
+      "r": "65",
+      "g": "105",
+      "b": "225",
+      "description": "jaśniejszy niebieski",
+      "note": "malarstwo"
+    },
+    {
+      "name": "błękit paryski",
+      "hex": "#0027C2",
+      "r": "0",
+      "g": "39",
+      "b": "194",
+      "description": "zimny niebieski",
+      "note": "malarstwo"
+    },
+    {
+      "name": "błękit pruski",
+      "hex": "#003153",
+      "r": "0",
+      "g": "49",
+      "b": "83",
+      "description": "",
+      "note": "malarstwo"
+    },
+    {
+      "name": "błękit Thénarda",
+      "hex": "#0300FD",
+      "r": "3",
+      "g": "0",
+      "b": "253",
+      "description": "",
+      "note": "malarstwo"
+    },
+    {
+      "name": "błękit Turnbulla",
+      "hex": "#082E79",
+      "r": "8",
+      "g": "46",
+      "b": "121",
+      "description": "",
+      "note": "malarstwo"
+    },
+    {
+      "name": "bordowy, bordo",
+      "hex": "#800000",
+      "r": "128",
+      "g": "0",
+      "b": "0",
+      "description": "ciemnoczerwony, kolor wina z Bordeaux",
+      "note": ""
+    },
+    {
+      "name": "brązowy",
+      "hex": "#993390",
+      "r": "153",
+      "g": "51",
+      "b": "0",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "brunatny",
+      "hex": "#70201F",
+      "r": "112",
+      "g": "32",
+      "b": "31",
+      "description": "ciemnobrązowy z dodatkiem szarości",
+      "note": ""
+    },
+    {
+      "name": "brzoskwiniowy",
+      "hex": "#FFCC99",
+      "r": "255",
+      "g": "204",
+      "b": "153",
+      "description": "odcień pomarańczowego z dodatkiem kremu, kolor brzoskwini",
+      "note": ""
+    },
+    {
+      "name": "buraczkowy",
+      "hex": "#730029",
+      "r": "98",
+      "g": "0",
+      "b": "44",
+      "description": "ciemny czerwony z fioletowym odcieniem, kolor buraka",
+      "note": ""
+    },
+    {
+      "name": "burgund",
+      "hex": "#600201",
+      "r": "96",
+      "g": "2",
+      "b": "1",
+      "description": "głęboki odcień czerwieni, kolor wina",
+      "note": "malarstwo"
+    },
+    {
+      "name": "bursztynowy",
+      "hex": "#FFBF00",
+      "r": "255",
+      "g": "191",
+      "b": "0",
+      "description": "kolor bursztynu",
+      "note": ""
+    },
+    {
+      "name": "bury",
+      "hex": "#6B5636",
+      "r": "107",
+      "g": "86",
+      "b": "54",
+      "description": "szarobrązowy",
+      "note": "potocznie"
+    },
+    {
+      "name": "ceglasty",
+      "hex": "#E96B39",
+      "r": "233",
+      "g": "107",
+      "b": "57",
+      "description": "pomarańczowoczerwony",
+      "note": ""
+    },
+    {
+      "name": "chabrowy",
+      "hex": "#3300CC",
+      "r": "51",
+      "g": "0",
+      "b": "204",
+      "description": "niebieski wpadający w fiolet, kolor chabrów (bławatków)",
+      "note": ""
+    },
+    {
+      "name": "chamois",
+      "hex": "#FFFFD2",
+      "r": "255",
+      "g": "255",
+      "b": "210",
+      "description": "kolor wyprawionej koziej skóry (irchy)",
+      "note": ""
+    },
+    {
+      "name": "cielisty",
+      "hex": "#FFE5B4",
+      "r": "255",
+      "g": "229",
+      "b": "180",
+      "description": "mający barwę ciała, perłoworóżowy, brzoskwiniowy",
+      "note": ""
+    },
+    {
+      "name": "cukierkowy róż",
+      "hex": "#F5ACCB",
+      "r": "255",
+      "g": "163",
+      "b": "212",
+      "description": "intensywny jasny róż",
+      "note": ""
+    },
+    {
+      "name": "cyjan",
+      "hex": "#00FFFF",
+      "r": "0",
+      "g": "255",
+      "b": "255",
+      "description": "błękit turkusowy",
+      "note": "aqua , w fotografii barwnej niebieskozielony"
+    },
+    {
+      "name": "cyjan (druk)",
+      "hex": "#00B7EB",
+      "r": "0",
+      "g": "180",
+      "b": "247",
+      "description": "przybliżona wartość barwnika stosowana w drukarkach <C>MYK",
+      "note": "pigment , druk , CMYK"
+    },
+    {
+      "name": "cyklamen",
+      "hex": "#A2007B",
+      "r": "162",
+      "g": "0",
+      "b": "123",
+      "description": "różowy o odcieniu fioletowym",
+      "note": ""
+    },
+    {
+      "name": "cynamonowy",
+      "hex": "#9D5B03",
+      "r": "157",
+      "g": "91",
+      "b": "3",
+      "description": "odcień brązu",
+      "note": ""
+    },
+    {
+      "name": "cynobrowy , cynober",
+      "hex": "#E34234",
+      "r": "227",
+      "g": "66",
+      "b": "52",
+      "description": "minerał cynober , kolor pomidora",
+      "note": ""
+    },
+    {
+      "name": "cytrynowy",
+      "hex": "#FFFF00",
+      "r": "255",
+      "g": "255",
+      "b": "0",
+      "description": "intensywny jasnożółty",
+      "note": ""
+    },
+    {
+      "name": "czarny",
+      "hex": "#000000",
+      "r": "0",
+      "g": "0",
+      "b": "0",
+      "description": "najciemniejszy odcień",
+      "note": "black"
+    },
+    {
+      "name": "czekoladowy",
+      "hex": "#8B4726",
+      "r": "139",
+      "g": "71",
+      "b": "38",
+      "description": "odcień ciemnego brązu, kolor gorzkiej czekolady",
+      "note": ""
+    },
+    {
+      "name": "czerwień wzrokowa",
+      "hex": "#FC0300",
+      "r": "252",
+      "g": "3",
+      "b": "0",
+      "description": "rodopsyna",
+      "note": ""
+    },
+    {
+      "name": "czerwień żelazowa",
+      "hex": "#801818",
+      "r": "128",
+      "g": "24",
+      "b": "24",
+      "description": "rdzawa",
+      "note": ""
+    },
+    {
+      "name": "czerwony",
+      "hex": "#FF0000",
+      "r": "255",
+      "g": "0",
+      "b": "0",
+      "description": "",
+      "note": "red"
+    },
+    {
+      "name": "écru",
+      "hex": "#F5F5DC",
+      "r": "245",
+      "g": "245",
+      "b": "220",
+      "description": "delikatny żółtoszary, kolor niebielonego jedwabiu (z fr. écru – surowe płótno)",
+      "note": ""
+    },
+    {
+      "name": "eozyna",
+      "hex": "#C35C6F",
+      "r": "195",
+      "g": "92",
+      "b": "111",
+      "description": "odcień czerwieni, wpadający w intensywny róż",
+      "note": "pigment"
+    },
+    {
+      "name": "feldgrau",
+      "hex": "#4D5D53",
+      "r": "77",
+      "g": "93",
+      "b": "83",
+      "description": "maskujący kolor niemieckich mundurów",
+      "note": ""
+    },
+    {
+      "name": "fioletowy",
+      "hex": "#8000FF",
+      "r": "128",
+      "g": "0",
+      "b": "255",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "fiołkowy",
+      "hex": "#EE82EE",
+      "r": "238",
+      "g": "130",
+      "b": "238",
+      "description": "jasny fioletowy",
+      "note": ""
+    },
+    {
+      "name": "fuksja",
+      "hex": "#FF00FF",
+      "r": "255",
+      "g": "0",
+      "b": "255",
+      "description": "fiolet z różem, magenta",
+      "note": "fuchsia"
+    },
+    {
+      "name": "gołębi",
+      "hex": "#C6CECE",
+      "r": "198",
+      "g": "206",
+      "b": "206",
+      "description": "szaroniebieski, jasny",
+      "note": ""
+    },
+    {
+      "name": "grafitowy",
+      "hex": "#36454F",
+      "r": "54",
+      "g": "69",
+      "b": "79",
+      "description": "szaroczarny",
+      "note": "minerał"
+    },
+    {
+      "name": "granatowy",
+      "hex": "#000080",
+      "r": "0",
+      "g": "0",
+      "b": "128",
+      "description": "ciemny niebieski",
+      "note": "navy"
+    },
+    {
+      "name": "groszkowy",
+      "hex": "#CADC79",
+      "r": "202",
+      "g": "220",
+      "b": "121",
+      "description": "jasny, zgaszony zielony",
+      "note": ""
+    },
+    {
+      "name": "grynszpan",
+      "hex": "#00A693",
+      "r": "0",
+      "g": "166",
+      "b": "147",
+      "description": "kolor patyny miedzianej, zielononiebieski",
+      "note": ""
+    },
+    {
+      "name": "heban , hebanowy",
+      "hex": "#3D2B1F",
+      "r": "61",
+      "g": "43",
+      "b": "31",
+      "description": "kolor matowego, czarnego drewna o tej samej nazwie",
+      "note": "o drewnie"
+    },
+    {
+      "name": "herbaciany",
+      "hex": "#CC5D2B",
+      "r": "204",
+      "g": "93",
+      "b": "43",
+      "description": "brąz łamany pomarańczowym",
+      "note": ""
+    },
+    {
+      "name": "indygo",
+      "hex": "#3F00FF",
+      "r": "75",
+      "g": "0",
+      "b": "130",
+      "description": "ciemny błękit z mocną domieszką fioletu (zblizony do śliwkowego)",
+      "note": ""
+    },
+    {
+      "name": "jagodowy , borówkowy",
+      "hex": "#660066",
+      "r": "128",
+      "g": "0",
+      "b": "128",
+      "description": "ciemny fiolet z dodatkiem czerwieni",
+      "note": ""
+    },
+    {
+      "name": "jasnożółty",
+      "hex": "#FDE456",
+      "r": "253",
+      "g": "228",
+      "b": "86",
+      "description": "jasny brąz, bursztynowy",
+      "note": ""
+    },
+    {
+      "name": "jaśminowy",
+      "hex": "#CDEBA7",
+      "r": "205",
+      "g": "235",
+      "b": "167",
+      "description": "biel wpadająca delikatnie w jasny zielony",
+      "note": ""
+    },
+    {
+      "name": "kakaowy",
+      "hex": "#906030",
+      "r": "144",
+      "g": "96",
+      "b": "48",
+      "description": "brąz z beżem",
+      "note": ""
+    },
+    {
+      "name": "kanarkowy",
+      "hex": "#FFFF99",
+      "r": "255",
+      "g": "255",
+      "b": "153",
+      "description": "intensywnie żółty",
+      "note": ""
+    },
+    {
+      "name": "kardynalski",
+      "hex": "#FF2400",
+      "r": "168",
+      "g": "8",
+      "b": "8",
+      "description": "kolor szat kardynała",
+      "note": ""
+    },
+    {
+      "name": "karmazynowy",
+      "hex": "#DC143C",
+      "r": "220",
+      "g": "20",
+      "b": "60",
+      "description": "odcień ciemnej czerwieni z niewielką domieszką błękitu",
+      "note": "crimson"
+    },
+    {
+      "name": "karminowy",
+      "hex": "#841839",
+      "r": "132",
+      "g": "24",
+      "b": "57",
+      "description": "czerwony, wpadający w ciemny róż",
+      "note": ""
+    },
+    {
+      "name": "kasztanowy",
+      "hex": "#4D1F1C",
+      "r": "77",
+      "g": "31",
+      "b": "28",
+      "description": "błyszczący brąz",
+      "note": ""
+    },
+    {
+      "name": "kawowy",
+      "hex": "#2C1B01",
+      "r": "44",
+      "g": "27",
+      "b": "1",
+      "description": "ciemnokakaowy brąz",
+      "note": ""
+    },
+    {
+      "name": "khaki",
+      "hex": "#C3B091",
+      "r": "195",
+      "g": "176",
+      "b": "145",
+      "description": "kolor munduru wojskowego (wojsk lądowych)",
+      "note": ""
+    },
+    {
+      "name": "kobaltowy",
+      "hex": "#19247C",
+      "r": "25",
+      "g": "36",
+      "b": "124",
+      "description": "",
+      "note": "minerał"
+    },
+    {
+      "name": "koniakowy",
+      "hex": "#C73C07",
+      "r": "199",
+      "g": "60",
+      "b": "7",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "koralowy",
+      "hex": "#FF7F50",
+      "r": "255",
+      "g": "127",
+      "b": "80",
+      "description": "różowy wpadający w czerwień i pomarańczowy, podobny nieco do łososiowego.",
+      "note": ""
+    },
+    {
+      "name": "kość słoniowa",
+      "hex": "#FFFFF0",
+      "r": "255",
+      "g": "255",
+      "b": "240",
+      "description": "żółto-biało-kremowy",
+      "note": ""
+    },
+    {
+      "name": "kremowy",
+      "hex": "#FFFDD0",
+      "r": "255",
+      "g": "253",
+      "b": "208",
+      "description": "jasny beż, lekko wpadający w szary",
+      "note": ""
+    },
+    {
+      "name": "krwisty",
+      "hex": "#CF2929",
+      "r": "207",
+      "g": "41",
+      "b": "41",
+      "description": "bardzo intensywny czerwony",
+      "note": ""
+    },
+    {
+      "name": "lapis-lazuli",
+      "hex": "#3366CC",
+      "r": "51",
+      "g": "102",
+      "b": "204",
+      "description": "kolor lazurytu",
+      "note": ""
+    },
+    {
+      "name": "lawendowy",
+      "hex": "#C9A2BF",
+      "r": "201",
+      "g": "162",
+      "b": "191",
+      "description": "łagodny fiolet",
+      "note": ""
+    },
+    {
+      "name": "lazurowy",
+      "hex": "#007FFF",
+      "r": "0",
+      "g": "127",
+      "b": "255",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "lila",
+      "hex": "#C8A2C8",
+      "r": "200",
+      "g": "162",
+      "b": "200",
+      "description": "delikatny fiolet z różem",
+      "note": ""
+    },
+    {
+      "name": "lila róż",
+      "hex": "#DEB4CB",
+      "r": "222",
+      "g": "180",
+      "b": "203",
+      "description": "kolor moweiny",
+      "note": ""
+    },
+    {
+      "name": "liliowy",
+      "hex": "#DD9ECD",
+      "r": "221",
+      "g": "158",
+      "b": "205",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "limonkowy",
+      "hex": "#93F600",
+      "r": "147",
+      "g": "246",
+      "b": "0",
+      "description": "jasna jaskrawa zieleń wpadająca w żółć",
+      "note": ""
+    },
+    {
+      "name": "łososiowy",
+      "hex": "#FA8072",
+      "r": "250",
+      "g": "128",
+      "b": "114",
+      "description": "ciemnoróżowy wpadający lekko w pomarańczowy",
+      "note": ""
+    },
+    {
+      "name": "magenta",
+      "hex": "#FF00FF",
+      "r": "255",
+      "g": "0",
+      "b": "255",
+      "description": "fioletowoczerwony, ten sam kolor pod nazwą fuksja",
+      "note": "w fotografii barwnej purpura ."
+    },
+    {
+      "name": "magenta (druk)",
+      "hex": "#FF0090",
+      "r": "255",
+      "g": "0",
+      "b": "144",
+      "description": "przybliżona wartość barwnika stosowana w drukarkach C<M>YK",
+      "note": "pigment , druk , CMYK"
+    },
+    {
+      "name": "mahoń, mahoniowy",
+      "hex": "#C04000",
+      "r": "192",
+      "g": "64",
+      "b": "0",
+      "description": "brązowoczerwony, kolor drewna",
+      "note": ""
+    },
+    {
+      "name": "majtkowy",
+      "hex": "#E4BECF",
+      "r": "228",
+      "g": "190",
+      "b": "207",
+      "description": "wyblakły, rozbielony różowy",
+      "note": "potoczne"
+    },
+    {
+      "name": "makowy",
+      "hex": "#E21E13",
+      "r": "226",
+      "g": "30",
+      "b": "19",
+      "description": "intensywna czerwień",
+      "note": ""
+    },
+    {
+      "name": "malachitowy",
+      "hex": "#006633",
+      "r": "0",
+      "g": "102",
+      "b": "51",
+      "description": "ciemna, intensywna zieleń",
+      "note": ""
+    },
+    {
+      "name": "malinowy",
+      "hex": "#EB0165",
+      "r": "235",
+      "g": "1",
+      "b": "101",
+      "description": "ciemny, intensywny różowy",
+      "note": ""
+    },
+    {
+      "name": "marchewkowy",
+      "hex": "#FFC000",
+      "r": "255",
+      "g": "192",
+      "b": "0",
+      "description": "pomarańczowy, lekko wpadający w żółty, kolor karotenu",
+      "note": ""
+    },
+    {
+      "name": "marengo",
+      "hex": "#5B5D74",
+      "r": "91",
+      "g": "93",
+      "b": "116",
+      "description": "odcień ciemnoszarego, nieco jaśniejszy niż grafitowy",
+      "note": ""
+    },
+    {
+      "name": "miedziany",
+      "hex": "#B87333",
+      "r": "184",
+      "g": "115",
+      "b": "51",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "miętowy",
+      "hex": "#BCE27F",
+      "r": "188",
+      "g": "226",
+      "b": "127",
+      "description": "jasna zieleń podchodząca pod kolor błękitny",
+      "note": ""
+    },
+    {
+      "name": "minia",
+      "hex": "#B22222",
+      "r": "178",
+      "g": "34",
+      "b": "34",
+      "description": "pigment tlenek ołowiu, ciemnoczerwony",
+      "note": ""
+    },
+    {
+      "name": "miodowy",
+      "hex": "#E3AF34",
+      "r": "213",
+      "g": "173",
+      "b": "66",
+      "description": "ciemnożółty, lekko pomarańczowy",
+      "note": ""
+    },
+    {
+      "name": "mleczny",
+      "hex": "#FFFFF0",
+      "r": "255",
+      "g": "255",
+      "b": "240",
+      "description": "białożółty, kremowy, śmietankowy",
+      "note": ""
+    },
+    {
+      "name": "modry",
+      "hex": "#4169E1",
+      "r": "65",
+      "g": "105",
+      "b": "225",
+      "description": "intensywny niebieski, błękitny",
+      "note": ""
+    },
+    {
+      "name": "morelowy",
+      "hex": "#E9967B",
+      "r": "233",
+      "g": "150",
+      "b": "123",
+      "description": "różowopomarańczowy",
+      "note": ""
+    },
+    {
+      "name": "morski",
+      "hex": "#008080",
+      "r": "0",
+      "g": "128",
+      "b": "128",
+      "description": "niebieskozielony",
+      "note": "teal"
+    },
+    {
+      "name": "mosiądz , mosiądzowy",
+      "hex": "#D4C279",
+      "r": "212",
+      "g": "194",
+      "b": "121",
+      "description": "lśniący żółtobrązowy",
+      "note": ""
+    },
+    {
+      "name": "mysi",
+      "hex": "#E3E7E6",
+      "r": "227",
+      "g": "231",
+      "b": "230",
+      "description": "szarobeżowy",
+      "note": "o włosach"
+    },
+    {
+      "name": "niebieski",
+      "hex": "#0000FF",
+      "r": "0",
+      "g": "0",
+      "b": "255",
+      "description": "",
+      "note": "blue"
+    },
+    {
+      "name": "niebieskofioletowy",
+      "hex": "#9F9FDF",
+      "r": "159",
+      "g": "159",
+      "b": "223",
+      "description": "jasny kolor indygo",
+      "note": ""
+    },
+    {
+      "name": "oberżynowy",
+      "hex": "#532338",
+      "r": "83",
+      "g": "35",
+      "b": "56",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "ochra",
+      "hex": "#CC7722",
+      "r": "204",
+      "g": "119",
+      "b": "34",
+      "description": "żółty lub brunatny",
+      "note": "malarstwo"
+    },
+    {
+      "name": "oliwkowy",
+      "hex": "#808000",
+      "r": "128",
+      "g": "128",
+      "b": "0",
+      "description": "",
+      "note": "olive"
+    },
+    {
+      "name": "oranż",
+      "hex": "#FFA500",
+      "r": "255",
+      "g": "165",
+      "b": "0",
+      "description": "pomarańczowy",
+      "note": ""
+    },
+    {
+      "name": "orzechowy",
+      "hex": "#BD9460",
+      "r": "189",
+      "g": "148",
+      "b": "96",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "palisander",
+      "hex": "#532F28",
+      "r": "83",
+      "g": "47",
+      "b": "40",
+      "description": "brunatny lub ciemnofioletowy",
+      "note": "o drewnie"
+    },
+    {
+      "name": "patynowy",
+      "hex": "#6EBE9F",
+      "r": "110",
+      "g": "190",
+      "b": "159",
+      "description": "jasnozielony z odcieniem niebieskiego",
+      "note": ""
+    },
+    {
+      "name": "pąsowy",
+      "hex": "#FF3800",
+      "r": "255",
+      "g": "56",
+      "b": "0",
+      "description": "makowy",
+      "note": "z fr. ponceau"
+    },
+    {
+      "name": "perłowy",
+      "hex": "#FAFAE7",
+      "r": "250",
+      "g": "250",
+      "b": "231",
+      "description": "kolor masy perłowej",
+      "note": ""
+    },
+    {
+      "name": "piaskowy",
+      "hex": "#F3ECDB",
+      "r": "243",
+      "g": "236",
+      "b": "219",
+      "description": "jasny, delikatny róż",
+      "note": ""
+    },
+    {
+      "name": "pistacjowy",
+      "hex": "#9FFB88",
+      "r": "159",
+      "g": "251",
+      "b": "136",
+      "description": "jasna, delikatna zieleń",
+      "note": ""
+    },
+    {
+      "name": "platynowy",
+      "hex": "#E5E4E2",
+      "r": "229",
+      "g": "228",
+      "b": "226",
+      "description": "srebrzystobiały",
+      "note": ""
+    },
+    {
+      "name": "płowy",
+      "hex": "#E1D9AC",
+      "r": "225",
+      "g": "217",
+      "b": "172",
+      "description": "żółty z odcieniem szarości",
+      "note": ""
+    },
+    {
+      "name": "pomarańczowy",
+      "hex": "#FE7F00",
+      "r": "254",
+      "g": "127",
+      "b": "0",
+      "description": "czerwony zmieszany z oranżem",
+      "note": ""
+    },
+    {
+      "name": "popielaty",
+      "hex": "#DBE3DE",
+      "r": "219",
+      "g": "227",
+      "b": "222",
+      "description": "jasny szary (kolor popiołu)",
+      "note": ""
+    },
+    {
+      "name": "porcelanowy",
+      "hex": "#FAF7E5",
+      "r": "250",
+      "g": "247",
+      "b": "229",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "poziomkowy",
+      "hex": "#CF2F2F",
+      "r": "207",
+      "g": "47",
+      "b": "47",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "purpurowy",
+      "hex": "#6A0DAD",
+      "r": "106",
+      "g": "13",
+      "b": "173",
+      "description": "czerwony zmieszany z fioletowym",
+      "note": "purple"
+    },
+    {
+      "name": "rdzawy",
+      "hex": "#800000",
+      "r": "128",
+      "g": "0",
+      "b": "0",
+      "description": "wiśniowy",
+      "note": "maroon"
+    },
+    {
+      "name": "róż indyjski",
+      "hex": "#C34444",
+      "r": "195",
+      "g": "68",
+      "b": "68",
+      "description": "ciepły różowobrązowy",
+      "note": "malarstwo"
+    },
+    {
+      "name": "róż pompejański",
+      "hex": "#B80000",
+      "r": "184",
+      "g": "0",
+      "b": "0",
+      "description": "",
+      "note": "malarstwo"
+    },
+    {
+      "name": "róż wenecki",
+      "hex": "#F3B387",
+      "r": "243",
+      "g": "179",
+      "b": "135",
+      "description": "",
+      "note": "malarstwo"
+    },
+    {
+      "name": "różowy",
+      "hex": "#FFC0CB",
+      "r": "255",
+      "g": "192",
+      "b": "203",
+      "description": "rozbielony czerwony",
+      "note": ""
+    },
+    {
+      "name": "rubinowy",
+      "hex": "#D41B56",
+      "r": "212",
+      "g": "27",
+      "b": "86",
+      "description": "",
+      "note": "minerał"
+    },
+    {
+      "name": "rudy",
+      "hex": "#CD5700",
+      "r": "205",
+      "g": "87",
+      "b": "0",
+      "description": "",
+      "note": "o włosach"
+    },
+    {
+      "name": "sadza angielska",
+      "hex": "#3A3431",
+      "r": "58",
+      "g": "52",
+      "b": "49",
+      "description": "najciemniejsza z matowych czerni",
+      "note": ""
+    },
+    {
+      "name": "seledynowy",
+      "hex": "#ACE1AF",
+      "r": "172",
+      "g": "225",
+      "b": "174",
+      "description": "jasna, delikatna zieleń",
+      "note": ""
+    },
+    {
+      "name": "sepia",
+      "hex": "#AC7A33",
+      "r": "172",
+      "g": "122",
+      "b": "51",
+      "description": "ciepły brązowy „fotograficzny”",
+      "note": ""
+    },
+    {
+      "name": "siarkowy",
+      "hex": "#EDFA8E",
+      "r": "237",
+      "g": "250",
+      "b": "142",
+      "description": "kolor siarki",
+      "note": ""
+    },
+    {
+      "name": "siny",
+      "hex": "#8AA4B7",
+      "r": "138",
+      "g": "164",
+      "b": "183",
+      "description": "niebieski, wpadający w szarość",
+      "note": ""
+    },
+    {
+      "name": "siwy",
+      "hex": "#DED5D0",
+      "r": "222",
+      "g": "213",
+      "b": "208",
+      "description": "szary, jasny",
+      "note": "o włosach"
+    },
+    {
+      "name": "sjena palona",
+      "hex": "#E97451",
+      "r": "233",
+      "g": "116",
+      "b": "81",
+      "description": "jasnobrązowy",
+      "note": "malarstwo"
+    },
+    {
+      "name": "słomkowy",
+      "hex": "#E4D96F",
+      "r": "228",
+      "g": "217",
+      "b": "111",
+      "description": "jasny, zgaszony żółty",
+      "note": ""
+    },
+    {
+      "name": "smolisty",
+      "hex": "#0C2419",
+      "r": "12",
+      "g": "36",
+      "b": "25",
+      "description": "najciemniejsza z błyszczących czerni",
+      "note": ""
+    },
+    {
+      "name": "spiżowy",
+      "hex": "#CD7F32",
+      "r": "205",
+      "g": "127",
+      "b": "50",
+      "description": "brąz cynowo-cynkowo-ołowiowy",
+      "note": ""
+    },
+    {
+      "name": "srebrny",
+      "hex": "#C0C0C0",
+      "r": "192",
+      "g": "192",
+      "b": "192",
+      "description": "szary błyszczący",
+      "note": "silver"
+    },
+    {
+      "name": "stalowy",
+      "hex": "#7A7D80",
+      "r": "122",
+      "g": "125",
+      "b": "128",
+      "description": "ciemnoszary o chłodnym odcieniu",
+      "note": ""
+    },
+    {
+      "name": "stare złoto",
+      "hex": "#CFB53B",
+      "r": "207",
+      "g": "181",
+      "b": "59",
+      "description": "ciemnożółty z siwym odcieniem",
+      "note": ""
+    },
+    {
+      "name": "szafirowy",
+      "hex": "#082567",
+      "r": "8",
+      "g": "37",
+      "b": "103",
+      "description": "intensywny kolor ciemnoniebieski",
+      "note": "minerał"
+    },
+    {
+      "name": "szafranowy",
+      "hex": "#F4C430",
+      "r": "244",
+      "g": "196",
+      "b": "48",
+      "description": "zbliżony do złotego, kolor barwnika krocyna",
+      "note": ""
+    },
+    {
+      "name": "szary",
+      "hex": "#808080",
+      "r": "128",
+      "g": "128",
+      "b": "128",
+      "description": "dokładnie w połowie między czarnym a białym",
+      "note": "grey"
+    },
+    {
+      "name": "szkarłatny żołądź",
+      "hex": "#AD1111",
+      "r": "173",
+      "g": "17",
+      "b": "17",
+      "description": "ciemnoczerwony",
+      "note": ""
+    },
+    {
+      "name": "szmaragdowy",
+      "hex": "#19A56F",
+      "r": "25",
+      "g": "165",
+      "b": "111",
+      "description": "pomiędzy zielonym a morskim",
+      "note": "minerał"
+    },
+    {
+      "name": "śliwkowy",
+      "hex": "#50344F",
+      "r": "80",
+      "g": "52",
+      "b": "79",
+      "description": "brązowofioletowy",
+      "note": ""
+    },
+    {
+      "name": "świniowy",
+      "hex": "#FFE1BE",
+      "r": "255",
+      "g": "225",
+      "b": "190",
+      "description": "kolor skóry świni",
+      "note": ""
+    },
+    {
+      "name": "tabaczkowy",
+      "hex": "#866423",
+      "r": "134",
+      "g": "100",
+      "b": "35",
+      "description": "kolor tytoniu, cygara",
+      "note": ""
+    },
+    {
+      "name": "tango",
+      "hex": "#870121",
+      "r": "135",
+      "g": "1",
+      "b": "33",
+      "description": "odcień ciepłej i brudnej rudej czerwieni",
+      "note": ""
+    },
+    {
+      "name": "truskawkowy",
+      "hex": "#CF2942",
+      "r": "207",
+      "g": "41",
+      "b": "66",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "turkusowy",
+      "hex": "#40E0D0",
+      "r": "54",
+      "g": "224",
+      "b": "208",
+      "description": "niebieskozielony",
+      "note": "minerał"
+    },
+    {
+      "name": "tycjan",
+      "hex": "#FF8000",
+      "r": "255",
+      "g": "128",
+      "b": "0",
+      "description": "złotorudy",
+      "note": "o włosach"
+    },
+    {
+      "name": "ugier",
+      "hex": "#DA7C20",
+      "r": "218",
+      "g": "124",
+      "b": "32",
+      "description": "jasny brązowy",
+      "note": "malarstwo"
+    },
+    {
+      "name": "ultramaryna",
+      "hex": "#002D6E",
+      "r": "0",
+      "g": "45",
+      "b": "110",
+      "description": "ciemny niebieski",
+      "note": "pigment"
+    },
+    {
+      "name": "umbra",
+      "hex": "#73542F",
+      "r": "115",
+      "g": "84",
+      "b": "47",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "winny",
+      "hex": "#660033",
+      "r": "102",
+      "g": "0",
+      "b": "51",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "wiśniowy",
+      "hex": "#800000",
+      "r": "128",
+      "g": "0",
+      "b": "0",
+      "description": "kolor wiśni, bordo",
+      "note": ""
+    },
+    {
+      "name": "woskowy",
+      "hex": "#E2E1A3",
+      "r": "226",
+      "g": "225",
+      "b": "163",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "wrzosowy",
+      "hex": "#DBB0EF",
+      "r": "219",
+      "g": "176",
+      "b": "239",
+      "description": "jasny fiolet (kwiat wrzosu)",
+      "note": ""
+    },
+    {
+      "name": "zieleń butelkowa",
+      "hex": "#326647",
+      "r": "50",
+      "g": "102",
+      "b": "71",
+      "description": "ciemnozielony, kolor zielonych butelek od wina",
+      "note": ""
+    },
+    {
+      "name": "zieleń jaskrawa",
+      "hex": "#00FF00",
+      "r": "0",
+      "g": "255",
+      "b": "0",
+      "description": "",
+      "note": "lime"
+    },
+    {
+      "name": "zieleń Veronese’a",
+      "hex": "#33CC66",
+      "r": "51",
+      "g": "204",
+      "b": "102",
+      "description": "głęboka zieleń",
+      "note": ""
+    },
+    {
+      "name": "zieleń wiosenna",
+      "hex": "#C0D727",
+      "r": "192",
+      "g": "215",
+      "b": "39",
+      "description": "żółtozielony",
+      "note": ""
+    },
+    {
+      "name": "zieleń zgniła",
+      "hex": "#6E6F2F",
+      "r": "110",
+      "g": "111",
+      "b": "47",
+      "description": "ciemny żółtozielony",
+      "note": ""
+    },
+    {
+      "name": "zielony",
+      "hex": "#008000",
+      "r": "0",
+      "g": "128",
+      "b": "0",
+      "description": "",
+      "note": "green"
+    },
+    {
+      "name": "złocisty",
+      "hex": "#FFC125",
+      "r": "255",
+      "g": "193",
+      "b": "37",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "złoty",
+      "hex": "#FFD700",
+      "r": "255",
+      "g": "215",
+      "b": "0",
+      "description": "",
+      "note": ""
+    },
+    {
+      "name": "żółty",
+      "hex": "#FFFF00",
+      "r": "255",
+      "g": "255",
+      "b": "0",
+      "description": "",
+      "note": "yellow"
+    },
+    {
+      "name": "żółty (druk)",
+      "hex": "#FFEF00",
+      "r": "255",
+      "g": "239",
+      "b": "0",
+      "description": "przybliżona wartość barwnika stosowanego w drukarkach CM<Y>K",
+      "note": "pigment , druk , CMYK"
+    }
+  ],
+  "meta": {
+    "title": "Nazwy kolorów w języku polskim - Free Download",
+    "description": "Lista nazw kolorów w języku polskim wraz z kodem HEX, składowymi RGB, opisem barwy i adnotacjami. Contains 167 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nazwy kolorów w języku polskim | ListBase",
+    "seo_description": "Download Nazwy kolorów w języku polskim — 167 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 167 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Lista_kolor%C3%B3w"
+    ]
+  }
+}
