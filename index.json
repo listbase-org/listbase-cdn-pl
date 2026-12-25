@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-25T02:14:58.145Z",
-  "total_datasets": 657,
-  "total_records": 1102568,
+  "generated": "2026-12-25T02:15:06.746Z",
+  "total_datasets": 658,
+  "total_records": 1102643,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "units",
@@ -17399,6 +17399,33 @@
         "xlsx": {
           "name": "pl-stacje-metra-warszawa_PL.xlsx",
           "size": 8470
+        }
+      }
+    },
+    {
+      "id": "pl-systemy-rowerow-publicznych",
+      "name": "Systemy rowerów publicznych w Polsce",
+      "category": "transport",
+      "record_count": 75,
+      "columns": [
+        "city_or_area",
+        "name",
+        "operator",
+        "year_launched",
+        "stations",
+        "bicycles"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Lista_system%C3%B3w_rower%C3%B3w_publicznych_w_Polsce",
+      "updated": "2026-12",
+      "size": 16493,
+      "files": {
+        "csv": {
+          "name": "pl-systemy-rowerow-publicznych_PL.csv",
+          "size": 4787
+        },
+        "xlsx": {
+          "name": "pl-systemy-rowerow-publicznych_PL.xlsx",
+          "size": 10271
         }
       }
     },

@@ -1,0 +1,656 @@
+{
+  "id": "pl-systemy-rowerow-publicznych",
+  "name": "Systemy rowerów publicznych w Polsce",
+  "title": "Systemy rowerów publicznych w Polsce",
+  "description": "Lista działających systemów rowerów publicznych w Polsce: miejscowość lub obszar, nazwa systemu, operator, rok uruchomienia, liczba stacji i liczba rowerów.",
+  "category": "transport",
+  "source": "https://pl.wikipedia.org/wiki/Lista_system%C3%B3w_rower%C3%B3w_publicznych_w_Polsce",
+  "source_url": "https://pl.wikipedia.org/wiki/Lista_system%C3%B3w_rower%C3%B3w_publicznych_w_Polsce",
+  "updated": "2026-12",
+  "record_count": 75,
+  "columns": [
+    {
+      "key": "city_or_area",
+      "label": "City Or Area",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "operator",
+      "label": "Operator",
+      "type": "string"
+    },
+    {
+      "key": "year_launched",
+      "label": "Year Launched",
+      "type": "number"
+    },
+    {
+      "key": "stations",
+      "label": "Stations",
+      "type": "number"
+    },
+    {
+      "key": "bicycles",
+      "label": "Bicycles",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "city_or_area": "aglomeracja białostocka",
+      "name": "BiKeR",
+      "operator": "Nextbike",
+      "year_launched": "2014",
+      "stations": "64",
+      "bicycles": "634"
+    },
+    {
+      "city_or_area": "Bolesławiec",
+      "name": "Bolesławiecki Rower Miejski",
+      "operator": "Roovee",
+      "year_launched": "2018",
+      "stations": "10",
+      "bicycles": "50"
+    },
+    {
+      "city_or_area": "Brześć Kujawski",
+      "name": "Brzeski Rower Miejski",
+      "operator": "Roovee",
+      "year_launched": "2021",
+      "stations": "5",
+      "bicycles": ""
+    },
+    {
+      "city_or_area": "Bydgoszcz",
+      "name": "Bydgoski Rower Aglomeracyjny",
+      "operator": "BikeU",
+      "year_launched": "2015",
+      "stations": "62",
+      "bicycles": "360"
+    },
+    {
+      "city_or_area": "powiat chełmski",
+      "name": "Chełmski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2022",
+      "stations": "17",
+      "bicycles": "180"
+    },
+    {
+      "city_or_area": "Chodzież",
+      "name": "Chromek",
+      "operator": "Roovee",
+      "year_launched": "2018",
+      "stations": "8",
+      "bicycles": "123"
+    },
+    {
+      "city_or_area": "Ciechanów",
+      "name": "Ciechanowski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2018",
+      "stations": "9",
+      "bicycles": "50"
+    },
+    {
+      "city_or_area": "Czeladź",
+      "name": "Czeladzki Rower Miejski",
+      "operator": "Roovee",
+      "year_launched": "2021",
+      "stations": "4",
+      "bicycles": "50"
+    },
+    {
+      "city_or_area": "Duszniki-Zdrój",
+      "name": "MTB Electric Duszniki-Zdrój",
+      "operator": "Roovee",
+      "year_launched": "2019",
+      "stations": "1",
+      "bicycles": "15"
+    },
+    {
+      "city_or_area": "Giżycko",
+      "name": "Giżycki Rower Miejski",
+      "operator": "Roovee",
+      "year_launched": "2018",
+      "stations": "5",
+      "bicycles": "20"
+    },
+    {
+      "city_or_area": "Gniezno",
+      "name": "Gnieźnieński Rower Miejski",
+      "operator": "Roovee",
+      "year_launched": "2021",
+      "stations": "16",
+      "bicycles": "149"
+    },
+    {
+      "city_or_area": "Górnośląsko-Zagłębiowska Metropolia",
+      "name": "Metrorower",
+      "operator": "Nextbike",
+      "year_launched": "2024",
+      "stations": "942",
+      "bicycles": "7054"
+    },
+    {
+      "city_or_area": "Grodzisk Mazowiecki",
+      "name": "Grodziski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2014",
+      "stations": "16",
+      "bicycles": "92"
+    },
+    {
+      "city_or_area": "Jastrzębie-Zdrój",
+      "name": "JASkółka",
+      "operator": "Nextbike",
+      "year_launched": "2017",
+      "stations": "30",
+      "bicycles": "150"
+    },
+    {
+      "city_or_area": "Jawor",
+      "name": "",
+      "operator": "GeoVelo",
+      "year_launched": "2019",
+      "stations": "10",
+      "bicycles": "40"
+    },
+    {
+      "city_or_area": "Jaworzno",
+      "name": "Javelo",
+      "operator": "BikeU",
+      "year_launched": "2023",
+      "stations": "20",
+      "bicycles": "50"
+    },
+    {
+      "city_or_area": "Kalisz",
+      "name": "Kaliski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2017",
+      "stations": "17",
+      "bicycles": "168"
+    },
+    {
+      "city_or_area": "Kędzierzyn-Koźle",
+      "name": "Ok bike",
+      "operator": "Roovee",
+      "year_launched": "2017",
+      "stations": "17",
+      "bicycles": "70"
+    },
+    {
+      "city_or_area": "Kielce",
+      "name": "Kielecki Rower Miejski",
+      "operator": "Roovee",
+      "year_launched": "2022",
+      "stations": "58",
+      "bicycles": "300"
+    },
+    {
+      "city_or_area": "Kołobrzeg",
+      "name": "Kołobrzeski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2017",
+      "stations": "20",
+      "bicycles": "100"
+    },
+    {
+      "city_or_area": "Konstancin-Jeziorna",
+      "name": "Konstanciński Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2014",
+      "stations": "6",
+      "bicycles": "100"
+    },
+    {
+      "city_or_area": "Koszalin",
+      "name": "Koszaliński Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2018",
+      "stations": "20",
+      "bicycles": "170"
+    },
+    {
+      "city_or_area": "Kozienice",
+      "name": "Kozienicki System Roweru Miejskiego",
+      "operator": "GeoVelo",
+      "year_launched": "2018",
+      "stations": "10",
+      "bicycles": "50"
+    },
+    {
+      "city_or_area": "Krotoszyn",
+      "name": "Krotower",
+      "operator": "Roovee",
+      "year_launched": "2018",
+      "stations": "8",
+      "bicycles": "50"
+    },
+    {
+      "city_or_area": "Legionowo",
+      "name": "",
+      "operator": "Acro Bike",
+      "year_launched": "2019",
+      "stations": "7",
+      "bicycles": "70"
+    },
+    {
+      "city_or_area": "Lublin",
+      "name": "Lubelski Rower Miejski",
+      "operator": "MPK Lublin",
+      "year_launched": "2014",
+      "stations": "131",
+      "bicycles": "625"
+    },
+    {
+      "city_or_area": "Łomża",
+      "name": "ŁoKeR",
+      "operator": "BikeU",
+      "year_launched": "2018",
+      "stations": "15",
+      "bicycles": "130"
+    },
+    {
+      "city_or_area": "województwo łódzkie",
+      "name": "Rowerowe Łódzkie",
+      "operator": "Nextbike",
+      "year_launched": "2018",
+      "stations": "129",
+      "bicycles": "ponad 1000"
+    },
+    {
+      "city_or_area": "Marki",
+      "name": "Koło Marek",
+      "operator": "Nextbike",
+      "year_launched": "2018",
+      "stations": "5",
+      "bicycles": "75"
+    },
+    {
+      "city_or_area": "gmina Michałowice",
+      "name": "Rower Gminny",
+      "operator": "Nextbike",
+      "year_launched": "2016",
+      "stations": "6",
+      "bicycles": "55"
+    },
+    {
+      "city_or_area": "gmina Nałęczów",
+      "name": "Nałęczowski Rower Miejski",
+      "operator": "Urząd Miejski w Nałęczowie",
+      "year_launched": "2021",
+      "stations": "4",
+      "bicycles": "ok. 20"
+    },
+    {
+      "city_or_area": "Nakło nad Notecią",
+      "name": "Nakielski Rower Miejski",
+      "operator": "Roovee",
+      "year_launched": "2021",
+      "stations": "10",
+      "bicycles": "50"
+    },
+    {
+      "city_or_area": "Oleśnica",
+      "name": "OLBike",
+      "operator": "Roovee",
+      "year_launched": "2019",
+      "stations": "10",
+      "bicycles": "58"
+    },
+    {
+      "city_or_area": "Ostrołęka",
+      "name": "Ostro Bike",
+      "operator": "Roovee",
+      "year_launched": "2019",
+      "stations": "14",
+      "bicycles": "59"
+    },
+    {
+      "city_or_area": "Ostrów Wielkopolski",
+      "name": "Ostrowski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2017",
+      "stations": "13",
+      "bicycles": "121"
+    },
+    {
+      "city_or_area": "Otwock",
+      "name": "Otwocki Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2018",
+      "stations": "10",
+      "bicycles": "78"
+    },
+    {
+      "city_or_area": "gmina Pawłowice",
+      "name": "",
+      "operator": "GeoVelo",
+      "year_launched": "2018",
+      "stations": "5",
+      "bicycles": "20"
+    },
+    {
+      "city_or_area": "Piaseczno",
+      "name": "Piaseczyński Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2018",
+      "stations": "7",
+      "bicycles": ""
+    },
+    {
+      "city_or_area": "Piotrków Trybunalski",
+      "name": "Piotrkowski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2018",
+      "stations": "10",
+      "bicycles": "80"
+    },
+    {
+      "city_or_area": "Pińczów",
+      "name": "Pińczowski Rower",
+      "operator": "Comdrev",
+      "year_launched": "2023",
+      "stations": "3",
+      "bicycles": ""
+    },
+    {
+      "city_or_area": "powiat płocki",
+      "name": "Płocki Rower Miejski",
+      "operator": "Roovee",
+      "year_launched": "2018",
+      "stations": "34",
+      "bicycles": "340"
+    },
+    {
+      "city_or_area": "gmina Pniewy",
+      "name": "Pniewski Rower Gminny",
+      "operator": "Roovee",
+      "year_launched": "2021",
+      "stations": "16",
+      "bicycles": "60"
+    },
+    {
+      "city_or_area": "gmina Pobiedziska",
+      "name": "Pobiedziski Rower Gminny",
+      "operator": "Nextbike",
+      "year_launched": "2018",
+      "stations": "3",
+      "bicycles": "16"
+    },
+    {
+      "city_or_area": "Polkowice",
+      "name": "Polkowicki Rower Miejski",
+      "operator": "Roovee",
+      "year_launched": "2019",
+      "stations": "22",
+      "bicycles": "50"
+    },
+    {
+      "city_or_area": "Pruszków",
+      "name": "Pruszkowski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2017",
+      "stations": "15",
+      "bicycles": "93"
+    },
+    {
+      "city_or_area": "powiat pszczyński",
+      "name": "Pszczyński Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2017",
+      "stations": "8",
+      "bicycles": "80"
+    },
+    {
+      "city_or_area": "powiat rawicki",
+      "name": "Rawicki Rower Powiatowy",
+      "operator": "Roovee",
+      "year_launched": "2022",
+      "stations": "4",
+      "bicycles": "50"
+    },
+    {
+      "city_or_area": "Serock",
+      "name": "",
+      "operator": "Roovee",
+      "year_launched": "2019",
+      "stations": "3",
+      "bicycles": "24"
+    },
+    {
+      "city_or_area": "Skarżysko-Kamienna",
+      "name": "",
+      "operator": "Roovee",
+      "year_launched": "2023",
+      "stations": "5",
+      "bicycles": "75"
+    },
+    {
+      "city_or_area": "powiat sokołowski",
+      "name": "Powiatowy System Rowerowy",
+      "operator": "Nextbike",
+      "year_launched": "2021",
+      "stations": "6",
+      "bicycles": "36"
+    },
+    {
+      "city_or_area": "Stalowa Wola",
+      "name": "Stalowa Wola – Miasto Rowerów",
+      "operator": "Roovee",
+      "year_launched": "2017",
+      "stations": "15",
+      "bicycles": "150"
+    },
+    {
+      "city_or_area": "Starachowice",
+      "name": "Star Bike",
+      "operator": "Roovee",
+      "year_launched": "2024",
+      "stations": "11",
+      "bicycles": "145"
+    },
+    {
+      "city_or_area": "Strzegom",
+      "name": "",
+      "operator": "GeoVelo",
+      "year_launched": "2019",
+      "stations": "7",
+      "bicycles": "48"
+    },
+    {
+      "city_or_area": "Suchy Las",
+      "name": "Sucholeski Rower Gminny",
+      "operator": "Roovee",
+      "year_launched": "2020",
+      "stations": "5",
+      "bicycles": "10"
+    },
+    {
+      "city_or_area": "Suwałki",
+      "name": "Suwer",
+      "operator": "Roovee",
+      "year_launched": "2021",
+      "stations": "17",
+      "bicycles": "160"
+    },
+    {
+      "city_or_area": "Szamotuły",
+      "name": "Szamotuły Bike",
+      "operator": "Nextbike",
+      "year_launched": "2017",
+      "stations": "7",
+      "bicycles": "60"
+    },
+    {
+      "city_or_area": "Szczecin",
+      "name": "Bike S",
+      "operator": "Roovee",
+      "year_launched": "2014",
+      "stations": "123",
+      "bicycles": "877"
+    },
+    {
+      "city_or_area": "Szczecinek",
+      "name": "Szczecinecki Rower Miejski",
+      "operator": "Komunikacja Miejska w Szczecinku",
+      "year_launched": "2009",
+      "stations": "30",
+      "bicycles": "265"
+    },
+    {
+      "city_or_area": "gmina Ścinawa",
+      "name": "Ścinawski Rower Miejski",
+      "operator": "Roovee",
+      "year_launched": "2019",
+      "stations": "5",
+      "bicycles": "?"
+    },
+    {
+      "city_or_area": "Śrem",
+      "name": "Śremski Rower Miejski",
+      "operator": "Roovee",
+      "year_launched": "2019",
+      "stations": "10",
+      "bicycles": "25"
+    },
+    {
+      "city_or_area": "Tarnów",
+      "name": "Tarnowski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2018",
+      "stations": "18",
+      "bicycles": "190"
+    },
+    {
+      "city_or_area": "Toruń",
+      "name": "Toruński Rower Miejski",
+      "operator": "Roovee",
+      "year_launched": "2014",
+      "stations": "70",
+      "bicycles": "385"
+    },
+    {
+      "city_or_area": "aglomeracja trójmiejska",
+      "name": "Mevo",
+      "operator": "City Bike Global",
+      "year_launched": "2019",
+      "stations": "708",
+      "bicycles": "4200"
+    },
+    {
+      "city_or_area": "Tychowo",
+      "name": "Tychowski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2018",
+      "stations": "2",
+      "bicycles": "20"
+    },
+    {
+      "city_or_area": "Ustroń",
+      "name": "",
+      "operator": "GeoVelo",
+      "year_launched": "2019",
+      "stations": "",
+      "bicycles": "70"
+    },
+    {
+      "city_or_area": "Warszawa",
+      "name": "Veturilo",
+      "operator": "Nextbike",
+      "year_launched": "2012",
+      "stations": "348",
+      "bicycles": "3590"
+    },
+    {
+      "city_or_area": "Warszawa",
+      "name": "",
+      "operator": "Acro Bike",
+      "year_launched": "2017",
+      "stations": "brak",
+      "bicycles": "docelowo 500"
+    },
+    {
+      "city_or_area": "Wągrowiec",
+      "name": "",
+      "operator": "Roovee",
+      "year_launched": "2019",
+      "stations": "28",
+      "bicycles": "60"
+    },
+    {
+      "city_or_area": "Włocławek",
+      "name": "Włower",
+      "operator": "Roovee",
+      "year_launched": "2019",
+      "stations": "42",
+      "bicycles": "220"
+    },
+    {
+      "city_or_area": "Wolsztyn",
+      "name": "Wolsztyński Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2022",
+      "stations": "3",
+      "bicycles": "24"
+    },
+    {
+      "city_or_area": "Wrocław",
+      "name": "Wrocławski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2011",
+      "stations": "230",
+      "bicycles": "1500"
+    },
+    {
+      "city_or_area": "Zielona Góra",
+      "name": "Zielonogórski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2018",
+      "stations": "42",
+      "bicycles": "350"
+    },
+    {
+      "city_or_area": "Żary",
+      "name": "Żarskie Rowery",
+      "operator": "Roovee",
+      "year_launched": "2019",
+      "stations": "5",
+      "bicycles": "30"
+    },
+    {
+      "city_or_area": "Żmigród",
+      "name": "Ż-BIKE",
+      "operator": "Roovee",
+      "year_launched": "2019",
+      "stations": "5",
+      "bicycles": "?"
+    },
+    {
+      "city_or_area": "Żyrardów",
+      "name": "Żyrardowski Rower Miejski",
+      "operator": "Nextbike",
+      "year_launched": "2018",
+      "stations": "7",
+      "bicycles": "70"
+    }
+  ],
+  "meta": {
+    "title": "Systemy rowerów publicznych w Polsce - Free Download",
+    "description": "Lista działających systemów rowerów publicznych w Polsce: miejscowość lub obszar, nazwa systemu, operator, rok uruchomienia, liczba stacji i liczba rowerów. Contains 75 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Systemy rowerów publicznych w Polsce | ListBase",
+    "seo_description": "Download Systemy rowerów publicznych w Polsce — 75 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 75 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Lista_system%C3%B3w_rower%C3%B3w_publicznych_w_Polsce"
+    ]
+  }
+}
