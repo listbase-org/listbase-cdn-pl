@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-25T02:15:06.746Z",
-  "total_datasets": 658,
-  "total_records": 1102643,
+  "generated": "2026-12-25T02:15:15.760Z",
+  "total_datasets": 659,
+  "total_records": 1102706,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -6378,6 +6378,31 @@
         "xlsx": {
           "name": "pl-eurowizja_PL.xlsx",
           "size": 8662
+        }
+      }
+    },
+    {
+      "id": "pl-festiwal-piosenki-opole-edycje",
+      "name": "Krajowy Festiwal Piosenki Polskiej w Opolu – edycje",
+      "category": "music",
+      "record_count": 63,
+      "columns": [
+        "edition",
+        "year",
+        "date",
+        "venue"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Krajowy_Festiwal_Piosenki_Polskiej_w_Opolu",
+      "updated": "2026-12",
+      "size": 10206,
+      "files": {
+        "csv": {
+          "name": "pl-festiwal-piosenki-opole-edycje_PL.csv",
+          "size": 3800
+        },
+        "xlsx": {
+          "name": "pl-festiwal-piosenki-opole-edycje_PL.xlsx",
+          "size": 8660
         }
       }
     },

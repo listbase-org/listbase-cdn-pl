@@ -1,0 +1,424 @@
+{
+  "id": "pl-festiwal-piosenki-opole-edycje",
+  "name": "Krajowy Festiwal Piosenki Polskiej w Opolu – edycje",
+  "title": "Krajowy Festiwal Piosenki Polskiej w Opolu – edycje",
+  "description": "Lista edycji Krajowego Festiwalu Piosenki Polskiej w Opolu: numer edycji, rok, data i miejsce.",
+  "category": "music",
+  "source": "https://pl.wikipedia.org/wiki/Krajowy_Festiwal_Piosenki_Polskiej_w_Opolu",
+  "source_url": "https://pl.wikipedia.org/wiki/Krajowy_Festiwal_Piosenki_Polskiej_w_Opolu",
+  "updated": "2026-12",
+  "record_count": 63,
+  "columns": [
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "number"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "venue",
+      "label": "Venue",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edition": "1",
+      "year": "1963",
+      "date": "19–23 czerwca 1963",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "2",
+      "year": "1964",
+      "date": "24–28 czerwca 1964",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "3",
+      "year": "1965",
+      "date": "17–20 czerwca 1965",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "4",
+      "year": "1966",
+      "date": "23–26 czerwca 1966",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "5",
+      "year": "1967",
+      "date": "22–25 czerwca 1967",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "6",
+      "year": "1968",
+      "date": "27–30 czerwca 1968",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "7",
+      "year": "1969",
+      "date": "26–29 czerwca 1969",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "8",
+      "year": "1970",
+      "date": "25–28 czerwca 1970",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "9",
+      "year": "1971",
+      "date": "24–26 czerwca 1971",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "10",
+      "year": "1972",
+      "date": "21–24 czerwca 1972",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "11",
+      "year": "1973",
+      "date": "20–23 czerwca 1973",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "12",
+      "year": "1974",
+      "date": "26–29 czerwca 1974",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "13",
+      "year": "1975",
+      "date": "25–29 czerwca 1975",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "14",
+      "year": "1976",
+      "date": "23–27 czerwca 1976",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "15",
+      "year": "1977",
+      "date": "21–25 czerwca 1977",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "16",
+      "year": "1978",
+      "date": "19–23 czerwca 1978",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "17",
+      "year": "1979",
+      "date": "23–30 czerwca 1979",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "18",
+      "year": "1980",
+      "date": "25–29 czerwca 1980",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "19",
+      "year": "1981",
+      "date": "25–28 czerwca 1981",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "20",
+      "year": "1983",
+      "date": "30 czerwca–3 lipca 1983",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "21",
+      "year": "1984",
+      "date": "21–24 czerwca 1984",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "22",
+      "year": "1985",
+      "date": "26–29 czerwca 1985",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "23",
+      "year": "1986",
+      "date": "22–25 lipca 1986",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "24",
+      "year": "1987",
+      "date": "25–26 czerwca 1987",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "25",
+      "year": "1988",
+      "date": "23–26 czerwca 1988",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "26",
+      "year": "1989",
+      "date": "22–25 czerwca 1989",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "27",
+      "year": "1990",
+      "date": "20–24 czerwca 1990",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "28",
+      "year": "1991",
+      "date": "27–30 czerwca 1991",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "29",
+      "year": "1992",
+      "date": "19–20 czerwca 1992",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "30",
+      "year": "1993",
+      "date": "24–26 czerwca 1993",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "31",
+      "year": "1994",
+      "date": "22–25 czerwca 1994",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "32",
+      "year": "1995",
+      "date": "22–24 czerwca 1995",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "33",
+      "year": "1996",
+      "date": "28–29 czerwca 1996",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "34",
+      "year": "1997",
+      "date": "26–30 czerwca 1997",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "35",
+      "year": "1998",
+      "date": "25–27 czerwca 1998",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "36",
+      "year": "1999",
+      "date": "25–26 czerwca 1999",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "37",
+      "year": "2000",
+      "date": "22–23 czerwca 2000",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "38",
+      "year": "2001",
+      "date": "8–9 czerwca 2001",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "39",
+      "year": "2002",
+      "date": "28–29 maja 2002",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "40",
+      "year": "2003",
+      "date": "30–31 maja 2003",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "41",
+      "year": "2004",
+      "date": "29–30 maja 2004",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "42",
+      "year": "2005",
+      "date": "10–12 czerwca 2005",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "43",
+      "year": "2006",
+      "date": "2–4 czerwca 2006",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "44",
+      "year": "2007",
+      "date": "15–17 czerwca 2007",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "45",
+      "year": "2008",
+      "date": "13–15 czerwca 2008",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "46",
+      "year": "2009",
+      "date": "12–14 czerwca 2009",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "47",
+      "year": "2010",
+      "date": "10–12 września 2010",
+      "venue": "Kampus Politechniki Opolskiej"
+    },
+    {
+      "edition": "48",
+      "year": "2011",
+      "date": "10–11 czerwca 2011",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "49",
+      "year": "2012",
+      "date": "1–3 czerwca 2012",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "50",
+      "year": "2013",
+      "date": "14–16 czerwca 2013",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "51",
+      "year": "2014",
+      "date": "6–8 czerwca 2014",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "52",
+      "year": "2015",
+      "date": "12–14 czerwca 2015",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "53",
+      "year": "2016",
+      "date": "3–6 czerwca 2016",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "54",
+      "year": "2017",
+      "date": "15–17 września 2017",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "55",
+      "year": "2018",
+      "date": "8–11 czerwca 2018",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "56",
+      "year": "2019",
+      "date": "14–17 czerwca 2019",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "57",
+      "year": "2020",
+      "date": "4–7 września 2020",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "58",
+      "year": "2021",
+      "date": "3–6 września 2021",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "59",
+      "year": "2022",
+      "date": "17–20 czerwca 2022",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "60",
+      "year": "2023",
+      "date": "9–11 czerwca 2023",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "61",
+      "year": "2024",
+      "date": "31 maja–2 czerwca 2024",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "62",
+      "year": "2025",
+      "date": "12–15 czerwca 2025",
+      "venue": "Amfiteatr Tysiąclecia"
+    },
+    {
+      "edition": "63",
+      "year": "2026",
+      "date": "4–7 czerwca 2026",
+      "venue": "Amfiteatr Tysiąclecia"
+    }
+  ],
+  "meta": {
+    "title": "Krajowy Festiwal Piosenki Polskiej w Opolu – edycje - Free Download",
+    "description": "Lista edycji Krajowego Festiwalu Piosenki Polskiej w Opolu: numer edycji, rok, data i miejsce. Contains 63 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Krajowy Festiwal Piosenki Polskiej w Opolu – edycje | ListBase",
+    "seo_description": "Download Krajowy Festiwal Piosenki Polskiej w Opolu – edycje — 63 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 63 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Krajowy_Festiwal_Piosenki_Polskiej_w_Opolu"
+    ]
+  }
+}
