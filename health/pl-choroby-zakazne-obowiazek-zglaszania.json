@@ -1,0 +1,296 @@
+{
+  "id": "pl-choroby-zakazne-obowiazek-zglaszania",
+  "name": "Choroby zakaźne podlegające obowiązkowi zgłaszania w Polsce",
+  "title": "Choroby zakaźne podlegające obowiązkowi zgłaszania w Polsce",
+  "description": "Lista chorób zakaźnych podlegających obowiązkowi zgłaszania w Polsce według rozporządzenia Ministra Zdrowia, z podziałem na część I (zgłaszane telefonicznie) i część II.",
+  "category": "health",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 65,
+  "columns": [
+    {
+      "key": "disease",
+      "label": "Disease",
+      "type": "string"
+    },
+    {
+      "key": "list_part",
+      "label": "List Part",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "disease": "błonica",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "bruceloza",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "cholera lub zakażenie toksynotwórczym szczepem Vibrio cholerae",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "gorączka krwotoczna Ebola (EVD) oraz wirusowe gorączki krwotoczne o wysokiej śmiertelności, w tym Marburg i Lassa",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "dżuma",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "gorączka Q",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "grypa wywołana nowym lub niesubtypowalnym szczepem wirusa",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "grypa ptaków u ludzi lub grypa wywołana innymi szczepami pochodzenia zwierzęcego u ludzi",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "inwazyjne zakażenia Neisseria meningitidis",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "odra",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "ospa prawdziwa",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "ostre nagminne porażenie dziecięce (poliomyelitis)",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "wąglik w postaci płucnej",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "zespoły ciężkiej ostrej niewydolności oddechowej (SARI) lub innej niewydolności narządowej o etiologii infekcyjnej lub nieustalone",
+      "list_part": "Lista chorób zakaźnych cz. I"
+    },
+    {
+      "disease": "bąblowica i wągrzyca",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "biegunki o etiologii infekcyjnej lub nieustalonej u dzieci do lat 2",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "borelioza z Lyme",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "chlamydiozy – przenoszone drogą płciową",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "Chikungunya",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "choroba Creutzfeldta-Jakoba i inne encefalopatie gąbczaste",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "czerwonka bakteryjna",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "dury rzekome A, B, C i zakażenia pałeczkami rzekomodurowymi",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "dur wysypkowy (w tym choroba Brill-Zinssera) i inne riketsjozy",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "giardioza",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "gruźlica",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "grypa (sezonowa) – zachorowania potwierdzone dodatnim wynikiem badań laboratoryjnych mających na celu izolację wirusa grypy lub wykrycie kwasu nukleinowego wirusa grypy",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "inwazyjne zakażenia Streptococcus pneumoniae",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "inwazyjne zakażenia Streptococcus pyogenes",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "inwazyjne zakażenie Haemophilus influenzae",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "jersinioza",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "kampylobakterioza",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "kiła",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "kryptosporydioza",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "krztusiec",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "legioneloza",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "leptospirozy",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "listerioza",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "mikobakteriozy",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "nagminne zapalenie przyusznic (świnka)",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "nosacizna",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "ornitozy",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "ospa wietrzna",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "ostre porażenia wiotkie, w tym zespół Guillaina-Barrégo – u dzieci do 15. roku życia",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "płonica",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "pryszczyca",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "różyczka i zespół różyczki wrodzonej",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "rzeżączka",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "salmonellozy inne niż wywołane przez pałeczki Salmonella typhi i Salmonella paratyphi A, B, C",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "tężec",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "toksoplazmoza wrodzona",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "tularemia",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "wąglik",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "wirusowe gorączki krwotoczne, w tym żółta gorączka",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "wirusowe zapalenia wątroby (A, B, C, inne) oraz zakażenia wywołane przez wirusy zapalenia wątroby",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "włośnica",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "wścieklizna",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "zakażenia żołądkowo-jelitowe oraz zatrucia pokarmowe o etiologii infekcyjnej lub nieustalonej",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "zakażenie ludzkim wirusem niedoboru odporności (HIV) i zespół nabytego niedoboru odporności (AIDS)",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "zakażenia wirusem zachodniego Nilu",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "zapalenia opon mózgowo rdzeniowych lub mózgu o etiologii infekcyjnej lub nieustalonej",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "zatrucie jadem kiełbasianym ( botulizm )",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "zespół hemolityczno-mocznicowy i inne postaci zakażenia werotoksycznymi pałeczkami Escherichia coli (STEC/VTEC)",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "zimnica ( malaria )",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "zakażenia objawowe wywołane przez Clostridium difficile",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    },
+    {
+      "disease": "zakażenia objawowe wywołane przez Enterobacterales produkujące karbapenemazy (CPE)",
+      "list_part": "Lista chorób zakaźnych cz. II"
+    }
+  ],
+  "meta": {
+    "title": "Choroby zakaźne podlegające obowiązkowi zgłaszania w Polsce - Free Download",
+    "description": "Lista chorób zakaźnych podlegających obowiązkowi zgłaszania w Polsce według rozporządzenia Ministra Zdrowia, z podziałem na część I (zgłaszane telefonicznie) i część II. Contains 65 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Choroby zakaźne podlegające obowiązkowi zgłaszania w Polsce | ListBase",
+    "seo_description": "Download Choroby zakaźne podlegające obowiązkowi zgłaszania w Polsce — 65 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 65 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

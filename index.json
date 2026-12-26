@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-25T02:15:15.760Z",
-  "total_datasets": 659,
-  "total_records": 1102706,
+  "generated": "2026-12-26T02:34:41.718Z",
+  "total_datasets": 660,
+  "total_records": 1102771,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -4955,6 +4955,29 @@
         "xlsx": {
           "name": "pl-apteki_PL.xlsx",
           "size": 302662
+        }
+      }
+    },
+    {
+      "id": "pl-choroby-zakazne-obowiazek-zglaszania",
+      "name": "Choroby zakaźne podlegające obowiązkowi zgłaszania w Polsce",
+      "category": "health",
+      "record_count": 65,
+      "columns": [
+        "disease",
+        "list_part"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9787,
+      "files": {
+        "csv": {
+          "name": "pl-choroby-zakazne-obowiazek-zglaszania_PL.csv",
+          "size": 5031
+        },
+        "xlsx": {
+          "name": "pl-choroby-zakazne-obowiazek-zglaszania_PL.xlsx",
+          "size": 8839
         }
       }
     },
