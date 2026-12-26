@@ -1,0 +1,86 @@
+{
+  "id": "pl-publiczne-uczelnie-ekonomiczne",
+  "name": "Publiczne uczelnie ekonomiczne w Polsce",
+  "title": "Publiczne uczelnie ekonomiczne w Polsce",
+  "description": "Publiczne uczelnie ekonomiczne w Polsce z siedzibą, krótką historią i liczbą studentów.",
+  "category": "education",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 5,
+  "columns": [
+    {
+      "key": "no",
+      "label": "No",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "seat",
+      "label": "Seat",
+      "type": "string"
+    },
+    {
+      "key": "history",
+      "label": "History",
+      "type": "string"
+    },
+    {
+      "key": "students",
+      "label": "Students",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "no": "1.",
+      "name": "Szkoła Główna Handlowa w Warszawie",
+      "seat": "Warszawa",
+      "history": "Powstała w 1906 jako Prywatne Kursy Handlowe Męskie Augusta Zielińskiego . W latach 1949–1991 uczelnia nosiła nazwę Szkoła Główna Planowania i Statystyki . Pod obecną nazwą uczelnia funkcjonowała od 1933 do 1949 i ponownie od 1991 roku.",
+      "students": "13 782"
+    },
+    {
+      "no": "2.",
+      "name": "Uniwersytet Ekonomiczny w Krakowie",
+      "seat": "Kraków",
+      "history": "Uczelnia powstała w 1925 , status uniwersytetu od 2007 roku . Wywodzi się z założonego w 1925 Wyższego Studium Handlowego. W latach 1974–2007 uczelnia nosiła nazwę Akademia Ekonomiczna .",
+      "students": "19 671"
+    },
+    {
+      "no": "3.",
+      "name": "Uniwersytet Ekonomiczny we Wrocławiu",
+      "seat": "Wrocław",
+      "history": "Uczelnia powstała w 1947 , status uniwersytetu od 2008 roku . Wywodzi się z założonej w 1947 Wyższej Szkoły Handlowej, przekształconej następnie w Wyższą Szkołę Ekonomiczną (1950) i Akademię Ekonomiczną im. Oskara Langego (1974) .",
+      "students": "12 364"
+    },
+    {
+      "no": "4.",
+      "name": "Uniwersytet Ekonomiczny w Poznaniu",
+      "seat": "Poznań",
+      "history": "Uczelnia powstała w 1926 , status uniwersytetu od 2008 roku . Wywodzi się z założonej w 1926 Wyższej Szkoły Handlowej. Na przestrzeni lat uczelnia nosiła m.in. nazwę Akademia Ekonomiczna w Poznaniu (1974–2008) .",
+      "students": "10 401"
+    },
+    {
+      "no": "5.",
+      "name": "Uniwersytet Ekonomiczny w Katowicach",
+      "seat": "Katowice",
+      "history": "Uczelnia powstała w 1937 , status uniwersytetu od 2010 roku . Wywodzi się z uruchomionego w 1937 Wyższego Studium Nauk Społeczno-Gospodarczych. W 1972 uczelnia otrzymała imię Karola Adamieckiego , a w 1974 nazwę Akademia Ekonomiczna .",
+      "students": "10 345"
+    }
+  ],
+  "meta": {
+    "title": "Publiczne uczelnie ekonomiczne w Polsce - Free Download",
+    "description": "Publiczne uczelnie ekonomiczne w Polsce z siedzibą, krótką historią i liczbą studentów. Contains 5 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Publiczne uczelnie ekonomiczne w Polsce | ListBase",
+    "seo_description": "Download Publiczne uczelnie ekonomiczne w Polsce — 5 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 5 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

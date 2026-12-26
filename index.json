@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-26T02:34:51.127Z",
-  "total_datasets": 661,
-  "total_records": 1102897,
+  "generated": "2026-12-26T02:35:00.979Z",
+  "total_datasets": 662,
+  "total_records": 1102902,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1173,6 +1173,32 @@
         "xlsx": {
           "name": "pl-przedszkola_PL.xlsx",
           "size": 289740
+        }
+      }
+    },
+    {
+      "id": "pl-publiczne-uczelnie-ekonomiczne",
+      "name": "Publiczne uczelnie ekonomiczne w Polsce",
+      "category": "education",
+      "record_count": 5,
+      "columns": [
+        "no",
+        "name",
+        "seat",
+        "history",
+        "students"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3397,
+      "files": {
+        "csv": {
+          "name": "pl-publiczne-uczelnie-ekonomiczne_PL.csv",
+          "size": 1524
+        },
+        "xlsx": {
+          "name": "pl-publiczne-uczelnie-ekonomiczne_PL.xlsx",
+          "size": 7415
         }
       }
     },
