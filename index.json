@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-26T02:34:41.718Z",
-  "total_datasets": 660,
-  "total_records": 1102771,
+  "generated": "2026-12-26T02:34:51.127Z",
+  "total_datasets": 661,
+  "total_records": 1102897,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "math",
@@ -6210,6 +6210,33 @@
         "xlsx": {
           "name": "pl-ustawy-ochrony-zdrowia_PL.xlsx",
           "size": 9359
+        }
+      }
+    },
+    {
+      "id": "pl-zwierzchnicy-prokuratury",
+      "name": "Zwierzchnicy prokuratury w Polsce",
+      "category": "law",
+      "record_count": 126,
+      "columns": [
+        "name",
+        "term",
+        "period",
+        "office",
+        "office_detail",
+        "source_text"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 40773,
+      "files": {
+        "csv": {
+          "name": "pl-zwierzchnicy-prokuratury_PL.csv",
+          "size": 23734
+        },
+        "xlsx": {
+          "name": "pl-zwierzchnicy-prokuratury_PL.xlsx",
+          "size": 13678
         }
       }
     },
