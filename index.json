@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-27T02:28:50.490Z",
-  "total_datasets": 664,
-  "total_records": 1103075,
+  "generated": "2026-12-27T02:28:58.530Z",
+  "total_datasets": 665,
+  "total_records": 1103201,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -15475,6 +15475,31 @@
         "xlsx": {
           "name": "pl-najstarsi-ludzie_PL.xlsx",
           "size": 11200
+        }
+      }
+    },
+    {
+      "id": "pl-polonia-na-swiecie-wedlug-panstw",
+      "name": "Polonia na świecie według państw",
+      "category": "society",
+      "record_count": 126,
+      "columns": [
+        "panstwo",
+        "liczebnosc_2007_szacunek",
+        "artykul_o_polonii",
+        "oficjalna_liczba_polakow"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 23422,
+      "files": {
+        "csv": {
+          "name": "pl-polonia-na-swiecie-wedlug-panstw_PL.csv",
+          "size": 5919
+        },
+        "xlsx": {
+          "name": "pl-polonia-na-swiecie-wedlug-panstw_PL.xlsx",
+          "size": 11368
         }
       }
     },
