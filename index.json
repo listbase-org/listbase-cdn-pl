@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-27T02:28:42.080Z",
-  "total_datasets": 663,
-  "total_records": 1102918,
+  "generated": "2026-12-27T02:28:50.490Z",
+  "total_datasets": 664,
+  "total_records": 1103075,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -922,6 +922,34 @@
         "xlsx": {
           "name": "pl-przecietne-wynagrodzenie_PL.xlsx",
           "size": 10059
+        }
+      }
+    },
+    {
+      "id": "pl-sieci-handlowe-w-polsce",
+      "name": "Sieci handlowe w Polsce",
+      "category": "economy",
+      "record_count": 157,
+      "columns": [
+        "kategoria",
+        "siec_handlowa",
+        "rodzaj",
+        "liczba_sklepow",
+        "siedziba",
+        "wlasciciel",
+        "uwagi"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 39232,
+      "files": {
+        "csv": {
+          "name": "pl-sieci-handlowe-w-polsce_PL.csv",
+          "size": 13542
+        },
+        "xlsx": {
+          "name": "pl-sieci-handlowe-w-polsce_PL.xlsx",
+          "size": 14647
         }
       }
     },

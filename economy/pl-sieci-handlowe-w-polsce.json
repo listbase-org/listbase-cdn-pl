@@ -1,0 +1,1474 @@
+{
+  "id": "pl-sieci-handlowe-w-polsce",
+  "name": "Sieci handlowe w Polsce",
+  "title": "Sieci handlowe w Polsce",
+  "description": "Sieci handlowe działające w Polsce: rodzaj, liczba sklepów, siedziba, właściciel i uwagi.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 157,
+  "columns": [
+    {
+      "key": "kategoria",
+      "label": "Kategoria",
+      "type": "string"
+    },
+    {
+      "key": "siec_handlowa",
+      "label": "Siec Handlowa",
+      "type": "string"
+    },
+    {
+      "key": "rodzaj",
+      "label": "Rodzaj",
+      "type": "string"
+    },
+    {
+      "key": "liczba_sklepow",
+      "label": "Liczba Sklepow",
+      "type": "number"
+    },
+    {
+      "key": "siedziba",
+      "label": "Siedziba",
+      "type": "string"
+    },
+    {
+      "key": "wlasciciel",
+      "label": "Wlasciciel",
+      "type": "string"
+    },
+    {
+      "key": "uwagi",
+      "label": "Uwagi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Euro Sklep",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "449",
+      "siedziba": "Polska",
+      "wlasciciel": "Eurocash",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Pokusa",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "178",
+      "siedziba": "Polska",
+      "wlasciciel": "Nasz Polski Detal",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Avita",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "67",
+      "siedziba": "Polska",
+      "wlasciciel": "Delko",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Topaz",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "116+",
+      "siedziba": "Polska",
+      "wlasciciel": "Zbigniew Paczóski",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Wizan",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "63",
+      "siedziba": "Polska",
+      "wlasciciel": "Małopolska Spółdzielnia Handlowa",
+      "uwagi": "Markety tylko w jednym regionie."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Biedronka",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "3500+",
+      "siedziba": "Polska",
+      "wlasciciel": "Jeronimo Martins",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Żabka",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "10412",
+      "siedziba": "Polska",
+      "wlasciciel": "CVC Capital Partners",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Lewiatan",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "3200+",
+      "siedziba": "Polska",
+      "wlasciciel": "Eurocash",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Społem",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "2400",
+      "siedziba": "Polska",
+      "wlasciciel": "KZRSS \"Społem\"",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Groszek",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "2194",
+      "siedziba": "Polska",
+      "wlasciciel": "Eurocash",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Rabat Detal",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "2000+",
+      "siedziba": "Polska",
+      "wlasciciel": "Specjał",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Lidl",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "800+",
+      "siedziba": "Niemcy",
+      "wlasciciel": "Dieter Schwarz",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Top Market",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "371",
+      "siedziba": "Polska",
+      "wlasciciel": "Polska Grupa Supermarketów",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Stokrotka",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "1000+",
+      "siedziba": "Polska",
+      "wlasciciel": "Maxima Grupė",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Netto",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "662",
+      "siedziba": "Dania",
+      "wlasciciel": "Salling Group",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Polomarket",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "283",
+      "siedziba": "Polska",
+      "wlasciciel": "Leszek Duszyński i Mirosław Podeszwik",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Aldi",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "322",
+      "siedziba": "Niemcy",
+      "wlasciciel": "rodzina Albrechtów",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "SPAR",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "388",
+      "siedziba": "Polska",
+      "wlasciciel": "Specjał",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "SPAR Express",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "44",
+      "siedziba": "Polska",
+      "wlasciciel": "Specjał",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "ABC",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "7302",
+      "siedziba": "Polska",
+      "wlasciciel": "Eurocash",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Rosa",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "130+",
+      "siedziba": "Polska",
+      "wlasciciel": "Vita Idea",
+      "uwagi": "Markety tylko w 2 regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Dino",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "2406",
+      "siedziba": "Polska",
+      "wlasciciel": "Tomasz Biernacki",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Livio",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "3000",
+      "siedziba": "Polska",
+      "wlasciciel": "Specjał",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Odido",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "2500+",
+      "siedziba": "Polska",
+      "wlasciciel": "Metro AG",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Minuta8",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "95",
+      "siedziba": "Polska",
+      "wlasciciel": "Polska Grupa Supermarketów",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Intermarché",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "199",
+      "siedziba": "Francja",
+      "wlasciciel": "Les Mousquetaires",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Arhelan",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "101",
+      "siedziba": "Polska",
+      "wlasciciel": "rodzina Burczyńskich",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Chata Polska",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "302",
+      "siedziba": "Polska",
+      "wlasciciel": "Robert Siemiński",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Chorten",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "2036",
+      "siedziba": "Polska",
+      "wlasciciel": "różni współudziałowcy",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Frac",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "28",
+      "siedziba": "Polska",
+      "wlasciciel": "rodzina Frąc",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Auchan Supermarket",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "53",
+      "siedziba": "Francja",
+      "wlasciciel": "rodzina Mulliez",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Moje Auchan",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "9",
+      "siedziba": "Francja",
+      "wlasciciel": "rodzina Mulliez",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Carrefour Market",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "148",
+      "siedziba": "Francja",
+      "wlasciciel": "Groupe Carrefour",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Carrefour Express",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "422",
+      "siedziba": "Francja",
+      "wlasciciel": "Groupe Carrefour",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Globi",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "153",
+      "siedziba": "Francja",
+      "wlasciciel": "Groupe Carrefour",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Supeco",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "1",
+      "siedziba": "Francja",
+      "wlasciciel": "Groupe Carrefour",
+      "uwagi": "Wszystkie sklepy zamknięto 30 czerwca 2026."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Słoneczko Sklep 24",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "2",
+      "siedziba": "Polska",
+      "wlasciciel": "Marek Lesiak",
+      "uwagi": "Markety tylko w jednym regionie."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Witaj",
+      "rodzaj": "Convenience store",
+      "liczba_sklepow": "51",
+      "siedziba": "Polska",
+      "wlasciciel": "Polski Handel",
+      "uwagi": "Markety tylko w jednym regionie."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Słoneczko",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "26",
+      "siedziba": "Polska",
+      "wlasciciel": "Delko",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Sedal",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "19",
+      "siedziba": "Polska",
+      "wlasciciel": "Delko",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Główne sieci handlowe",
+      "siec_handlowa": "Wafelek",
+      "rodzaj": "Supermarket",
+      "liczba_sklepow": "25",
+      "siedziba": "Polska",
+      "wlasciciel": "rodzina Gołębiowskich",
+      "uwagi": "Brak marketów w niektórych regionach."
+    },
+    {
+      "kategoria": "Hipermarkety",
+      "siec_handlowa": "Kaufland",
+      "rodzaj": "Hipermarket",
+      "liczba_sklepow": "253",
+      "siedziba": "Niemcy",
+      "wlasciciel": "Dieter Schwarz",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Hipermarkety",
+      "siec_handlowa": "Carrefour",
+      "rodzaj": "Hipermarket",
+      "liczba_sklepow": "95",
+      "siedziba": "Francja",
+      "wlasciciel": "Groupe Carrefour",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Hipermarkety",
+      "siec_handlowa": "E.Leclerc",
+      "rodzaj": "Hipermarket",
+      "liczba_sklepow": "40",
+      "siedziba": "Francja",
+      "wlasciciel": "różni właściciele",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Hipermarkety",
+      "siec_handlowa": "Auchan",
+      "rodzaj": "Hipermarket",
+      "liczba_sklepow": "72",
+      "siedziba": "Francja",
+      "wlasciciel": "rodzina Mulliez",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Hipermarkety",
+      "siec_handlowa": "bi1",
+      "rodzaj": "Hipermarket",
+      "liczba_sklepow": "8",
+      "siedziba": "Francja",
+      "wlasciciel": "Schiever",
+      "uwagi": "We Francji są to supermarkety."
+    },
+    {
+      "kategoria": "Sklepy delikatesowe",
+      "siec_handlowa": "Piotruś Pan",
+      "rodzaj": "Delikatesy",
+      "liczba_sklepow": "37",
+      "siedziba": "Polska",
+      "wlasciciel": "Aleksander Baczyk",
+      "uwagi": "Markety znajdują się tylko w jednym regionie."
+    },
+    {
+      "kategoria": "Sklepy delikatesowe",
+      "siec_handlowa": "Five o'clock",
+      "rodzaj": "Delikatesy",
+      "liczba_sklepow": "23",
+      "siedziba": "Polska",
+      "wlasciciel": "Bartosz Siess i Magnus Brzezicki",
+      "uwagi": "Specjalizacja kawa i herbata."
+    },
+    {
+      "kategoria": "Sklepy delikatesowe",
+      "siec_handlowa": "Delikatesy Centrum",
+      "rodzaj": "Delikatesy",
+      "liczba_sklepow": "1341",
+      "siedziba": "Polska",
+      "wlasciciel": "Eurocash",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Sklepy delikatesowe",
+      "siec_handlowa": "Delikatesy Justynka",
+      "rodzaj": "Delikatesy",
+      "liczba_sklepow": "15",
+      "siedziba": "Polska",
+      "wlasciciel": "Janusz Poznański i Justyna Poznańska",
+      "uwagi": "Markety znajdują się tylko w jednym regionie."
+    },
+    {
+      "kategoria": "Hurtownie typu cash and carry",
+      "siec_handlowa": "Eurocash Cash&Carry",
+      "rodzaj": "Cash and carry",
+      "liczba_sklepow": "150",
+      "siedziba": "Polska",
+      "wlasciciel": "Eurocash",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Hurtownie typu cash and carry",
+      "siec_handlowa": "Makro",
+      "rodzaj": "Cash and carry",
+      "liczba_sklepow": "29",
+      "siedziba": "Niemcy",
+      "wlasciciel": "Metro AG",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Hurtownie typu cash and carry",
+      "siec_handlowa": "Selgros",
+      "rodzaj": "Cash and carry",
+      "liczba_sklepow": "19",
+      "siedziba": "Niemcy",
+      "wlasciciel": "Transgourmet Holding AG",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Hurtownie typu cash and carry",
+      "siec_handlowa": "A&K Hurtmarket",
+      "rodzaj": "Hurtownia",
+      "liczba_sklepow": "8",
+      "siedziba": "Polska",
+      "wlasciciel": "Delko",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Hurtownie typu cash and carry",
+      "siec_handlowa": "Wafelek Hurtownia",
+      "rodzaj": "Hurtownia",
+      "liczba_sklepow": "2",
+      "siedziba": "Polska",
+      "wlasciciel": "rodzina Gołębiowskich",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "Fotojoker",
+      "rodzaj": "Fotografia cyfrowa",
+      "liczba_sklepow": "46",
+      "siedziba": "Polska",
+      "wlasciciel": "Cewe",
+      "uwagi": "Reprodukcja fotografii, fotoksiążki, a także aparaty i sprzęt fotograficzny."
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "iSpot",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "25",
+      "siedziba": "Polska",
+      "wlasciciel": "Hill Ventures",
+      "uwagi": "Apple Premium Reseller."
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "Komputronik",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "376",
+      "siedziba": "Polska",
+      "wlasciciel": "rodzina Buczkowskich",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "Media Expert",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "480",
+      "siedziba": "Polska",
+      "wlasciciel": "rodzina Grzebitów",
+      "uwagi": "część grupy Euronics."
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "Media Markt",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "90",
+      "siedziba": "Niemcy",
+      "wlasciciel": "Ceconomy AG",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "Max Elektro﻿(inne języki)",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "426",
+      "siedziba": "Polska",
+      "wlasciciel": "rodzina Tomaszków",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "Neonet",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "300",
+      "siedziba": "Polska",
+      "wlasciciel": "grupa x-kom",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "Partner",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "200",
+      "siedziba": "Polska",
+      "wlasciciel": "Mirosław Miciukiewicz",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "RTV Euro AGD",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "286",
+      "siedziba": "Polska",
+      "wlasciciel": "różni właściciele",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "x-kom",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "27",
+      "siedziba": "Polska",
+      "wlasciciel": "grupa x-kom",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "CeX",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "10",
+      "siedziba": "Wielka Brytania",
+      "wlasciciel": "Complete Entertainment eXchange",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "Cortland",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "14",
+      "siedziba": "Polska",
+      "wlasciciel": "Hill Ventures",
+      "uwagi": "Sprzedawca Apple Premium Polska"
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "AppleFix",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "4",
+      "siedziba": "Polska",
+      "wlasciciel": "Zenon Łuczak",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Elektronika użytkowa",
+      "siec_handlowa": "Lantre",
+      "rodzaj": "Elektronika",
+      "liczba_sklepow": "3",
+      "siedziba": "Polska",
+      "wlasciciel": "Artur Drzewiecki",
+      "uwagi": "Autoryzowany dystrybutor Apple"
+    },
+    {
+      "kategoria": "Kultura i multimedia",
+      "siec_handlowa": "Empik",
+      "rodzaj": "Multimedia",
+      "liczba_sklepow": "265",
+      "siedziba": "Polska",
+      "wlasciciel": "Ewa Szmidt-Belcarz",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Kultura i multimedia",
+      "siec_handlowa": "Inmedio﻿(inne języki)",
+      "rodzaj": "Multimedia",
+      "liczba_sklepow": "450",
+      "siedziba": "Polska",
+      "wlasciciel": "Eurocash",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Kultura i multimedia",
+      "siec_handlowa": "Mole Mole",
+      "rodzaj": "Księgarnia",
+      "liczba_sklepow": "0",
+      "siedziba": "Polska",
+      "wlasciciel": "Grupa Empik",
+      "uwagi": "Wszystkie sklepy zostały zamknięte 8 maja 2020 r."
+    },
+    {
+      "kategoria": "Kultura i multimedia",
+      "siec_handlowa": "Świat Książki",
+      "rodzaj": "Księgarnia",
+      "liczba_sklepow": "110",
+      "siedziba": "Polska",
+      "wlasciciel": "Dressler Dublin",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Kultura i multimedia",
+      "siec_handlowa": "Trafika",
+      "rodzaj": "Multimedia",
+      "liczba_sklepow": "156",
+      "siedziba": "Polska",
+      "wlasciciel": "Tabak Local Investment s.r.o.",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Kultura i multimedia",
+      "siec_handlowa": "Kolporter",
+      "rodzaj": "Multimedia",
+      "liczba_sklepow": "800 (z górnym dociskiem)",
+      "siedziba": "Polska",
+      "wlasciciel": "Krzysztof Klicki",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Kultura i multimedia",
+      "siec_handlowa": "Relay",
+      "rodzaj": "Multimedia",
+      "liczba_sklepow": "86",
+      "siedziba": "Polska",
+      "wlasciciel": "Lagardère",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Meble",
+      "siec_handlowa": "IKEA",
+      "rodzaj": "Meble",
+      "liczba_sklepow": "12",
+      "siedziba": "Szwecja",
+      "wlasciciel": "Ingka Holding",
+      "uwagi": "Meble do samodzielnego montażu"
+    },
+    {
+      "kategoria": "Meble",
+      "siec_handlowa": "Abra Meble",
+      "rodzaj": "Meble",
+      "liczba_sklepow": "100",
+      "siedziba": "Polska",
+      "wlasciciel": "Steinhoff International",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Meble",
+      "siec_handlowa": "Black Red White",
+      "rodzaj": "Meble",
+      "liczba_sklepow": "431",
+      "siedziba": "Polska",
+      "wlasciciel": "Tadeusz Chmiel",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Meble",
+      "siec_handlowa": "Bodzio",
+      "rodzaj": "Meble",
+      "liczba_sklepow": "320",
+      "siedziba": "Polska",
+      "wlasciciel": "Bogdan Szewczyk",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Meble",
+      "siec_handlowa": "Jysk Nordic",
+      "rodzaj": "Meble",
+      "liczba_sklepow": "234",
+      "siedziba": "Dania",
+      "wlasciciel": "Lars Larsen Group",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Meble",
+      "siec_handlowa": "Kler",
+      "rodzaj": "Meble",
+      "liczba_sklepow": "35",
+      "siedziba": "Polska",
+      "wlasciciel": "Piotr Kler",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Meble",
+      "siec_handlowa": "VOX",
+      "rodzaj": "Meble",
+      "liczba_sklepow": "178",
+      "siedziba": "Polska",
+      "wlasciciel": "Piotr Voelkel",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Meble",
+      "siec_handlowa": "Mercus",
+      "rodzaj": "Meble",
+      "liczba_sklepow": "6",
+      "siedziba": "Polska",
+      "wlasciciel": "KGHM",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Sieci sklepów z narzędziami",
+      "siec_handlowa": "Komfort",
+      "rodzaj": "Wyposażenie i wykończenie domu",
+      "liczba_sklepow": "159",
+      "siedziba": "Polska",
+      "wlasciciel": "Michał Sołowow",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Sieci sklepów z narzędziami",
+      "siec_handlowa": "PSB-Mrówka",
+      "rodzaj": "Market budowlany",
+      "liczba_sklepow": "318",
+      "siedziba": "Polska",
+      "wlasciciel": "Grupa PSB Handel",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Sieci sklepów z narzędziami",
+      "siec_handlowa": "Castorama",
+      "rodzaj": "Market budowlany",
+      "liczba_sklepow": "98",
+      "siedziba": "Francja",
+      "wlasciciel": "Kingfisher",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Sieci sklepów z narzędziami",
+      "siec_handlowa": "Leroy Merlin",
+      "rodzaj": "Market budowlany",
+      "liczba_sklepow": "72",
+      "siedziba": "Francja",
+      "wlasciciel": "rodzina Mulliez",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Sieci sklepów z narzędziami",
+      "siec_handlowa": "Bricomarché",
+      "rodzaj": "Market budowlany",
+      "liczba_sklepow": "170",
+      "siedziba": "Francja",
+      "wlasciciel": "Les Mousquetaires",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Sieci sklepów z narzędziami",
+      "siec_handlowa": "OBI",
+      "rodzaj": "Market budowlany",
+      "liczba_sklepow": "61",
+      "siedziba": "Niemcy",
+      "wlasciciel": "Tengelmann Group",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Sieci sklepów z narzędziami",
+      "siec_handlowa": "Bricoman",
+      "rodzaj": "Market budowlany",
+      "liczba_sklepow": "9",
+      "siedziba": "Francja",
+      "wlasciciel": "rodzina Mulliez",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Sieci sklepów z narzędziami",
+      "siec_handlowa": "Buduj24.pl",
+      "rodzaj": "Market budowlany",
+      "liczba_sklepow": "1",
+      "siedziba": "Polska",
+      "wlasciciel": "Jacek Sala",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Sieci sklepów z narzędziami",
+      "siec_handlowa": "Maldrew",
+      "rodzaj": "Market budowlany",
+      "liczba_sklepow": "3",
+      "siedziba": "Polska",
+      "wlasciciel": "Stanisław Smoleń",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Apteki",
+      "siec_handlowa": "Drogeria Natura",
+      "rodzaj": "Apteka",
+      "liczba_sklepow": "257",
+      "siedziba": "Polska",
+      "wlasciciel": "Mutares",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Apteki",
+      "siec_handlowa": "Blue Stop",
+      "rodzaj": "Apteka",
+      "liczba_sklepow": "141",
+      "siedziba": "Polska",
+      "wlasciciel": "Delko",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Apteki",
+      "siec_handlowa": "Douglas",
+      "rodzaj": "Kosmetyki",
+      "liczba_sklepow": "113",
+      "siedziba": "Niemcy",
+      "wlasciciel": "CVC Capital Partners",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Apteki",
+      "siec_handlowa": "Koliber",
+      "rodzaj": "Kosmetyki",
+      "liczba_sklepow": "170+",
+      "siedziba": "Polska",
+      "wlasciciel": "Eurocash",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Apteki",
+      "siec_handlowa": "Rossmann",
+      "rodzaj": "Apteka",
+      "liczba_sklepow": "1395",
+      "siedziba": "Niemcy",
+      "wlasciciel": "rodzina Rossmann",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Apteki",
+      "siec_handlowa": "Sephora",
+      "rodzaj": "Kosmetyki",
+      "liczba_sklepow": "93",
+      "siedziba": "Francja",
+      "wlasciciel": "LVHM",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Apteki",
+      "siec_handlowa": "Super-Pharm",
+      "rodzaj": "Apteka",
+      "liczba_sklepow": "76",
+      "siedziba": "Izrael",
+      "wlasciciel": "rodzina Kofflerów",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Apteki",
+      "siec_handlowa": "Laboo",
+      "rodzaj": "Apteka",
+      "liczba_sklepow": "670",
+      "siedziba": "Polska",
+      "wlasciciel": "różni właściciele",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Apteki",
+      "siec_handlowa": "Hebe",
+      "rodzaj": "Apteka",
+      "liczba_sklepow": "430",
+      "siedziba": "Polska",
+      "wlasciciel": "Jeronimo Martins",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Apteki",
+      "siec_handlowa": "Refan",
+      "rodzaj": "Kosmetyki",
+      "liczba_sklepow": "100",
+      "siedziba": "Polska",
+      "wlasciciel": "Angel Popov",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "PARFOIS﻿(inne języki)",
+      "rodzaj": "Akcesoria modowe",
+      "liczba_sklepow": "22",
+      "siedziba": "Portugalia",
+      "wlasciciel": "Manuela Medeiros",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "C&A",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "40",
+      "siedziba": "Belgia/Niemcy",
+      "wlasciciel": "COFRA",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Ryłko",
+      "rodzaj": "Buty",
+      "liczba_sklepow": "146",
+      "siedziba": "Polska",
+      "wlasciciel": "Stanisław Ryłko",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Deep",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "89",
+      "siedziba": "Polska",
+      "wlasciciel": "Semax",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Esotiq",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "158",
+      "siedziba": "Polska",
+      "wlasciciel": "Esotiq&Henderson",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Peek & Cloppenburg",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "10",
+      "siedziba": "Niemcy",
+      "wlasciciel": "P&C Dusseldorf",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Cubus",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "51",
+      "siedziba": "Norwegia",
+      "wlasciciel": "Varnergruppen",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Deichmann",
+      "rodzaj": "Buty",
+      "liczba_sklepow": "233",
+      "siedziba": "Niemcy",
+      "wlasciciel": "rodzina Deichmann",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "CCC",
+      "rodzaj": "Buty",
+      "liczba_sklepow": "450",
+      "siedziba": "Polska",
+      "wlasciciel": "Dariusz Miłek",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Decathlon",
+      "rodzaj": "Sprzęt sportowy",
+      "liczba_sklepow": "60",
+      "siedziba": "Francja",
+      "wlasciciel": "rodzina Mulliez",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "4F",
+      "rodzaj": "Odzież, towary sportowe",
+      "liczba_sklepow": "274",
+      "siedziba": "Polska",
+      "wlasciciel": "OTCF",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "5.10.15.",
+      "rodzaj": "Odzież dla dzieci",
+      "liczba_sklepow": "220",
+      "siedziba": "Polska",
+      "wlasciciel": "Monnari Trade",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Triumph﻿(inne języki)",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "35",
+      "siedziba": "Szwajcaria",
+      "wlasciciel": "Triumph International AG",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Adidas",
+      "rodzaj": "Odzież, towary sportowe",
+      "liczba_sklepow": "9",
+      "siedziba": "Niemcy",
+      "wlasciciel": "Adidas AG",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Big Star",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "220",
+      "siedziba": "Polska",
+      "wlasciciel": "Bogdan Kaczmarek",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Cropp",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "200",
+      "siedziba": "Polska",
+      "wlasciciel": "LPP",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Diverse",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "270",
+      "siedziba": "Polska",
+      "wlasciciel": "ETOS",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Factory Outlet",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "5",
+      "siedziba": "Hiszpania",
+      "wlasciciel": "Neinver",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "House",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "165",
+      "siedziba": "Polska",
+      "wlasciciel": "LPP",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "H&M",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "100",
+      "siedziba": "Szwecja",
+      "wlasciciel": "rodzina Perssonów",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Kappahl",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "32",
+      "siedziba": "Szwecja",
+      "wlasciciel": "Mellby Gard",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Marks & Spencer",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "12",
+      "siedziba": "Wielka Brytania",
+      "wlasciciel": "Micheal Marks",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "NewYorker",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "82",
+      "siedziba": "Niemcy",
+      "wlasciciel": "rodzina Knapp",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Pepco",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "1000",
+      "siedziba": "Polska",
+      "wlasciciel": "Pepco Group",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "NKD",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "15",
+      "siedziba": "Niemcy",
+      "wlasciciel": "Mr. Price Group",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Reserved",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "97",
+      "siedziba": "Polska",
+      "wlasciciel": "LPP",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Smyk",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "198",
+      "siedziba": "Polska",
+      "wlasciciel": "Accession Capital Partners",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Tatuum",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "83",
+      "siedziba": "Polska",
+      "wlasciciel": "Paweł Kaplon",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Troll",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "80",
+      "siedziba": "Polska",
+      "wlasciciel": "Redan",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Vistula",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "170",
+      "siedziba": "Polska",
+      "wlasciciel": "VRG",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Wittchen",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "90",
+      "siedziba": "Polska",
+      "wlasciciel": "Jędrzej Wittchen",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Wojas",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "90",
+      "siedziba": "Polska",
+      "wlasciciel": "Wiesław Wojas",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Bytom",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "98",
+      "siedziba": "Polska",
+      "wlasciciel": "VRG",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Zara",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "61",
+      "siedziba": "Hiszpania",
+      "wlasciciel": "Inditex",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Bershka",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "51",
+      "siedziba": "Hiszpania",
+      "wlasciciel": "Inditex",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Camaïeu﻿(inne języki)",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "42",
+      "siedziba": "Francja",
+      "wlasciciel": "Celio",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Calzedonia",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "50",
+      "siedziba": "Włochy",
+      "wlasciciel": "Sandro Veronesi",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Converse",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "9",
+      "siedziba": "Stany Zjednoczone",
+      "wlasciciel": "Nike",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Esprit",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "6",
+      "siedziba": "Niemcy",
+      "wlasciciel": "Esprit Holdings",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Wólczanka",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "100",
+      "siedziba": "Polska",
+      "wlasciciel": "VRG",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Uterqüe﻿(inne języki)",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "3",
+      "siedziba": "Hiszpania",
+      "wlasciciel": "Inditex",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Gatta",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "119",
+      "siedziba": "Polska",
+      "wlasciciel": "Ferax",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Gucci",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "1",
+      "siedziba": "Włochy",
+      "wlasciciel": "Kering",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Ochnik﻿(inne języki)",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "117",
+      "siedziba": "Polska",
+      "wlasciciel": "rodzina Ochników",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Olsen",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "16",
+      "siedziba": "Niemcy",
+      "wlasciciel": "Nord Holding",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Orsay",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "191",
+      "siedziba": "Polska",
+      "wlasciciel": "Ordiczech",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Promod﻿(inne języki)",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "85",
+      "siedziba": "Francja",
+      "wlasciciel": "rodzina Pollet",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Quiosque",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "136",
+      "siedziba": "Polska",
+      "wlasciciel": "PBH",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "River Island",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "1",
+      "siedziba": "Wielka Brytania",
+      "wlasciciel": "rodzina Lewis",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Solar",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "149",
+      "siedziba": "Polska",
+      "wlasciciel": "różni właściciele",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Stradivalius",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "69",
+      "siedziba": "Hiszpania",
+      "wlasciciel": "Inditex",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Vertus",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "147",
+      "siedziba": "Polska",
+      "wlasciciel": "rodzina Michalaków",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Louis Vuitton",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "1",
+      "siedziba": "Francja",
+      "wlasciciel": "LVHM",
+      "uwagi": ""
+    },
+    {
+      "kategoria": "Moda",
+      "siec_handlowa": "Vans",
+      "rodzaj": "Odzież",
+      "liczba_sklepow": "15+",
+      "siedziba": "Stany Zjednoczone",
+      "wlasciciel": "VF Corporation",
+      "uwagi": ""
+    }
+  ],
+  "meta": {
+    "title": "Sieci handlowe w Polsce - Free Download",
+    "description": "Sieci handlowe działające w Polsce: rodzaj, liczba sklepów, siedziba, właściciel i uwagi. Contains 157 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sieci handlowe w Polsce | ListBase",
+    "seo_description": "Download Sieci handlowe w Polsce — 157 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 157 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
