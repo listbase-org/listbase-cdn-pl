@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-26T02:35:00.979Z",
-  "total_datasets": 662,
-  "total_records": 1102902,
+  "generated": "2026-12-27T02:28:42.080Z",
+  "total_datasets": 663,
+  "total_records": 1102918,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -6760,6 +6760,30 @@
         "xlsx": {
           "name": "pl-marszalkowie-senatu_PL.xlsx",
           "size": 16425
+        }
+      }
+    },
+    {
+      "id": "pl-marszalkowie-wojewodztw-2024-2029",
+      "name": "Marszałkowie województw w Polsce X kadencji (2024–2029)",
+      "category": "politics",
+      "record_count": 16,
+      "columns": [
+        "marszalek",
+        "wojewodztwo",
+        "partia"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3497,
+      "files": {
+        "csv": {
+          "name": "pl-marszalkowie-wojewodztw-2024-2029_PL.csv",
+          "size": 987
+        },
+        "xlsx": {
+          "name": "pl-marszalkowie-wojewodztw-2024-2029_PL.xlsx",
+          "size": 7337
         }
       }
     },
