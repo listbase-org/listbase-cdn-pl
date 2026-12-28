@@ -1,0 +1,349 @@
+{
+  "id": "pl-polskie-sztuczne-satelity",
+  "name": "Polskie sztuczne satelity",
+  "title": "Polskie sztuczne satelity",
+  "description": "Lista polskich sztucznych satelitów wyniesionych w przestrzeń kosmiczną, z identyfikatorem COSPAR, celem misji, podmiotami uczestniczącymi, datą, rakietą i miejscem startu.",
+  "category": "science",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "cospar_id",
+      "label": "Cospar Id",
+      "type": "string"
+    },
+    {
+      "key": "purpose",
+      "label": "Purpose",
+      "type": "string"
+    },
+    {
+      "key": "participants",
+      "label": "Participants",
+      "type": "string"
+    },
+    {
+      "key": "launch_date",
+      "label": "Launch Date",
+      "type": "string"
+    },
+    {
+      "key": "launch_vehicle",
+      "label": "Launch Vehicle",
+      "type": "string"
+    },
+    {
+      "key": "launch_site",
+      "label": "Launch Site",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "PW-Sat",
+      "cospar_id": "2012-006G",
+      "purpose": "Demonstracja technologii",
+      "participants": "Politechnika Warszawska , Centrum Badań Kosmicznych PAN",
+      "launch_date": "13 lutego 2012",
+      "launch_vehicle": "Vega",
+      "launch_site": "Centrum Kosmiczne Gujany"
+    },
+    {
+      "name": "Lem (BRITE-PL)",
+      "cospar_id": "2013-066R",
+      "purpose": "Astronomia",
+      "participants": "Centrum Badań Kosmicznych PAN, Centrum Astronomiczne im. Mikołaja Kopernika PAN",
+      "launch_date": "21 listopada 2013",
+      "launch_vehicle": "Dnepr",
+      "launch_site": "Jasny"
+    },
+    {
+      "name": "Heweliusz (BRITE-PL 2)",
+      "cospar_id": "2014-049B",
+      "purpose": "Astronomia",
+      "participants": "Centrum Badań Kosmicznych PAN, Centrum Astronomiczne im. Mikołaja Kopernika PAN",
+      "launch_date": "19 sierpnia 2014",
+      "launch_vehicle": "Chang Zheng 4B",
+      "launch_site": "Taiyuan"
+    },
+    {
+      "name": "PW-Sat2",
+      "cospar_id": "2018-099BJ",
+      "purpose": "Demonstracja technologii",
+      "participants": "Politechnika Warszawska",
+      "launch_date": "3 grudnia 2018",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "Światowid",
+      "cospar_id": "1998-067QL",
+      "purpose": "Obserwacja Ziemi",
+      "participants": "SatRev",
+      "launch_date": "17 kwietnia 2019",
+      "launch_vehicle": "Antares",
+      "launch_site": "Mid-Atlantic Regional Spaceport"
+    },
+    {
+      "name": "Kraksat",
+      "cospar_id": "1998-067QM",
+      "purpose": "Demonstracja technologii, badania naukowe",
+      "participants": "Akademia Górniczo-Hutnicza , Uniwersytet Jagielloński , SatRev",
+      "launch_date": "17 kwietnia 2019",
+      "launch_vehicle": "Antares",
+      "launch_site": "Mid-Atlantic Regional Spaceport"
+    },
+    {
+      "name": "STORK-5 (MARTA)",
+      "cospar_id": "2021-058B",
+      "purpose": "Obserwacja Ziemi",
+      "participants": "SatRev",
+      "launch_date": "30 czerwca 2021",
+      "launch_vehicle": "LauncherOne",
+      "launch_site": "Mojave Air and Space Port"
+    },
+    {
+      "name": "STORK-4",
+      "cospar_id": "2021-058C",
+      "purpose": "Obserwacja Ziemi",
+      "participants": "SatRev",
+      "launch_date": "30 czerwca 2021",
+      "launch_vehicle": "LauncherOne",
+      "launch_site": "Mojave Air and Space Port"
+    },
+    {
+      "name": "LabSat",
+      "cospar_id": "2022-002DG",
+      "purpose": "Demonstracja technologii, badania biologiczne",
+      "participants": "Politechnika Wrocławska , SatRev",
+      "launch_date": "13 stycznia 2022",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Cape Canaveral (SLC-40)"
+    },
+    {
+      "name": "STORK-1",
+      "cospar_id": "2022-002DH",
+      "purpose": "Obserwacja Ziemi",
+      "participants": "SatRev",
+      "launch_date": "13 stycznia 2022",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Cape Canaveral (SLC-40)"
+    },
+    {
+      "name": "STORK-2",
+      "cospar_id": "2022-002DJ",
+      "purpose": "Obserwacja Ziemi",
+      "participants": "SatRev",
+      "launch_date": "13 stycznia 2022",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Cape Canaveral (SLC-40)"
+    },
+    {
+      "name": "SW1FT",
+      "cospar_id": "2022-002DK",
+      "purpose": "Demonstracja technologii, obserwacja Ziemi",
+      "participants": "SatRev",
+      "launch_date": "13 stycznia 2022",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Cape Canaveral (SLC-40)"
+    },
+    {
+      "name": "STORK-3",
+      "cospar_id": "2022-003E",
+      "purpose": "Obserwacja Ziemi",
+      "participants": "SatRev",
+      "launch_date": "13 stycznia 2022",
+      "launch_vehicle": "LauncherOne",
+      "launch_site": "Mojave Air and Space Port"
+    },
+    {
+      "name": "STEAMSAT-2",
+      "cospar_id": "2022-003F",
+      "purpose": "Demonstracja technologii",
+      "participants": "SatRev, SteamJet Space Systems",
+      "launch_date": "13 stycznia 2022",
+      "launch_vehicle": "LauncherOne",
+      "launch_site": "Mojave Air and Space Port"
+    },
+    {
+      "name": "STAR VIBE",
+      "cospar_id": "2023-001A",
+      "purpose": "Demonstracja technologii, obserwacja Ziemi",
+      "participants": "Scanway, German Orbital Systems",
+      "launch_date": "3 stycznia 2023",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Cape Canaveral (SLC-40)"
+    },
+    {
+      "name": "Intuition-1",
+      "cospar_id": "2023-174CW",
+      "purpose": "Obserwacja Ziemi, demonstracja technologii",
+      "participants": "KP Labs, AAC Clyde Space",
+      "launch_date": "11 listopada 2023",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "REPLICATOR",
+      "cospar_id": "2024-128G",
+      "purpose": "Demonstracja technologii druku 3D w przestrzeni kosmicznej",
+      "participants": "Orbital Matter",
+      "launch_date": "9 lipca 2024",
+      "launch_vehicle": "Ariane 6",
+      "launch_site": "Centrum Kosmiczne Gujany"
+    },
+    {
+      "name": "EagleEye",
+      "cospar_id": "2024-149AS",
+      "purpose": "Obserwacja Ziemi",
+      "participants": "Creotech Instruments, Scanway, Centrum Badań Kosmicznych PAN",
+      "launch_date": "16 sierpnia 2024",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "HYPE",
+      "cospar_id": "2025-009CG",
+      "purpose": "Demonstracja technologii, badania naukowe",
+      "participants": "Akademia Górniczo-Hutnicza",
+      "launch_date": "14 stycznia 2025",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "BlueBON (SN-10)",
+      "cospar_id": "2025-009CH",
+      "purpose": "Obserwacja Ziemi",
+      "participants": "SatRev, TelePIX, Ministerstwo Nauki i ICT Korei Południowej",
+      "launch_date": "14 stycznia 2025",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "PIAST-S1",
+      "cospar_id": "2025-276CM",
+      "purpose": "Obserwacja Ziemi, demonstracja technologii",
+      "participants": "Wojskowa Akademia Techniczna , Creotech Instruments, Centrum Badań Kosmicznych PAN, Scanway, PCO , Instytut Lotnictwa",
+      "launch_date": "28 listopada 2025",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "PIAST-S2",
+      "cospar_id": "2025-276CV",
+      "purpose": "Obserwacja Ziemi, demonstracja technologii",
+      "participants": "Wojskowa Akademia Techniczna , Creotech Instruments, Centrum Badań Kosmicznych PAN, Scanway, PCO , Instytut Lotnictwa",
+      "launch_date": "28 listopada 2025",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "PIAST-M",
+      "cospar_id": "2025-276CW",
+      "purpose": "Obserwacja Ziemi, demonstracja technologii",
+      "participants": "Wojskowa Akademia Techniczna , Creotech Instruments, Centrum Badań Kosmicznych PAN, Scanway, PCO , Instytut Lotnictwa",
+      "launch_date": "28 listopada 2025",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "POLSARIS-01 (ICEYE-X62)",
+      "cospar_id": "2025-276CT",
+      "purpose": "Radarowa obserwacja Ziemi",
+      "participants": "Ministerstwo Obrony Narodowej , ICEYE",
+      "launch_date": "28 listopada 2025",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "ICEYE-X75",
+      "cospar_id": "2026-067CK",
+      "purpose": "Radarowa obserwacja Ziemi",
+      "participants": "Ministerstwo Obrony Narodowej, ICEYE",
+      "launch_date": "30 marca 2026",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "ICEYE-X76",
+      "cospar_id": "2026-067CQ",
+      "purpose": "Radarowa obserwacja Ziemi",
+      "participants": "Ministerstwo Obrony Narodowej, ICEYE",
+      "launch_date": "30 marca 2026",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "Eycore-1 ﻿",
+      "cospar_id": "2026-100AH",
+      "purpose": "Radarowa obserwacja Ziemi",
+      "participants": "Eycore , NanoAvionics",
+      "launch_date": "3 maja 2026",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "ICEYE-X78",
+      "cospar_id": "2026-100R",
+      "purpose": "Radarowa obserwacja Ziemi",
+      "participants": "Ministerstwo Obrony Narodowej, ICEYE",
+      "launch_date": "3 maja 2026",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg (SLC-4E)"
+    },
+    {
+      "name": "Mikroglob-1",
+      "cospar_id": "2026-156AC",
+      "purpose": "Obserwacja Ziemi",
+      "participants": "Ministerstwo Obrony Narodowej, Creotech Instruments",
+      "launch_date": "7 lipca 2026",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg"
+    },
+    {
+      "name": "Mikroglob-2",
+      "cospar_id": "2026-227BD",
+      "purpose": "Obserwacja Ziemi",
+      "participants": "Ministerstwo Obrony Narodowej, Creotech Instruments",
+      "launch_date": "1 października 2026",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg"
+    },
+    {
+      "name": "Mikroglob-3",
+      "cospar_id": "2026-227BJ",
+      "purpose": "Obserwacja Ziemi",
+      "participants": "Ministerstwo Obrony Narodowej, Creotech Instruments",
+      "launch_date": "1 października 2026",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg"
+    },
+    {
+      "name": "Mikroglob-4",
+      "cospar_id": "2026-227AG",
+      "purpose": "Obserwacja Ziemi",
+      "participants": "Ministerstwo Obrony Narodowej, Creotech Instruments",
+      "launch_date": "1 października 2026",
+      "launch_vehicle": "Falcon 9",
+      "launch_site": "Vandenberg"
+    }
+  ],
+  "meta": {
+    "title": "Polskie sztuczne satelity - Free Download",
+    "description": "Lista polskich sztucznych satelitów wyniesionych w przestrzeń kosmiczną, z identyfikatorem COSPAR, celem misji, podmiotami uczestniczącymi, datą, rakietą i miejscem startu. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Polskie sztuczne satelity | ListBase",
+    "seo_description": "Download Polskie sztuczne satelity — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

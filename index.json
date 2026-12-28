@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-27T02:28:58.530Z",
-  "total_datasets": 665,
-  "total_records": 1103201,
+  "generated": "2026-12-28T02:23:08.681Z",
+  "total_datasets": 666,
+  "total_records": 1103233,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -15046,6 +15046,34 @@
         "xlsx": {
           "name": "pl-laureaci-nagrody-nobla-zwiazani-z-polska_PL.xlsx",
           "size": 10779
+        }
+      }
+    },
+    {
+      "id": "pl-polskie-sztuczne-satelity",
+      "name": "Polskie sztuczne satelity",
+      "category": "science",
+      "record_count": 32,
+      "columns": [
+        "name",
+        "cospar_id",
+        "purpose",
+        "participants",
+        "launch_date",
+        "launch_vehicle",
+        "launch_site"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11689,
+      "files": {
+        "csv": {
+          "name": "pl-polskie-sztuczne-satelity_PL.csv",
+          "size": 4974
+        },
+        "xlsx": {
+          "name": "pl-polskie-sztuczne-satelity_PL.xlsx",
+          "size": 9011
         }
       }
     },
