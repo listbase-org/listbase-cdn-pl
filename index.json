@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-28T02:23:08.681Z",
-  "total_datasets": 666,
-  "total_records": 1103233,
+  "generated": "2026-12-28T02:23:17.535Z",
+  "total_datasets": 667,
+  "total_records": 1103563,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -16946,6 +16946,31 @@
         "xlsx": {
           "name": "pl-swieta-panstwowe-i-dni-pamieci_PL.xlsx",
           "size": 10082
+        }
+      }
+    },
+    {
+      "id": "pl-swieta-wojskowe",
+      "name": "Święta wojskowe w Polsce",
+      "category": "time",
+      "record_count": 330,
+      "columns": [
+        "section",
+        "month",
+        "date",
+        "occasion"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 73132,
+      "files": {
+        "csv": {
+          "name": "pl-swieta-wojskowe_PL.csv",
+          "size": 45346
+        },
+        "xlsx": {
+          "name": "pl-swieta-wojskowe_PL.xlsx",
+          "size": 18727
         }
       }
     },
