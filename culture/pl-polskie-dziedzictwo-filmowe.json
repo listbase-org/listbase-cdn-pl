@@ -1,0 +1,526 @@
+{
+  "id": "pl-polskie-dziedzictwo-filmowe",
+  "name": "Lista Polskiego Dziedzictwa Filmowego",
+  "title": "Lista Polskiego Dziedzictwa Filmowego",
+  "description": "Filmy wpisane na Listę Polskiego Dziedzictwa Filmowego, z reżyserem, rokiem powstania i rokiem dodania do listy.",
+  "category": "culture",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 80,
+  "columns": [
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "director",
+      "label": "Director",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "added",
+      "label": "Added",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "title": "Pruska kultura",
+      "director": "Nieznany",
+      "year": "1908",
+      "added": "2025"
+    },
+    {
+      "title": "Bestia",
+      "director": "Aleksander Hertz",
+      "year": "1917",
+      "added": "2025"
+    },
+    {
+      "title": "Ludzie bez jutra",
+      "director": "Aleksander Hertz",
+      "year": "1919",
+      "added": "2025"
+    },
+    {
+      "title": "film amatorski zarejestrowany aparatem „Oko” Kazimierza Prószyńskiego",
+      "director": "Autor nieznany",
+      "year": "1925",
+      "added": "2025"
+    },
+    {
+      "title": "Mocny człowiek",
+      "director": "Henryk Szaro",
+      "year": "1929",
+      "added": "2025"
+    },
+    {
+      "title": "Janko muzykant",
+      "director": "Ryszard Ordyński",
+      "year": "1930",
+      "added": "2025"
+    },
+    {
+      "title": "Filmy eksperymentalne Pawła Binna",
+      "director": "Paweł Binn",
+      "year": "1934-1961",
+      "added": "2025"
+    },
+    {
+      "title": "Mistrz Chochelka w opałach",
+      "director": "Jan Jarosz",
+      "year": "1935",
+      "added": "2025"
+    },
+    {
+      "title": "Sztandar wolności",
+      "director": "Ryszard Ordyński",
+      "year": "1935",
+      "added": "2025"
+    },
+    {
+      "title": "Droga młodych",
+      "director": "Aleksander Ford",
+      "year": "1936",
+      "added": "2025"
+    },
+    {
+      "title": "Przygoda człowieka poczciwego",
+      "director": "Franciszka i Stefan Themerson",
+      "year": "1937",
+      "added": "2025"
+    },
+    {
+      "title": "Dziewczęta z Nowolipek",
+      "director": "Józef Lejtes",
+      "year": "1937",
+      "added": "2025"
+    },
+    {
+      "title": "Piętro wyżej",
+      "director": "Leon Trystan",
+      "year": "1937",
+      "added": "2025"
+    },
+    {
+      "title": "Znachor",
+      "director": "Michał Waszyński",
+      "year": "1937",
+      "added": "2026"
+    },
+    {
+      "title": "Dybuk",
+      "director": "Michał Waszyński",
+      "year": "1937",
+      "added": "2025"
+    },
+    {
+      "title": "Materiały filmowe z czasów Powstania warszawskiego",
+      "director": "Wielu autorów",
+      "year": "1944",
+      "added": "2026"
+    },
+    {
+      "title": "Polska Kronika Filmowa",
+      "director": "–",
+      "year": "1944-1994",
+      "added": "2025"
+    },
+    {
+      "title": "Zakazane piosenki",
+      "director": "Leonard Buczkowski",
+      "year": "1946",
+      "added": "2025"
+    },
+    {
+      "title": "Wielka droga",
+      "director": "Michał Waszyński",
+      "year": "1946",
+      "added": "2025"
+    },
+    {
+      "title": "Gimnastyka dla wszystkich",
+      "director": "Natalia Brzozowska , Konstanty Gordon",
+      "year": "1946",
+      "added": "2025"
+    },
+    {
+      "title": "Ostatni etap",
+      "director": "Wanda Jakubowska",
+      "year": "1947",
+      "added": "2025"
+    },
+    {
+      "title": "Pan Piórko śni",
+      "director": "Zenon Wasilewski",
+      "year": "1949",
+      "added": "2025"
+    },
+    {
+      "title": "Przygoda na Mariensztacie",
+      "director": "Leonard Buczkowski",
+      "year": "1953",
+      "added": "2025"
+    },
+    {
+      "title": "Kanał",
+      "director": "Andrzej Wajda",
+      "year": "1956",
+      "added": "2026"
+    },
+    {
+      "title": "Ludzie z pustego obszaru",
+      "director": "Władysław Ślesicki , Kazimierz Karabasz",
+      "year": "1957",
+      "added": "2025"
+    },
+    {
+      "title": "Był sobie raz...",
+      "director": "Walerian Borowczyk",
+      "year": "1957",
+      "added": "2025"
+    },
+    {
+      "title": "Ewa chce spać",
+      "director": "Tadeusz Chmielewski",
+      "year": "1957",
+      "added": "2025"
+    },
+    {
+      "title": "Eroica",
+      "director": "Andrzej Munk",
+      "year": "1957",
+      "added": "2025"
+    },
+    {
+      "title": "Popiół i diament",
+      "director": "Andrzej Wajda",
+      "year": "1958",
+      "added": "2025"
+    },
+    {
+      "title": "Ostatni dzień lata",
+      "director": "Tadeusz Konwicki",
+      "year": "1958",
+      "added": "2025"
+    },
+    {
+      "title": "Dwaj ludzie z szafą",
+      "director": "Roman Polański",
+      "year": "1958",
+      "added": "2025"
+    },
+    {
+      "title": "Kabaret Starszych Panów",
+      "director": "Jeremi Przybora , Jerzy Wasowski",
+      "year": "1958-1966",
+      "added": "2026"
+    },
+    {
+      "title": "Awantura o Basię",
+      "director": "Maria Kaniewska",
+      "year": "1959",
+      "added": "2025"
+    },
+    {
+      "title": "Pociąg",
+      "director": "Jerzy Kawalerowicz",
+      "year": "1959",
+      "added": "2026"
+    },
+    {
+      "title": "Matka Joanna od Aniołów",
+      "director": "Jerzy Kawalerowicz",
+      "year": "1960",
+      "added": "2025"
+    },
+    {
+      "title": "Muzykanci",
+      "director": "Kazimierz Karabasz",
+      "year": "1960",
+      "added": "2025"
+    },
+    {
+      "title": "Krzyżacy",
+      "director": "Aleksander Ford",
+      "year": "1960",
+      "added": "2025"
+    },
+    {
+      "title": "Czerwone i czarne",
+      "director": "Witold Giersz",
+      "year": "1963",
+      "added": "2026"
+    },
+    {
+      "title": "Rękopis znaleziony w Saragossie",
+      "director": "Wojciech Jerzy Has",
+      "year": "1964",
+      "added": "2025"
+    },
+    {
+      "title": "Rysopis",
+      "director": "Jerzy Skolimowski",
+      "year": "1964",
+      "added": "2025"
+    },
+    {
+      "title": "Archeologia",
+      "director": "Andrzej Brzozowski",
+      "year": "1967",
+      "added": "2025"
+    },
+    {
+      "title": "Sami swoi",
+      "director": "Sylwester Chęciński",
+      "year": "1967",
+      "added": "2025"
+    },
+    {
+      "title": "Schody",
+      "director": "Stefan Schabenbeck",
+      "year": "1968",
+      "added": "2025"
+    },
+    {
+      "title": "Rejs",
+      "director": "Marek Piwowski",
+      "year": "1970",
+      "added": "2025"
+    },
+    {
+      "title": "Trzecia część nocy",
+      "director": "Andrzej Żuławski",
+      "year": "1971",
+      "added": "2025"
+    },
+    {
+      "title": "Perła w koronie",
+      "director": "Kazimierz Kutz",
+      "year": "1971",
+      "added": "2025"
+    },
+    {
+      "title": "Jak daleko stąd, jak blisko",
+      "director": "Tadeusz Konwicki",
+      "year": "1971",
+      "added": "2026"
+    },
+    {
+      "title": "Na wylot",
+      "director": "Grzegorz Królikiewicz",
+      "year": "1972",
+      "added": "2025"
+    },
+    {
+      "title": "Ziemia obiecana",
+      "director": "Andrzej Wajda",
+      "year": "1974",
+      "added": "2026"
+    },
+    {
+      "title": "Potop",
+      "director": "Jerzy Hoffman",
+      "year": "1974",
+      "added": "2025"
+    },
+    {
+      "title": "Sztuka konsumpcyjna",
+      "director": "Natalia LL",
+      "year": "1975",
+      "added": "2025"
+    },
+    {
+      "title": "Noce i dnie",
+      "director": "Jerzy Antczak",
+      "year": "1975",
+      "added": "2026"
+    },
+    {
+      "title": "Człowiek z marmuru",
+      "director": "Andrzej Wajda",
+      "year": "1976",
+      "added": "2025"
+    },
+    {
+      "title": "Elementarz",
+      "director": "Wojciech Wiszniewski",
+      "year": "1976",
+      "added": "2025"
+    },
+    {
+      "title": "Barwy ochronne",
+      "director": "Krzysztof Zanussi",
+      "year": "1976",
+      "added": "2025"
+    },
+    {
+      "title": "Wielka podróż Bolka i Lolka",
+      "director": "Stanisław Dülz , Władysław Nehrebecki",
+      "year": "1977",
+      "added": "2025"
+    },
+    {
+      "title": "Z mojego okna",
+      "director": "Józef Robakowski",
+      "year": "1978-1999",
+      "added": "2025"
+    },
+    {
+      "title": "Ostry film zaangażowany",
+      "director": "Julian Antonisz",
+      "year": "1979",
+      "added": "2025"
+    },
+    {
+      "title": "Amator",
+      "director": "Krzysztof Kieślowski",
+      "year": "1979",
+      "added": "2025"
+    },
+    {
+      "title": "Gadające głowy",
+      "director": "Krzysztof Kieślowski",
+      "year": "1980",
+      "added": "2025"
+    },
+    {
+      "title": "Miś",
+      "director": "Stanisław Bareja",
+      "year": "1980",
+      "added": "2025"
+    },
+    {
+      "title": "Tango",
+      "director": "Zbigniew Rybczyński",
+      "year": "1980",
+      "added": "2025"
+    },
+    {
+      "title": "Kobieta samotna",
+      "director": "Agnieszka Holland",
+      "year": "1981",
+      "added": "2025"
+    },
+    {
+      "title": "Vabank",
+      "director": "Juliusz Machulski",
+      "year": "1981",
+      "added": "2025"
+    },
+    {
+      "title": "Krzyk",
+      "director": "Barbara Sass",
+      "year": "1982",
+      "added": "2025"
+    },
+    {
+      "title": "Przesłuchanie",
+      "director": "Ryszard Bugajski",
+      "year": "1982",
+      "added": "2025"
+    },
+    {
+      "title": "Akademia pana Kleksa",
+      "director": "Krzysztof Gradowski",
+      "year": "1983",
+      "added": "2025"
+    },
+    {
+      "title": "O-bi, o-ba. Koniec cywilizacji",
+      "director": "Piotr Szulkin",
+      "year": "1984",
+      "added": "2025"
+    },
+    {
+      "title": "Medium",
+      "director": "Jacek Koprowicz",
+      "year": "1985",
+      "added": "2025"
+    },
+    {
+      "title": "Ucieczka z kina „Wolność”",
+      "director": "Wojciech Marczewski",
+      "year": "1990",
+      "added": "2025"
+    },
+    {
+      "title": "Psy",
+      "director": "Władysław Pasikowski",
+      "year": "1992",
+      "added": "2025"
+    },
+    {
+      "title": "Miejsce urodzenia",
+      "director": "Paweł Łoziński",
+      "year": "1992",
+      "added": "2025"
+    },
+    {
+      "title": "Wszystko może się przytrafić",
+      "director": "Marcel Łoziński",
+      "year": "1995",
+      "added": "2025"
+    },
+    {
+      "title": "Bara Bara",
+      "director": "Maria Zmarz-Koczanowicz , Michał Arabudzki",
+      "year": "1996",
+      "added": "2026"
+    },
+    {
+      "title": "Dług",
+      "director": "Krzysztof Krauze",
+      "year": "1999",
+      "added": "2025"
+    },
+    {
+      "title": "Że życie ma sens",
+      "director": "Grzegorz Lipiec",
+      "year": "2000",
+      "added": "2025"
+    },
+    {
+      "title": "Katedra",
+      "director": "Tomasz Bagiński",
+      "year": "2002",
+      "added": "2025"
+    },
+    {
+      "title": "Dzień świra",
+      "director": "Marek Koterski",
+      "year": "2002",
+      "added": "2025"
+    },
+    {
+      "title": "Concorde",
+      "director": "Wilhelm Sasnal",
+      "year": "2003",
+      "added": "2025"
+    },
+    {
+      "title": "Wesele",
+      "director": "Wojciech Smarzowski",
+      "year": "2004",
+      "added": "2025"
+    }
+  ],
+  "meta": {
+    "title": "Lista Polskiego Dziedzictwa Filmowego - Free Download",
+    "description": "Filmy wpisane na Listę Polskiego Dziedzictwa Filmowego, z reżyserem, rokiem powstania i rokiem dodania do listy. Contains 80 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Lista Polskiego Dziedzictwa Filmowego | ListBase",
+    "seo_description": "Download Lista Polskiego Dziedzictwa Filmowego — 80 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 80 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

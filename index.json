@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-28T02:23:17.535Z",
-  "total_datasets": 667,
-  "total_records": 1103563,
+  "generated": "2026-12-28T02:23:25.985Z",
+  "total_datasets": 668,
+  "total_records": 1103643,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "economy",
@@ -679,6 +679,31 @@
         "xlsx": {
           "name": "pl-obiekty-swiatowego-dziedzictwa-unesco_PL.xlsx",
           "size": 12601
+        }
+      }
+    },
+    {
+      "id": "pl-polskie-dziedzictwo-filmowe",
+      "name": "Lista Polskiego Dziedzictwa Filmowego",
+      "category": "culture",
+      "record_count": 80,
+      "columns": [
+        "title",
+        "director",
+        "year",
+        "added"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11960,
+      "files": {
+        "csv": {
+          "name": "pl-polskie-dziedzictwo-filmowe_PL.csv",
+          "size": 4348
+        },
+        "xlsx": {
+          "name": "pl-polskie-dziedzictwo-filmowe_PL.xlsx",
+          "size": 10153
         }
       }
     },
