@@ -1,0 +1,344 @@
+{
+  "id": "pl-wosp-finaly-zbiorki",
+  "name": "Wielka Orkiestra Świątecznej Pomocy – finały i zbiórki",
+  "title": "Wielka Orkiestra Świątecznej Pomocy – finały i zbiórki",
+  "description": "Cele i kwoty zebrane podczas finałów Wielkiej Orkiestry Świątecznej Pomocy od 1993 roku. W latach 1993–1994 kwoty nominalne podano w starych złotych (PLZ).",
+  "category": "society",
+  "source": "https://pl.wikipedia.org/wiki/Wielka_Orkiestra_%C5%9Awi%C4%85tecznej_Pomocy",
+  "source_url": "https://pl.wikipedia.org/wiki/Wielka_Orkiestra_%C5%9Awi%C4%85tecznej_Pomocy",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "final",
+      "label": "Final",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "purpose",
+      "label": "Purpose",
+      "type": "string"
+    },
+    {
+      "key": "funds_raised_nominal",
+      "label": "Funds Raised Nominal",
+      "type": "string"
+    },
+    {
+      "key": "funds_raised_inflation_adjusted_pln",
+      "label": "Funds Raised Inflation Adjusted Pln",
+      "type": "string"
+    },
+    {
+      "key": "funds_raised_usd",
+      "label": "Funds Raised Usd",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "final": "1.",
+      "date": "3 stycznia 1993",
+      "purpose": "Choroby serca",
+      "funds_raised_nominal": "24 224 647 608",
+      "funds_raised_inflation_adjusted_pln": "19 258 348",
+      "funds_raised_usd": "1 535 441"
+    },
+    {
+      "final": "2.",
+      "date": "2 stycznia 1994",
+      "purpose": "Pomoc szpitalom noworodkowym",
+      "funds_raised_nominal": "41 340 725 025",
+      "funds_raised_inflation_adjusted_pln": "24 580 550",
+      "funds_raised_usd": "1 930 727"
+    },
+    {
+      "final": "3.",
+      "date": "8 stycznia 1995",
+      "purpose": "Zakup sprzętu dla klinik onkologicznych",
+      "funds_raised_nominal": "6 867 951",
+      "funds_raised_inflation_adjusted_pln": "30 921 018",
+      "funds_raised_usd": "2 816 465"
+    },
+    {
+      "final": "4.",
+      "date": "7 stycznia 1996",
+      "purpose": "Ratowanie życia dzieci, które uległy wypadkom",
+      "funds_raised_nominal": "6 315 296",
+      "funds_raised_inflation_adjusted_pln": "23 471 477",
+      "funds_raised_usd": "2 543 414"
+    },
+    {
+      "final": "5.",
+      "date": "5 stycznia 1997",
+      "purpose": "Ratowanie dzieci z chorobami serca",
+      "funds_raised_nominal": "8 818 754",
+      "funds_raised_inflation_adjusted_pln": "27 748 127",
+      "funds_raised_usd": "3 062 067"
+    },
+    {
+      "final": "6.",
+      "date": "4 stycznia 1998",
+      "purpose": "Ratowanie życia dzieci poszkodowanych w wypadkach",
+      "funds_raised_nominal": "12 498 909",
+      "funds_raised_inflation_adjusted_pln": "34 672 662",
+      "funds_raised_usd": "3 543 277"
+    },
+    {
+      "final": "7.",
+      "date": "10 stycznia 1999",
+      "purpose": "Ratowanie życia noworodków",
+      "funds_raised_nominal": "15 748 393",
+      "funds_raised_inflation_adjusted_pln": "40 913 388",
+      "funds_raised_usd": "4 515 021"
+    },
+    {
+      "final": "8.",
+      "date": "9 stycznia 2000",
+      "purpose": "Ratowanie życia dzieci z chorobami nerek",
+      "funds_raised_nominal": "25 229 564",
+      "funds_raised_inflation_adjusted_pln": "59 518 162",
+      "funds_raised_usd": "6 089 391"
+    },
+    {
+      "final": "9.",
+      "date": "7 stycznia 2001",
+      "purpose": "Diagnostyka noworodków i niemowląt",
+      "funds_raised_nominal": "24 366 828",
+      "funds_raised_inflation_adjusted_pln": "53 452 031",
+      "funds_raised_usd": "6 112 643"
+    },
+    {
+      "final": "10.",
+      "date": "13 stycznia 2002",
+      "purpose": "Ratowanie życia dzieci z wadami wrodzonymi",
+      "funds_raised_nominal": "26 291 937",
+      "funds_raised_inflation_adjusted_pln": "55 644 621",
+      "funds_raised_usd": "6 848 999"
+    },
+    {
+      "final": "11.",
+      "date": "12 stycznia 2003",
+      "purpose": "Zakup sprzętu medycznego dla oddziałów niemowlęcych i dzieci młodszych",
+      "funds_raised_nominal": "30 116 786",
+      "funds_raised_inflation_adjusted_pln": "63 552 688",
+      "funds_raised_usd": "7 695 614"
+    },
+    {
+      "final": "12.",
+      "date": "11 stycznia 2004",
+      "purpose": "Zakup sprzętu medycznego dla oddziałów niemowlęcych i dzieci młodszych",
+      "funds_raised_nominal": "27 244 441",
+      "funds_raised_inflation_adjusted_pln": "56 526 214",
+      "funds_raised_usd": "6 923 443"
+    },
+    {
+      "final": "13.",
+      "date": "9 stycznia 2005",
+      "purpose": "Nowoczesne metody diagnostyki i leczenia w neonatologii i pediatrii",
+      "funds_raised_nominal": "28 415 177",
+      "funds_raised_inflation_adjusted_pln": "56 652 809",
+      "funds_raised_usd": "9 864 293"
+    },
+    {
+      "final": "14.",
+      "date": "8 stycznia 2006",
+      "purpose": "Ratowanie życia dzieci poszkodowanych w wypadkach i nauka pierwszej pomocy",
+      "funds_raised_nominal": "30 690 085",
+      "funds_raised_inflation_adjusted_pln": "60 703 281",
+      "funds_raised_usd": "9 660 691"
+    },
+    {
+      "final": "15.",
+      "date": "14 stycznia 2007",
+      "purpose": "Ratowanie życia dzieci poszkodowanych w wypadkach i nauka pierwszej pomocy",
+      "funds_raised_nominal": "30 377 335",
+      "funds_raised_inflation_adjusted_pln": "59 134 452",
+      "funds_raised_usd": "9 349 815"
+    },
+    {
+      "final": "16.",
+      "date": "13 stycznia 2008",
+      "purpose": "Pomoc dzieciom ze schorzeniami laryngologicznymi",
+      "funds_raised_nominal": "32 147 539",
+      "funds_raised_inflation_adjusted_pln": "60 015 943",
+      "funds_raised_usd": "13 883 627"
+    },
+    {
+      "final": "17.",
+      "date": "11 stycznia 2009",
+      "purpose": "Wczesne wykrywanie nowotworów u dzieci",
+      "funds_raised_nominal": "40 458 625",
+      "funds_raised_inflation_adjusted_pln": "73 233 093",
+      "funds_raised_usd": "11 011 771"
+    },
+    {
+      "final": "18.",
+      "date": "10 stycznia 2010",
+      "purpose": "Wczesne wykrywanie nowotworów u dzieci",
+      "funds_raised_nominal": "42 877 958",
+      "funds_raised_inflation_adjusted_pln": "74 803 179",
+      "funds_raised_usd": "14 090 521"
+    },
+    {
+      "final": "–",
+      "date": "4 lipca 2010",
+      "purpose": "Akcja „Stop powodziom!”",
+      "funds_raised_nominal": "2 644 507",
+      "funds_raised_inflation_adjusted_pln": "4 554 030",
+      "funds_raised_usd": "805 663"
+    },
+    {
+      "final": "19.",
+      "date": "9 stycznia 2011",
+      "purpose": "Na zakup sprzętu dla dzieci z chorobami urologicznymi i nefrologicznymi",
+      "funds_raised_nominal": "47 248 415",
+      "funds_raised_inflation_adjusted_pln": "79 445 032",
+      "funds_raised_usd": "15 610 022"
+    },
+    {
+      "final": "20.",
+      "date": "8 stycznia 2012",
+      "purpose": "Zakup sprzętu urządzeń do ratowania życia wcześniaków oraz pomp insulinowych",
+      "funds_raised_nominal": "50 638 801",
+      "funds_raised_inflation_adjusted_pln": "81 738 993",
+      "funds_raised_usd": "16 219 988"
+    },
+    {
+      "final": "21.",
+      "date": "13 stycznia 2013",
+      "purpose": "Ratowanie życia dzieci i godna opieka medyczna seniorów",
+      "funds_raised_nominal": "50 657 748",
+      "funds_raised_inflation_adjusted_pln": "80 236 188",
+      "funds_raised_usd": "16 432 382"
+    },
+    {
+      "final": "22.",
+      "date": "12 stycznia 2014",
+      "purpose": "Na zakup specjalistycznego sprzętu dla dziecięcej medycyny ratunkowej i godna opieka medyczna seniorów",
+      "funds_raised_nominal": "52 448 765",
+      "funds_raised_inflation_adjusted_pln": "82 413 084",
+      "funds_raised_usd": "17 224 554"
+    },
+    {
+      "final": "23.",
+      "date": "11 stycznia 2015",
+      "purpose": "Podtrzymanie wysokich standardów leczenia dzieci na oddziałach pediatrycznych i onkologicznych oraz godna opieka medyczna seniorów",
+      "funds_raised_nominal": "53 109 703",
+      "funds_raised_inflation_adjusted_pln": "84 460 765",
+      "funds_raised_usd": "13 277 424"
+    },
+    {
+      "final": "24.",
+      "date": "10 stycznia 2016",
+      "purpose": "Na zakup urządzeń medycznych dla oddziałów pediatrycznych oraz dla zapewnienia godnej opieki medycznej seniorów",
+      "funds_raised_nominal": "72 696 502",
+      "funds_raised_inflation_adjusted_pln": "116 776 258",
+      "funds_raised_usd": "18 135 587"
+    },
+    {
+      "final": "25.",
+      "date": "15 stycznia 2017",
+      "purpose": "Ratowanie życia i zdrowia dzieci na oddziałach ogólnopediatrycznych oraz zapewnienie godnej opieki medycznej seniorom",
+      "funds_raised_nominal": "105 570 801",
+      "funds_raised_inflation_adjusted_pln": "166 568 755",
+      "funds_raised_usd": "25 919 213"
+    },
+    {
+      "final": "26.",
+      "date": "14 stycznia 2018",
+      "purpose": "Dla wyrównywania szans w leczeniu noworodków",
+      "funds_raised_nominal": "126 373 804",
+      "funds_raised_inflation_adjusted_pln": "195 649 330",
+      "funds_raised_usd": "37 157 837"
+    },
+    {
+      "final": "27.",
+      "date": "13 stycznia 2019; 19 stycznia 2019",
+      "purpose": "Na zakup nowoczesnego sprzętu medycznego dla specjalistycznych szpitali dziecięcych; Na zakup sprzętu medycznego i doposażenia dla gdańskiego Hospicjum im. ks. Eugeniusza Dutkiewicza (zbiórka wśród osób uczestniczących w uroczystościach pogrzebowych Pawła Adamowicza)",
+      "funds_raised_nominal": "175 938 717",
+      "funds_raised_inflation_adjusted_pln": "270 493 180",
+      "funds_raised_usd": "46 969 597"
+    },
+    {
+      "final": "27.",
+      "date": "23 stycznia 2019",
+      "purpose": "„Dopełnienie puszki zmarłego Prezydenta Pawła Adamowicza”. Na zakup sprzętu medycznego dla Gdańska (zbiórka zorganizowana przez Patrycję Krzymińską razem z użytkownikami Facebooka, celem „dopełnienia” puszki, z którą kwestował tragicznie zmarły prezydent Gdańska Paweł Adamowicz)",
+      "funds_raised_nominal": "15 990 016",
+      "funds_raised_inflation_adjusted_pln": "24 583 505",
+      "funds_raised_usd": "4 239 303"
+    },
+    {
+      "final": "28.",
+      "date": "12 stycznia 2020",
+      "purpose": "Dla dziecięcej medycyny zabiegowej",
+      "funds_raised_nominal": "186 133 611",
+      "funds_raised_inflation_adjusted_pln": "274 164 834",
+      "funds_raised_usd": "48 852 684"
+    },
+    {
+      "final": "29.",
+      "date": "31 stycznia 2021",
+      "purpose": "Laryngologia, otolaryngologia i diagnostyka głowy",
+      "funds_raised_nominal": "210 813 830",
+      "funds_raised_inflation_adjusted_pln": "302 286 960",
+      "funds_raised_usd": "56 483 624"
+    },
+    {
+      "final": "30.",
+      "date": "30 stycznia 2022",
+      "purpose": "Okulistyka dziecięca",
+      "funds_raised_nominal": "224 376 706",
+      "funds_raised_inflation_adjusted_pln": "294 179 976",
+      "funds_raised_usd": "53 936 708"
+    },
+    {
+      "final": "31.",
+      "date": "29 stycznia 2023",
+      "purpose": "Chcemy wygrać z sepsą! Gramy dla wszystkich – małych i dużych!",
+      "funds_raised_nominal": "243 259 387",
+      "funds_raised_inflation_adjusted_pln": "271 685 718",
+      "funds_raised_usd": "56 587 631"
+    },
+    {
+      "final": "32.",
+      "date": "28 stycznia 2024",
+      "purpose": "Płuca po pandemii. Gramy dla dzieci i dorosłych!",
+      "funds_raised_nominal": "281 879 118",
+      "funds_raised_inflation_adjusted_pln": "302 838 365",
+      "funds_raised_usd": "70 722 612"
+    },
+    {
+      "final": "33.",
+      "date": "26 stycznia 2025",
+      "purpose": "Dla onkologii i hematologii dziecięcej",
+      "funds_raised_nominal": "289 068 048",
+      "funds_raised_inflation_adjusted_pln": "294 893 795",
+      "funds_raised_usd": "71 889 592"
+    },
+    {
+      "final": "34.",
+      "date": "25 stycznia 2026",
+      "purpose": "Gastroenterologia dziecięca",
+      "funds_raised_nominal": "263 477 929",
+      "funds_raised_inflation_adjusted_pln": "263 477 929",
+      "funds_raised_usd": "74 221 226"
+    }
+  ],
+  "meta": {
+    "title": "Wielka Orkiestra Świątecznej Pomocy – finały i zbiórki - Free Download",
+    "description": "Cele i kwoty zebrane podczas finałów Wielkiej Orkiestry Świątecznej Pomocy od 1993 roku. W latach 1993–1994 kwoty nominalne podano w starych złotych (PLZ). Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Wielka Orkiestra Świątecznej Pomocy – finały i zbiórki | ListBase",
+    "seo_description": "Download Wielka Orkiestra Świątecznej Pomocy – finały i zbiórki — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Wielka_Orkiestra_%C5%9Awi%C4%85tecznej_Pomocy"
+    ]
+  }
+}
