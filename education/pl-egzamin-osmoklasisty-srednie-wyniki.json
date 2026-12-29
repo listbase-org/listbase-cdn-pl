@@ -1,0 +1,148 @@
+{
+  "id": "pl-egzamin-osmoklasisty-srednie-wyniki",
+  "name": "Egzamin ósmoklasisty – średnie wyniki",
+  "title": "Egzamin ósmoklasisty – średnie wyniki",
+  "description": "Średnie wyniki egzaminu ósmoklasisty w Polsce z poszczególnych przedmiotów w latach 2019–2025.",
+  "category": "education",
+  "source": "https://pl.wikipedia.org/wiki/Egzamin_%C3%B3smoklasisty",
+  "source_url": "https://pl.wikipedia.org/wiki/Egzamin_%C3%B3smoklasisty",
+  "updated": "2026-12",
+  "record_count": 7,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "polish_language",
+      "label": "Polish Language",
+      "type": "string"
+    },
+    {
+      "key": "mathematics",
+      "label": "Mathematics",
+      "type": "string"
+    },
+    {
+      "key": "english",
+      "label": "English",
+      "type": "string"
+    },
+    {
+      "key": "french",
+      "label": "French",
+      "type": "string"
+    },
+    {
+      "key": "spanish",
+      "label": "Spanish",
+      "type": "string"
+    },
+    {
+      "key": "german",
+      "label": "German",
+      "type": "string"
+    },
+    {
+      "key": "russian",
+      "label": "Russian",
+      "type": "string"
+    },
+    {
+      "key": "italian",
+      "label": "Italian",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2019",
+      "polish_language": "63%",
+      "mathematics": "45%",
+      "english": "59%",
+      "french": "61%",
+      "spanish": "56%",
+      "german": "42%",
+      "russian": "48%",
+      "italian": "58%"
+    },
+    {
+      "year": "2020",
+      "polish_language": "59%",
+      "mathematics": "46%",
+      "english": "54%",
+      "french": "72%",
+      "spanish": "66%",
+      "german": "45%",
+      "russian": "48%",
+      "italian": "57%"
+    },
+    {
+      "year": "2021",
+      "polish_language": "60%",
+      "mathematics": "47%",
+      "english": "66%",
+      "french": "79%",
+      "spanish": "69%",
+      "german": "49%",
+      "russian": "57%",
+      "italian": "77%"
+    },
+    {
+      "year": "2022",
+      "polish_language": "60%",
+      "mathematics": "57%",
+      "english": "67%",
+      "french": "80%",
+      "spanish": "81%",
+      "german": "50%",
+      "russian": "65%",
+      "italian": "89%"
+    },
+    {
+      "year": "2023",
+      "polish_language": "66%",
+      "mathematics": "53%",
+      "english": "66%",
+      "french": "82%",
+      "spanish": "69%",
+      "german": "53%",
+      "russian": "68%",
+      "italian": "69%"
+    },
+    {
+      "year": "2024",
+      "polish_language": "61%",
+      "mathematics": "52%",
+      "english": "66%",
+      "french": "88%",
+      "spanish": "72%",
+      "german": "53%",
+      "russian": "79%",
+      "italian": "47%"
+    },
+    {
+      "year": "2025",
+      "polish_language": "64%",
+      "mathematics": "50%",
+      "english": "70%",
+      "french": "87%",
+      "spanish": "67%",
+      "german": "61%",
+      "russian": "65%",
+      "italian": "60%"
+    }
+  ],
+  "meta": {
+    "title": "Egzamin ósmoklasisty – średnie wyniki - Free Download",
+    "description": "Średnie wyniki egzaminu ósmoklasisty w Polsce z poszczególnych przedmiotów w latach 2019–2025. Contains 7 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Egzamin ósmoklasisty – średnie wyniki | ListBase",
+    "seo_description": "Download Egzamin ósmoklasisty – średnie wyniki — 7 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 7 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Egzamin_%C3%B3smoklasisty"
+    ]
+  }
+}

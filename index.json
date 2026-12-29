@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-28T02:23:25.985Z",
-  "total_datasets": 668,
-  "total_records": 1103643,
+  "generated": "2026-12-29T02:17:04.083Z",
+  "total_datasets": 669,
+  "total_records": 1103650,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -1148,6 +1148,36 @@
         "xlsx": {
           "name": "pl-akademie-sztuk-pieknych_PL.xlsx",
           "size": 8079
+        }
+      }
+    },
+    {
+      "id": "pl-egzamin-osmoklasisty-srednie-wyniki",
+      "name": "Egzamin ósmoklasisty – średnie wyniki",
+      "category": "education",
+      "record_count": 7,
+      "columns": [
+        "year",
+        "polish_language",
+        "mathematics",
+        "english",
+        "french",
+        "spanish",
+        "german",
+        "russian",
+        "italian"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Egzamin_%C3%B3smoklasisty",
+      "updated": "2026-12",
+      "size": 3670,
+      "files": {
+        "csv": {
+          "name": "pl-egzamin-osmoklasisty-srednie-wyniki_PL.csv",
+          "size": 484
+        },
+        "xlsx": {
+          "name": "pl-egzamin-osmoklasisty-srednie-wyniki_PL.xlsx",
+          "size": 7198
         }
       }
     },
