@@ -1,0 +1,856 @@
+{
+  "id": "pl-sopot-festival-zwyciezcy",
+  "name": "Sopot Festival – edycje i zwycięzcy",
+  "title": "Sopot Festival – edycje i zwycięzcy",
+  "description": "Edycje sopockiego festiwalu piosenki z datami, stacjami telewizyjnymi oraz zwycięskimi wykonawcami i utworami.",
+  "category": "music",
+  "source": "https://pl.wikipedia.org/wiki/Sopot_Festival",
+  "source_url": "https://pl.wikipedia.org/wiki/Sopot_Festival",
+  "updated": "2026-12",
+  "record_count": 79,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "string"
+    },
+    {
+      "key": "dates",
+      "label": "Dates",
+      "type": "string"
+    },
+    {
+      "key": "tv_station",
+      "label": "Tv Station",
+      "type": "string"
+    },
+    {
+      "key": "artist",
+      "label": "Artist",
+      "type": "string"
+    },
+    {
+      "key": "song",
+      "label": "Song",
+      "type": "string"
+    },
+    {
+      "key": "points",
+      "label": "Points",
+      "type": "number"
+    },
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "edition": "I Międzynarodowy Festiwal Piosenki Sopot 1961",
+      "dates": "25–27 sierpnia 1961",
+      "tv_station": "TVP",
+      "artist": "Jo Roland",
+      "song": "„Nous deux”",
+      "points": "84",
+      "country": "Szwajcaria"
+    },
+    {
+      "number": "2",
+      "edition": "II Międzynarodowy Festiwal Piosenki Sopot 1962",
+      "dates": "6–7 sierpnia 1962",
+      "tv_station": "TVP",
+      "artist": "Jeanne Yovanna",
+      "song": "„Ti krima”",
+      "points": "106",
+      "country": "Królestwo Grecji"
+    },
+    {
+      "number": "3",
+      "edition": "III Międzynarodowy Festiwal Piosenki Sopot 1963",
+      "dates": "15–16 sierpnia 1963",
+      "tv_station": "TVP",
+      "artist": "Tamara Miansarowa",
+      "song": "„Пусть всегда будет солнце! (Pust' wsiegda budiet sołnce!)”",
+      "points": "188",
+      "country": "ZSRR"
+    },
+    {
+      "number": "3",
+      "edition": "III Międzynarodowy Festiwal Piosenki Sopot 1963",
+      "dates": "15–16 sierpnia 1963",
+      "tv_station": "TVP",
+      "artist": "Simone Langlois",
+      "song": "„Toi et ton sourire”",
+      "points": "188",
+      "country": "Francja"
+    },
+    {
+      "number": "4",
+      "edition": "IV Międzynarodowy Festiwal Piosenki Sopot 1964",
+      "dates": "6–12 sierpnia 1964",
+      "tv_station": "TVP",
+      "artist": "Nandia Konstandopulu",
+      "song": "„Je te remercie mon coeur”",
+      "points": "214",
+      "country": "Królestwo Grecji"
+    },
+    {
+      "number": "5",
+      "edition": "V Międzynarodowy Festiwal Piosenki Sopot 1965",
+      "dates": "5 sierpnia 1965",
+      "tv_station": "TVP",
+      "artist": "Monique Leyrac",
+      "song": "„Mon pays”",
+      "points": "226",
+      "country": "Kanada"
+    },
+    {
+      "number": "6",
+      "edition": "VI Międzynarodowy Festiwal Piosenki Sopot 1966",
+      "dates": "25–26 sierpnia 1966",
+      "tv_station": "TVP",
+      "artist": "Lana Cantrell",
+      "song": "„I’m All Smiles”",
+      "points": "102",
+      "country": "Stany Zjednoczone"
+    },
+    {
+      "number": "7",
+      "edition": "VII Międzynarodowy Festiwal Piosenki Sopot 1967",
+      "dates": "17 sierpnia 1967",
+      "tv_station": "TVP",
+      "artist": "Dana Lerska",
+      "song": "„Po prostu jestem”",
+      "points": "282",
+      "country": "Polska"
+    },
+    {
+      "number": "8",
+      "edition": "VIII Międzynarodowy Festiwal Piosenki Sopot 1968",
+      "dates": "22–25 sierpnia 1968",
+      "tv_station": "TVP",
+      "artist": "Urszula Sipińska",
+      "song": "„Po ten kwiat czerwony”",
+      "points": "244",
+      "country": "Polska"
+    },
+    {
+      "number": "9",
+      "edition": "IX Międzynarodowy Festiwal Piosenki Sopot 1969",
+      "dates": "27 sierpnia 1969",
+      "tv_station": "TVP",
+      "artist": "Henri Dès",
+      "song": "„Maria Consuella”",
+      "points": "324",
+      "country": "Szwajcaria"
+    },
+    {
+      "number": "10",
+      "edition": "X Międzynarodowy Festiwal Piosenki Sopot 1970",
+      "dates": "27 sierpnia 1970",
+      "tv_station": "TVP",
+      "artist": "Robert Charlebois",
+      "song": "„Ordinaire”",
+      "points": "172",
+      "country": "Kanada"
+    },
+    {
+      "number": "11",
+      "edition": "XI Międzynarodowy Festiwal Piosenki Sopot 1971",
+      "dates": "26 sierpnia 1971",
+      "tv_station": "TVP",
+      "artist": "Samantha Jones",
+      "song": "„He Moves Me”",
+      "points": "232",
+      "country": "Wielka Brytania"
+    },
+    {
+      "number": "12",
+      "edition": "XII Międzynarodowy Festiwal Piosenki Sopot 1972",
+      "dates": "23 sierpnia 1972",
+      "tv_station": "TVP",
+      "artist": "Andrzej Dąbrowski",
+      "song": "„Do zakochania jeden krok”",
+      "points": "182",
+      "country": "Polska"
+    },
+    {
+      "number": "12",
+      "edition": "XII Międzynarodowy Festiwal Piosenki Sopot 1972",
+      "dates": "23 sierpnia 1972",
+      "tv_station": "TVP",
+      "artist": "Lew Leszczenko",
+      "song": "„Я не был с ним знаком (Ja nie był s nim znakom)”",
+      "points": "182",
+      "country": "ZSRR"
+    },
+    {
+      "number": "13",
+      "edition": "XIII Międzynarodowy Festiwal Piosenki Sopot 1973",
+      "dates": "21–22 sierpnia 1973",
+      "tv_station": "TVP",
+      "artist": "Tony Craig",
+      "song": "„Can You Feel It”",
+      "points": "182",
+      "country": "Wielka Brytania"
+    },
+    {
+      "number": "14",
+      "edition": "XIV Międzynarodowy Festiwal Piosenki Sopot 1974",
+      "dates": "21–22 sierpnia 1974",
+      "tv_station": "TVP",
+      "artist": "Marion Rung",
+      "song": "„Uskon lauluun”",
+      "points": "204",
+      "country": "Finlandia"
+    },
+    {
+      "number": "15",
+      "edition": "XV Międzynarodowy Festiwal Piosenki Sopot 1975",
+      "dates": "20–21 sierpnia 1975",
+      "tv_station": "TVP",
+      "artist": "Glen Weston",
+      "song": "„I Still Love You”",
+      "points": "132",
+      "country": "Wielka Brytania"
+    },
+    {
+      "number": "16",
+      "edition": "XVI Międzynarodowy Festiwal Piosenki Sopot 1976",
+      "dates": "25–26 sierpnia 1976",
+      "tv_station": "TVP",
+      "artist": "Irina Ponarowska",
+      "song": "„Molba (Zowi mienia, lubow')”; „Мольба (Зови меня, любовь)”",
+      "points": "132",
+      "country": "ZSRR"
+    },
+    {
+      "number": "17",
+      "edition": "I Międzynarodowy Festiwal Interwizji",
+      "dates": "26 sierpnia 1977",
+      "tv_station": "TVP",
+      "artist": "Helena Vondráčková",
+      "song": "„Malovaný džbánku”",
+      "points": "36",
+      "country": "Czechosłowacja"
+    },
+    {
+      "number": "17",
+      "edition": "I Międzynarodowy Festiwal Interwizji",
+      "dates": "26 sierpnia 1977",
+      "tv_station": "TVP",
+      "artist": "Farah Maria",
+      "song": "„El recuerdo de aquel”",
+      "points": "36",
+      "country": "Kuba"
+    },
+    {
+      "number": "17",
+      "edition": "I Międzynarodowy Festiwal Interwizji",
+      "dates": "26 sierpnia 1977",
+      "tv_station": "TVP",
+      "artist": "Zdzisława Sośnicka",
+      "song": "„Kochać znaczy żyć”",
+      "points": "36",
+      "country": "Polska"
+    },
+    {
+      "number": "18",
+      "edition": "II Międzynarodowy Festiwal Interwizji",
+      "dates": "24 sierpnia 1978",
+      "tv_station": "TVP",
+      "artist": "Ałła Pugaczowa",
+      "song": "„Всё могут короли (Wsio mogut koroli)”",
+      "points": "36",
+      "country": "ZSRR"
+    },
+    {
+      "number": "18",
+      "edition": "II Międzynarodowy Festiwal Interwizji",
+      "dates": "24 sierpnia 1978",
+      "tv_station": "TVP",
+      "artist": "Vaclav Necker",
+      "song": "„Patrik”",
+      "points": "36",
+      "country": "Czechosłowacja"
+    },
+    {
+      "number": "18",
+      "edition": "II Międzynarodowy Festiwal Interwizji",
+      "dates": "24 sierpnia 1978",
+      "tv_station": "TVP",
+      "artist": "Dream Express",
+      "song": "„Just Wanna Dance with You”",
+      "points": "36",
+      "country": "Belgia"
+    },
+    {
+      "number": "19",
+      "edition": "III Międzynarodowy Festiwal Interwizji",
+      "dates": "24 sierpnia 1979",
+      "tv_station": "TVP",
+      "artist": "Czesław Niemen",
+      "song": "„Nim przyjdzie wiosna”",
+      "points": "66",
+      "country": "Polska"
+    },
+    {
+      "number": "19",
+      "edition": "III Międzynarodowy Festiwal Interwizji",
+      "dates": "24 sierpnia 1979",
+      "tv_station": "TVP",
+      "artist": "Bessy",
+      "song": "„Ke ti den tadina”",
+      "points": "66",
+      "country": "Grecja"
+    },
+    {
+      "number": "20",
+      "edition": "IV Międzynarodowy Festiwal Interwizji",
+      "dates": "20–22 sierpnia 1980",
+      "tv_station": "TVP",
+      "artist": "Marion Rung",
+      "song": "„Where Is the Love”",
+      "points": "36",
+      "country": "Finlandia"
+    },
+    {
+      "number": "20",
+      "edition": "IV Międzynarodowy Festiwal Interwizji",
+      "dates": "20–22 sierpnia 1980",
+      "tv_station": "TVP",
+      "artist": "Marika Gombitová",
+      "song": "„Vyznanie”",
+      "points": "36",
+      "country": "Czechosłowacja"
+    },
+    {
+      "number": "20",
+      "edition": "IV Międzynarodowy Festiwal Interwizji",
+      "dates": "20–22 sierpnia 1980",
+      "tv_station": "TVP",
+      "artist": "Nikołaj Gnatiuk",
+      "song": "„На ветрах осенних (Na wietrach osiennich)”",
+      "points": "36",
+      "country": "ZSRR"
+    },
+    {
+      "number": "20",
+      "edition": "IV Międzynarodowy Festiwal Interwizji",
+      "dates": "20–22 sierpnia 1980",
+      "tv_station": "TVP",
+      "artist": "Jigsaw",
+      "song": "„Sky High”",
+      "points": "36",
+      "country": "Wielka Brytania"
+    },
+    {
+      "number": "20",
+      "edition": "IV Międzynarodowy Festiwal Interwizji",
+      "dates": "20–22 sierpnia 1980",
+      "tv_station": "TVP",
+      "artist": "Vox",
+      "song": "„Bananowy song”",
+      "points": "36",
+      "country": "Polska"
+    },
+    {
+      "number": "21",
+      "edition": "XXI Międzynarodowy Festiwal Piosenki Sopot 1984",
+      "dates": "15–16 sierpnia 1984",
+      "tv_station": "TVP",
+      "artist": "Krystyna Giżowska",
+      "song": "„Blue Box”",
+      "points": "60",
+      "country": "Polska"
+    },
+    {
+      "number": "21",
+      "edition": "XXI Międzynarodowy Festiwal Piosenki Sopot 1984",
+      "dates": "15–16 sierpnia 1984",
+      "tv_station": "TVP",
+      "artist": "Anne Veski",
+      "song": "„Надежда гаснет (Nadieżda gasniet)”",
+      "points": "60",
+      "country": "ZSRR"
+    },
+    {
+      "number": "21",
+      "edition": "XXI Międzynarodowy Festiwal Piosenki Sopot 1984",
+      "dates": "15–16 sierpnia 1984",
+      "tv_station": "TVP",
+      "artist": "Lux",
+      "song": "„I Am Free”",
+      "points": "60",
+      "country": "RFN"
+    },
+    {
+      "number": "21",
+      "edition": "XXI Międzynarodowy Festiwal Piosenki Sopot 1984",
+      "dates": "15–16 sierpnia 1984",
+      "tv_station": "TVP",
+      "artist": "Eva Maria Pickert",
+      "song": "„Frei zu sein”",
+      "points": "60",
+      "country": "NRD"
+    },
+    {
+      "number": "22",
+      "edition": "XXII Międzynarodowy Festiwal Piosenki Sopot 1985",
+      "dates": "21–28 sierpnia 1985",
+      "tv_station": "TVP",
+      "artist": "Herreys",
+      "song": "„Summer Party”",
+      "points": "72",
+      "country": "Szwecja"
+    },
+    {
+      "number": "22",
+      "edition": "XXII Międzynarodowy Festiwal Piosenki Sopot 1985",
+      "dates": "21–28 sierpnia 1985",
+      "tv_station": "TVP",
+      "artist": "Hans Vermuatrn",
+      "song": "„I Only Know My Name”",
+      "points": "72",
+      "country": "Holandia"
+    },
+    {
+      "number": "23",
+      "edition": "XXIII Międzynarodowy Festiwal Piosenki Sopot 1986",
+      "dates": "20–23 sierpnia 1986",
+      "tv_station": "TVP",
+      "artist": "Mara Getz",
+      "song": "„Hero of My Heart”",
+      "points": "176",
+      "country": "Stany Zjednoczone"
+    },
+    {
+      "number": "23",
+      "edition": "XXIII Międzynarodowy Festiwal Piosenki Sopot 1986",
+      "dates": "20–23 sierpnia 1986",
+      "tv_station": "TVP",
+      "artist": "Vicki Benckert",
+      "song": "„Gråt inte Eva”",
+      "points": "176",
+      "country": "Szwecja"
+    },
+    {
+      "number": "24",
+      "edition": "XXIV Międzynarodowy Festiwal Piosenki Sopot 1987",
+      "dates": "19–21 sierpnia 1987",
+      "tv_station": "TVP",
+      "artist": "Double Take",
+      "song": "„Rockola”",
+      "points": "198",
+      "country": "RFN"
+    },
+    {
+      "number": "24",
+      "edition": "XXIV Międzynarodowy Festiwal Piosenki Sopot 1987",
+      "dates": "19–21 sierpnia 1987",
+      "tv_station": "TVP",
+      "artist": "Maywood",
+      "song": "„Stay with Me”",
+      "points": "198",
+      "country": "Holandia"
+    },
+    {
+      "number": "25",
+      "edition": "XXV Międzynarodowy Festiwal Piosenki Sopot 1988",
+      "dates": "17–19 sierpnia 1988",
+      "tv_station": "TVP",
+      "artist": "Kenny James",
+      "song": "„The Magic in You”",
+      "points": "60",
+      "country": "Stany Zjednoczone"
+    },
+    {
+      "number": "26",
+      "edition": "XXVI Międzynarodowy Festiwal Piosenki Sopot 1989",
+      "dates": "17–18 sierpnia 1989",
+      "tv_station": "TVP",
+      "artist": "Dance With The Strangers",
+      "song": "„By”",
+      "points": "66",
+      "country": "Norwegia"
+    },
+    {
+      "number": "26",
+      "edition": "XXVI Międzynarodowy Festiwal Piosenki Sopot 1989",
+      "dates": "17–18 sierpnia 1989",
+      "tv_station": "TVP",
+      "artist": "Mieczysław Szcześniak",
+      "song": "„Who Loves People”",
+      "points": "66",
+      "country": "Polska"
+    },
+    {
+      "number": "27",
+      "edition": "XXVII Międzynarodowy Festiwal Piosenki Sopot 1990",
+      "dates": "17 sierpnia 1990",
+      "tv_station": "TVP",
+      "artist": "Lora Szafran",
+      "song": "„Trust Me at Once”",
+      "points": "60",
+      "country": "Polska"
+    },
+    {
+      "number": "28",
+      "edition": "XXVIII Międzynarodowy Festiwal Piosenki Sopot 1991",
+      "dates": "23–24 sierpnia 1991",
+      "tv_station": "TVP",
+      "artist": "New Moon",
+      "song": "„Ice”",
+      "points": "60",
+      "country": "Łotwa"
+    },
+    {
+      "number": "29",
+      "edition": "XXIX Międzynarodowy Festiwal Piosenki Sopot 1992",
+      "dates": "27 sierpnia 1992",
+      "tv_station": "TVP",
+      "artist": "Edyta Bartosiewicz",
+      "song": "„Love”",
+      "points": "182",
+      "country": "Polska"
+    },
+    {
+      "number": "29",
+      "edition": "XXIX Międzynarodowy Festiwal Piosenki Sopot 1992",
+      "dates": "27 sierpnia 1992",
+      "tv_station": "TVP",
+      "artist": "Sisqó",
+      "song": "bd.",
+      "points": "182",
+      "country": "Austria"
+    },
+    {
+      "number": "29",
+      "edition": "XXIX Międzynarodowy Festiwal Piosenki Sopot 1992",
+      "dates": "27 sierpnia 1992",
+      "tv_station": "TVP",
+      "artist": "Maanam",
+      "song": "„W ciszy nawet kamień rośnie”",
+      "points": "182",
+      "country": "Polska"
+    },
+    {
+      "number": "30",
+      "edition": "XXX Międzynarodowy Festiwal Piosenki Sopot 1993",
+      "dates": "27 sierpnia 1993",
+      "tv_station": "TVP",
+      "artist": "Arina",
+      "song": "„Rain Is Coming Down”",
+      "points": "72",
+      "country": "Litwa"
+    },
+    {
+      "number": "31",
+      "edition": "XXXI Międzynarodowy Festiwal Piosenki Sopot 1994",
+      "dates": "26 sierpnia 1994",
+      "tv_station": "TVP",
+      "artist": "Varius Manx",
+      "song": "„Zanim zrozumiesz”",
+      "points": "132",
+      "country": "Polska"
+    },
+    {
+      "number": "32",
+      "edition": "XXXII Międzynarodowy Festiwal Piosenki Sopot 1995",
+      "dates": "25 sierpnia 1995",
+      "tv_station": "TVP",
+      "artist": "Kasia Kowalska",
+      "song": "„A to co mam...”",
+      "points": "82",
+      "country": "Polska"
+    },
+    {
+      "number": "33",
+      "edition": "XXXIII Międzynarodowy Festiwal Piosenki Sopot 1996",
+      "dates": "22–24 sierpnia 1996",
+      "tv_station": "TVP",
+      "artist": "brak nagrody",
+      "song": "brak nagrody",
+      "points": "brak nagrody",
+      "country": "brak nagrody"
+    },
+    {
+      "number": "34",
+      "edition": "XXXIV Międzynarodowy Festiwal Piosenki Sopot 1997",
+      "dates": "22 sierpnia 1997",
+      "tv_station": "TVP",
+      "artist": "Total Touch",
+      "song": "„Somebody Else’s Lover”",
+      "points": "42",
+      "country": "Holandia"
+    },
+    {
+      "number": "35",
+      "edition": "XXXV Międzynarodowy Festiwal Piosenki Sopot 1998",
+      "dates": "21 sierpnia 1998",
+      "tv_station": "TVP",
+      "artist": "Alex Baroni",
+      "song": "„Male che fa male”",
+      "points": "52",
+      "country": "Włochy"
+    },
+    {
+      "number": "36",
+      "edition": "XXXVI Międzynarodowy Festiwal Piosenki Sopot 1999",
+      "dates": "20–22 sierpnia 1999",
+      "tv_station": "TVP",
+      "artist": "Małgorzata Ostrowska",
+      "song": "„Lawa”",
+      "points": "112",
+      "country": "Polska"
+    },
+    {
+      "number": "37",
+      "edition": "XXXVII Międzynarodowy Festiwal Piosenki Sopot 2000",
+      "dates": "18–19 sierpnia 2000",
+      "tv_station": "TVP",
+      "artist": "Helena Vondráčková",
+      "song": "„Veselé Vánoce a šťastný nový rok”",
+      "points": "112",
+      "country": "Czechy"
+    },
+    {
+      "number": "38",
+      "edition": "XXXVIII Międzynarodowy Festiwal Piosenki Sopot 2001",
+      "dates": "24–25 sierpnia 2001",
+      "tv_station": "TVP",
+      "artist": "Natacha Atlas",
+      "song": "„Ayeshteni”",
+      "points": "70",
+      "country": "Belgia"
+    },
+    {
+      "number": "39",
+      "edition": "XXXIX Międzynarodowy Festiwal Piosenki Sopot 2002",
+      "dates": "23–24 sierpnia 2002",
+      "tv_station": "TVP",
+      "artist": "Irena Santor",
+      "song": "„Jeszcze kochasz mnie”",
+      "points": "46",
+      "country": "Polska"
+    },
+    {
+      "number": "40",
+      "edition": "XL Międzynarodowy Festiwal Piosenki Sopot 2003",
+      "dates": "22–23 sierpnia 2003",
+      "tv_station": "TVP",
+      "artist": "Skaldowie",
+      "song": "„Hymn o miłości”",
+      "points": "30",
+      "country": "Polska"
+    },
+    {
+      "number": "41",
+      "edition": "XLI Międzynarodowy Festiwal Piosenki Sopot 2004",
+      "dates": "20–21 sierpnia 2004",
+      "tv_station": "TVP",
+      "artist": "brak nagrody",
+      "song": "brak nagrody",
+      "points": "brak nagrody",
+      "country": "brak nagrody"
+    },
+    {
+      "number": "42",
+      "edition": "Sopot Festival 2005",
+      "dates": "2–4 września 2005",
+      "tv_station": "TVN",
+      "artist": "Andrzej Piaseczny",
+      "song": "„Z głębi duszy”",
+      "points": "34",
+      "country": ""
+    },
+    {
+      "number": "43",
+      "edition": "Sopot Festival 2006",
+      "dates": "1–3 września 2006",
+      "tv_station": "TVN",
+      "artist": "Mattafix",
+      "song": "„Big City Life”",
+      "points": "63",
+      "country": "Wielka Brytania"
+    },
+    {
+      "number": "44",
+      "edition": "Sopot Festival 2007",
+      "dates": "31 sierpnia–2 września 2007",
+      "tv_station": "TVN",
+      "artist": "Feel",
+      "song": "„A gdy jest już ciemno”",
+      "points": "32",
+      "country": "Polska"
+    },
+    {
+      "number": "45",
+      "edition": "Sopot Festival 2008",
+      "dates": "23–24 sierpnia 2008",
+      "tv_station": "TVN",
+      "artist": "Oh Laura",
+      "song": "„Release Me”",
+      "points": "33",
+      "country": "Szwecja"
+    },
+    {
+      "number": "46",
+      "edition": "Sopot Festival 2009",
+      "dates": "22–23 sierpnia 2009",
+      "tv_station": "TVN",
+      "artist": "Gabriella Cilmi",
+      "song": "„Sweet About Me”",
+      "points": "47",
+      "country": "Australia"
+    },
+    {
+      "number": "47",
+      "edition": "Top of the Top Sopot Festival 2012",
+      "dates": "24–25 sierpnia 2012",
+      "tv_station": "Polsat",
+      "artist": "Eric Saade",
+      "song": "„Hotter Than Fire”",
+      "points": "56",
+      "country": "Szwecja"
+    },
+    {
+      "number": "48",
+      "edition": "Top of the Top Sopot Festival 2013",
+      "dates": "23–24 sierpnia 2013",
+      "tv_station": "Polsat",
+      "artist": "Imany",
+      "song": "„You Will Never Know”",
+      "points": "84",
+      "country": "Francja"
+    },
+    {
+      "number": "49",
+      "edition": "Polsat Sopot Festival 2014",
+      "dates": "22–23 sierpnia 2014",
+      "tv_station": "Polsat",
+      "artist": "Ewa Farna",
+      "song": "„Cicho”",
+      "points": "66",
+      "country": "Polska"
+    },
+    {
+      "number": "50",
+      "edition": "Muzyczne lato w Sopocie 2015",
+      "dates": "21 sierpnia 2015",
+      "tv_station": "brak emisji",
+      "artist": "brak nagrody",
+      "song": "brak nagrody",
+      "points": "brak nagrody",
+      "country": "brak nagrody"
+    },
+    {
+      "number": "51",
+      "edition": "Top of the Top Sopot Festival 2017",
+      "dates": "18–20 sierpnia 2017",
+      "tv_station": "TVN",
+      "artist": "brak nagrody",
+      "song": "brak nagrody",
+      "points": "brak nagrody",
+      "country": "brak nagrody"
+    },
+    {
+      "number": "52",
+      "edition": "Top of the Top Sopot Festival 2018",
+      "dates": "14–16 sierpnia 2018",
+      "tv_station": "TVN",
+      "artist": "Mihail",
+      "song": "„Who You Are”",
+      "points": "—",
+      "country": "Rosja"
+    },
+    {
+      "number": "53",
+      "edition": "Top of the Top Sopot Festival 2019",
+      "dates": "13–16 sierpnia 2019",
+      "tv_station": "TVN",
+      "artist": "Frans",
+      "song": "„If I Were Sorry”",
+      "points": "—",
+      "country": "Szwecja"
+    },
+    {
+      "number": "54",
+      "edition": "Top of the Top Sopot Festival 2021",
+      "dates": "17–19 sierpnia 2021",
+      "tv_station": "TVN",
+      "artist": "Dawid Kwiatkowski",
+      "song": "„Bez Ciebie”",
+      "points": "—",
+      "country": "Polska"
+    },
+    {
+      "number": "55",
+      "edition": "Top of the Top Sopot Festival 2022",
+      "dates": "16–19 sierpnia 2022",
+      "tv_station": "TVN",
+      "artist": "Michał Szpak",
+      "song": "„24 na 7”",
+      "points": "—",
+      "country": "Polska"
+    },
+    {
+      "number": "56",
+      "edition": "Top of the Top Sopot Festival 2023",
+      "dates": "21–24 sierpnia 2023",
+      "tv_station": "TVN",
+      "artist": "Kwiat Jabłoni",
+      "song": "„Od nowa”",
+      "points": "—",
+      "country": "Polska"
+    },
+    {
+      "number": "57",
+      "edition": "Top of the Top Sopot Festival 2024",
+      "dates": "19–22 sierpnia 2024",
+      "tv_station": "TVN",
+      "artist": "Oskar Cyms",
+      "song": "„Cały czas”",
+      "points": "—",
+      "country": "Polska"
+    },
+    {
+      "number": "58",
+      "edition": "Top of the Top Sopot Festival 2025",
+      "dates": "18–21 sierpnia 2025",
+      "tv_station": "TVN",
+      "artist": "Carla Fernandes",
+      "song": "„Co, jeśli?”",
+      "points": "—",
+      "country": "Polska"
+    },
+    {
+      "number": "59",
+      "edition": "Top of the Top Sopot Festival 2026",
+      "dates": "24–27 sierpnia 2026",
+      "tv_station": "TVN",
+      "artist": "Kuba i Kuba",
+      "song": "„Stygnie lato”",
+      "points": "—",
+      "country": "Polska"
+    }
+  ],
+  "meta": {
+    "title": "Sopot Festival – edycje i zwycięzcy - Free Download",
+    "description": "Edycje sopockiego festiwalu piosenki z datami, stacjami telewizyjnymi oraz zwycięskimi wykonawcami i utworami. Contains 79 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sopot Festival – edycje i zwycięzcy | ListBase",
+    "seo_description": "Download Sopot Festival – edycje i zwycięzcy — 79 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 79 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Sopot_Festival"
+    ]
+  }
+}
