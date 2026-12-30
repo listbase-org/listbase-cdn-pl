@@ -1,0 +1,276 @@
+{
+  "id": "pl-banki-spoldzielcze",
+  "name": "Banki spółdzielcze w Polsce",
+  "title": "Banki spółdzielcze w Polsce",
+  "description": "Banki spółdzielcze działające w Polsce oraz organizacje zrzeszające te banki, wraz z krótkimi opisami.",
+  "category": "finance",
+  "source": "https://pl.wikipedia.org/wiki/Kategoria%3ABanki_sp%C3%B3%C5%82dzielcze_w_Polsce",
+  "source_url": "https://pl.wikipedia.org/wiki/Kategoria%3ABanki_sp%C3%B3%C5%82dzielcze_w_Polsce",
+  "updated": "2026-12",
+  "record_count": 60,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "ABS Bank Spółdzielczy",
+      "description": "ABS Bank Spółdzielczy (wcześniej Bank Spółdzielczy w Andrychowie) – bank uniwersalny z siedzibą w Andrychowie."
+    },
+    {
+      "name": "Bank Polskiej Spółdzielczości",
+      "description": "Bank Polskiej Spółdzielczości (BPS) – bank komercyjny z siedzibą przy ulicy Grzybowskiej 81 w Warszawie."
+    },
+    {
+      "name": "Bank Spółdzielczy Rzemiosła w Krakowie",
+      "description": "Bank Spółdzielczy Rzemiosła w Krakowie – bank spółdzielczy z siedzibą w Krakowie."
+    },
+    {
+      "name": "Bank Spółdzielczy Rzemiosła w Radomiu",
+      "description": "Bank Spółdzielczy Rzemiosła w Radomiu – bank spółdzielczy, bank uniwersalny z siedzibą w Radomiu."
+    },
+    {
+      "name": "Bank Spółdzielczy Ziemi Kraśnickiej",
+      "description": "Bank Spółdzielczy Ziemi Kraśnickiej – bank spółdzielczy korzeniami sięgający roku 1907."
+    },
+    {
+      "name": "Bank Spółdzielczy w Białej",
+      "description": "Bank Spółdzielczy w Białej – bank spółdzielczy z siedzibą w Białej w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Bieczu",
+      "description": "Bank Spółdzielczy w Bieczu – bank spółdzielczy z siedzibą w Bieczu w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Brzesku",
+      "description": "Bank Spółdzielczy w Brzesku – bank spółdzielczy z siedzibą w Brzesku w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Busku-Zdroju",
+      "description": "Bank Spółdzielczy w Busku-Zdroju – bank spółdzielczy z siedzibą w Busku-Zdroju, powiecie buskim, województwie świętokrzyskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Chrzanowie",
+      "description": "Bank Spółdzielczy w Chrzanowie – bank spółdzielczy z siedzibą w Chrzanowie w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Czarnym Dunajcu",
+      "description": "Bank Spółdzielczy w Czarnym Dunajcu – bank spółdzielczy z siedzibą w Czarnym Dunajcu, powiecie nowotarskim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Dobczycach",
+      "description": "Bank Spółdzielczy w Dobczycach – bank spółdzielczy z siedzibą w Dobczycach, powiecie myślenickim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Dąbrowie Tarnowskiej",
+      "description": "Bank Spółdzielczy w Dąbrowie Tarnowskiej – bank spółdzielczy z siedzibą w Dąbrowie Tarnowskiej w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Gorlicach",
+      "description": "Bank Spółdzielczy w Gorlicach – bank spółdzielczy z siedzibą w Gorlicach."
+    },
+    {
+      "name": "Bank Spółdzielczy w Grybowie",
+      "description": "Bank Spółdzielczy w Grybowie – bank spółdzielczy z siedzibą w Grybowie w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Jabłonce",
+      "description": "Bank Spółdzielczy w Jabłonce – bank spółdzielczy z siedzibą w Jabłonce, powiecie nowotarskim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Jordanowie",
+      "description": "Bank Spółdzielczy w Jordanowie – bank spółdzielczy z siedzibą w Jordanowie, powiecie suskim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Kalwarii Zebrzydowskiej",
+      "description": "Bank Spółdzielczy w Kalwarii Zebrzydowskiej – bank spółdzielczy z siedzibą w Kalwarii Zebrzydowskiej, powiecie wadowickim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Kielcach",
+      "description": "Bank Spółdzielczy w Kielcach – bank spółdzielczy z siedzibą w Kielcach w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Kościanie",
+      "description": "Bank Spółdzielczy w Kościanie – bank spółdzielczy z siedzibą w Kościanie, w województwie wielkopolskim."
+    },
+    {
+      "name": "Bank Spółdzielczy w Krzeszowicach",
+      "description": "Bank Spółdzielczy w Krzeszowicach – bank spółdzielczy z siedzibą w Krzeszowicach, powiecie krakowskim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Legionowie",
+      "description": "Bank Spółdzielczy w Legionowie – polski bank spółdzielczy z siedzibą w Legionowie."
+    },
+    {
+      "name": "Bank Spółdzielczy w Limanowej",
+      "description": "Bank Spółdzielczy w Limanowej – bank spółdzielczy z siedzibą w Limanowej w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Lipinkach",
+      "description": "Bank Spółdzielczy w Lipinkach – bank spółdzielczy z siedzibą w Lipinkach, powiecie gorlickim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Lubawie",
+      "description": "Bank Spółdzielczy w Lubawie (BS Lubawa) – działający od 1870 roku bank spółdzielczy, od 2002 r. członek grupy BPS."
+    },
+    {
+      "name": "Bank Spółdzielczy w Mszanie Dolnej",
+      "description": "Bank Spółdzielczy w Mszanie Dolnej – bank spółdzielczy z siedzibą w Mszanie Dolnej, powiecie limanowskim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Nowym Sączu",
+      "description": "Bank Spółdzielczy w Nowym Sączu – bank spółdzielczy z siedzibą w Nowym Sączu w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Nowym Targu",
+      "description": "Bank Spółdzielczy w Nowym Targu – bank spółdzielczy z siedzibą w Nowym Targu w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Ostrowi Mazowieckiej",
+      "description": "Bank Spółdzielczy w Ostrowi Mazowieckiej – bank spółdzielczy z siedzibą w Ostrowi Mazowieckiej, w województwie mazowieckim."
+    },
+    {
+      "name": "Bank Spółdzielczy w Pilźnie",
+      "description": "Bank Spółdzielczy w Pilźnie – bank spółdzielczy z siedzibą w Pilźnie, powiecie dębickim, województwie podkarpackim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Piwnicznej-Zdroju",
+      "description": "Bank Spółdzielczy w Piwnicznej-Zdroju – bank spółdzielczy z siedzibą w Piwnicznej-Zdroju w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Podegrodziu",
+      "description": "Bank Spółdzielczy w Podegrodziu – bank spółdzielczy z siedzibą w Podegrodziu, powiecie nowosądeckim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Proszowicach",
+      "description": "Bank Spółdzielczy w Proszowicach – bank spółdzielczy z siedzibą w Proszowicach, powiecie proszowickim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Prudniku",
+      "description": "Bank Spółdzielczy w Prudniku – bank spółdzielczy z siedzibą w Prudniku w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Rymanowie",
+      "description": "Bank Spółdzielczy w Rymanowie – bank spółdzielczy z siedzibą w Rymanowie w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Rzeszowie",
+      "description": "Bank Spółdzielczy w Rzeszowie – bank spółdzielczy z siedzibą w Rzeszowie, w województwie podkarpackim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Sejnach",
+      "description": "Bank Spółdzielczy w Sejnach – bank spółdzielczy z siedzibą w Sejnach, działający w województwie podlaskim oraz na terenie powiatu ełckiego, oleckiego i gołdapskiego województwa warmińsko-mazurskiego."
+    },
+    {
+      "name": "Bank Spółdzielczy w Skierniewicach",
+      "description": "Bank Spółdzielczy w Skierniewicach – bank spółdzielczy z siedzibą w Skierniewicach."
+    },
+    {
+      "name": "Bank Spółdzielczy w Starym Sączu",
+      "description": "Bank Spółdzielczy w Starym Sączu – bank spółdzielczy z siedzibą w Starym Sączu w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Suchej Beskidzkiej",
+      "description": "Bank Spółdzielczy w Suchej Beskidzkiej – bank spółdzielczy z siedzibą w Suchej Beskidzkiej w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Słomnikach",
+      "description": "Bank Spółdzielczy w Słomnikach – bank spółdzielczy z siedzibą w Słomnikach, powiecie krakowskim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Tychach",
+      "description": "Bank Spółdzielczy w Tychach – polski bank z główną siedzibą w Tychach."
+    },
+    {
+      "name": "Bank Spółdzielczy w Wolbromiu",
+      "description": "Bank Spółdzielczy w Wolbromiu – bank spółdzielczy z siedzibą w Wolbromiu, powiecie olkuskim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Zgierzu",
+      "description": "Bank Spółdzielczy w Zgierzu – bank spółdzielczy z siedzibą w Zgierzu, w województwie łódzkim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy w Łososinie Dolnej",
+      "description": "Bank Spółdzielczy w Łososinie Dolnej – bank spółdzielczy z siedzibą w Łososinie Dolnej, powiecie nowosądeckim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Bank Spółdzielczy we Wschowie",
+      "description": "Bank Spółdzielczy we Wschowie – bank spółdzielczy z siedzibą we Wschowie, działający w województwie lubuskim, wielkopolskim oraz dolnośląskim."
+    },
+    {
+      "name": "Bieszczadzki Bank Spółdzielczy w Ustrzykach Dolnych",
+      "description": "Bieszczadzki Bank Spółdzielczy w Ustrzykach Dolnych – bank spółdzielczy z siedzibą w Ustrzykach Dolnych, powiecie bieszczadzkim, województwie podkarpackim, w Polsce."
+    },
+    {
+      "name": "Gospodarczy Bank Spółdzielczy w Strzelinie",
+      "description": "Gospodarczy Bank Spółdzielczy w Strzelinie – bank spółdzielczy z siedzibą w Strzelinie."
+    },
+    {
+      "name": "Krakowski Bank Spółdzielczy",
+      "description": "Krakowski Bank Spółdzielczy (KBS) – największy niezrzeszony polski bank spółdzielczy z siedzibą w Krakowie, oparty wyłącznie na polskim kapitale."
+    },
+    {
+      "name": "Lubuski Bank Spółdzielczy",
+      "description": "Lubuski Bank Spółdzielczy (LBS) – bank spółdzielczy z siedzibą w Międzyrzeczu, prowadzący działalność w województwie lubuskim i zrzeszony w Spółdzielczej Grupie Bankowej."
+    },
+    {
+      "name": "Małopolski Bank Spółdzielczy w Wieliczce",
+      "description": "Małopolski Bank Spółdzielczy w Wieliczce – bank spółdzielczy z siedzibą w Wieliczce w Polsce z wyłącznie z polskim kapitałem."
+    },
+    {
+      "name": "Nadnotecki Bank Spółdzielczy",
+      "description": "Nadnotecki Bank Spółdzielczy – bank spółdzielczy z siedzibą w Białośliwiu w Polsce."
+    },
+    {
+      "name": "Nadsański Bank Spółdzielczy",
+      "description": "Nadsański Bank Spółdzielczy, SANBank – bank spółdzielczy z siedzibą w Stalowej Woli, powiecie stalowowolskim, województwie podkarpackim, w Polsce."
+    },
+    {
+      "name": "Pieniński Bank Spółdzielczy",
+      "description": "Pieniński Bank Spółdzielczy – bank spółdzielczy z siedzibą w Krościenku nad Dunajcem, powiecie nowotarskim, województwie małopolskim, w Polsce."
+    },
+    {
+      "name": "Podhalański Bank Spółdzielczy w Zakopanem",
+      "description": "Podhalański Bank Spółdzielczy w Zakopanem – bank spółdzielczy z siedzibą w Zakopanem w Polsce."
+    },
+    {
+      "name": "Podkarpacki Bank Spółdzielczy",
+      "description": "Podkarpacki Bank Spółdzielczy w upadłości (także PBSbank) – bank spółdzielczy w stanie upadłości z siedzibą w Sanoku."
+    },
+    {
+      "name": "SGB-Bank",
+      "description": "SGB-Bank Spółka Akcyjna – utworzony w 1990 roku jako Gospodarczy Bank Wielkopolski Spółka Akcyjna, bank zrzeszający Banki Spółdzielcze SGB, który ma siedzibę w Poznaniu."
+    },
+    {
+      "name": "Spółdzielczy Bank Rzemiosła i Rolnictwa w Wołominie",
+      "description": "Spółdzielczy Bank Rzemiosła i Rolnictwa w Wołominie w upadłości likwidacyjnej (SK Bank) – bank spółdzielczy z siedzibą w Wołominie w stanie upadłości likwidacyjnej, zrzeszony w Grupie Banku Polskiej Spółdzielczości S.A."
+    },
+    {
+      "name": "Warszawski Bank Spółdzielczy",
+      "description": "Warszawski Bank Spółdzielczy, WBS Bank – bank spółdzielczy z siedzibą w Warszawie, województwie mazowieckim, w Polsce."
+    },
+    {
+      "name": "Łącki Bank Spółdzielczy",
+      "description": "Łącki Bank Spółdzielczy – bank spółdzielczy z siedzibą w Łącku w Polsce."
+    }
+  ],
+  "meta": {
+    "title": "Banki spółdzielcze w Polsce - Free Download",
+    "description": "Banki spółdzielcze działające w Polsce oraz organizacje zrzeszające te banki, wraz z krótkimi opisami. Contains 60 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Banki spółdzielcze w Polsce | ListBase",
+    "seo_description": "Download Banki spółdzielcze w Polsce — 60 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 60 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Kategoria%3ABanki_sp%C3%B3%C5%82dzielcze_w_Polsce"
+    ]
+  }
+}
