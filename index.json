@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-30T02:25:51.301Z",
-  "total_datasets": 674,
-  "total_records": 1103934,
+  "generated": "2026-12-31T02:23:58.139Z",
+  "total_datasets": 675,
+  "total_records": 1103951,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -2712,6 +2712,29 @@
         "xlsx": {
           "name": "pl-polskie-potrawy-i-wyroby-regionalne_PL.xlsx",
           "size": 8653
+        }
+      }
+    },
+    {
+      "id": "pl-polskie-sery",
+      "name": "Polskie sery",
+      "category": "food",
+      "record_count": 17,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Kategoria:Polskie_sery",
+      "updated": "2026-12",
+      "size": 4523,
+      "files": {
+        "csv": {
+          "name": "pl-polskie-sery_PL.csv",
+          "size": 2539
+        },
+        "xlsx": {
+          "name": "pl-polskie-sery_PL.xlsx",
+          "size": 7973
         }
       }
     },
