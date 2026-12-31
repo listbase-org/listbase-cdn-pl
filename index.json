@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-31T02:24:10.021Z",
-  "total_datasets": 676,
-  "total_records": 1103964,
+  "generated": "2026-12-31T02:24:22.349Z",
+  "total_datasets": 677,
+  "total_records": 1103994,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -17174,6 +17174,29 @@
         "xlsx": {
           "name": "pl-swieta-wojskowe_PL.xlsx",
           "size": 18727
+        }
+      }
+    },
+    {
+      "id": "pl-swieta-zawodowe-i-branzowe",
+      "name": "Polskie święta zawodowe i branżowe",
+      "category": "time",
+      "record_count": 30,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Kategoria:Święta_polskie",
+      "updated": "2026-12",
+      "size": 9804,
+      "files": {
+        "csv": {
+          "name": "pl-swieta-zawodowe-i-branzowe_PL.csv",
+          "size": 7004
+        },
+        "xlsx": {
+          "name": "pl-swieta-zawodowe-i-branzowe_PL.xlsx",
+          "size": 9635
         }
       }
     },
