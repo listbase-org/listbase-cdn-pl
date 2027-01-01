@@ -1,0 +1,1663 @@
+{
+  "id": "pl-glowny-szlak-beskidzki-punkty",
+  "name": "Główny Szlak Beskidzki – punkty i odcinki",
+  "title": "Główny Szlak Beskidzki – punkty i odcinki",
+  "description": "Punkty Głównego Szlaku Beskidzkiego w podziale na odcinki, z odległościami, wysokością nad poziomem morza, atrakcjami i skrzyżowaniami szlaków.",
+  "category": "tourism",
+  "source": "https://pl.wikipedia.org/wiki/G%C5%82%C3%B3wny_Szlak_Beskidzki",
+  "source_url": "https://pl.wikipedia.org/wiki/G%C5%82%C3%B3wny_Szlak_Beskidzki",
+  "updated": "2027-01",
+  "record_count": 178,
+  "columns": [
+    {
+      "key": "section",
+      "label": "Section",
+      "type": "string"
+    },
+    {
+      "key": "distance",
+      "label": "Distance",
+      "type": "string"
+    },
+    {
+      "key": "time_hours",
+      "label": "Time Hours",
+      "type": "string"
+    },
+    {
+      "key": "elevation",
+      "label": "Elevation",
+      "type": "string"
+    },
+    {
+      "key": "attractions",
+      "label": "Attractions",
+      "type": "string"
+    },
+    {
+      "key": "place",
+      "label": "Place",
+      "type": "string"
+    },
+    {
+      "key": "trail_intersections",
+      "label": "Trail Intersections",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "section": "Beskid Śląski",
+      "distance": "0,0 km",
+      "time_hours": "",
+      "elevation": "330 m",
+      "attractions": "",
+      "place": "Przystanek PKP Ustroń Zdrój",
+      "trail_intersections": "Czantoria Wielka 2:30 h; Mała Czantoria 1:45 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "6,2 km",
+      "time_hours": "1:30",
+      "elevation": "758 m",
+      "attractions": "",
+      "place": "Gościniec PTTK na Równicy",
+      "trail_intersections": "Schronisko PTTK na Błatniej 3:20 h przez Brenną 1:30 h; Trzy Kopce Wiślańskie 2:30 h przez Orłową 1:10 h; Skoczów 2:15 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "10,5 km",
+      "time_hours": "2:35",
+      "elevation": "380 m",
+      "attractions": "",
+      "place": "Ustroń Polana PKP",
+      "trail_intersections": "Przystanek PKP Wisła Obłaziec 3:30 h przez Orłową 1:30 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "14,5 km",
+      "time_hours": "4:30",
+      "elevation": "995 m",
+      "attractions": "",
+      "place": "Czantoria Wielka",
+      "trail_intersections": "Goleszów 3 h przez Schronisko „Pod Tułem” 2 h; Ustroń 2 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "18,5 km",
+      "time_hours": "5:30",
+      "elevation": "684 m",
+      "attractions": "",
+      "place": "Przełęcz Beskidek",
+      "trail_intersections": "Jawornik 0:35 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "20,4 km",
+      "time_hours": "6:10",
+      "elevation": "792 m",
+      "attractions": "",
+      "place": "Schronisko na Soszowie Wielkim",
+      "trail_intersections": "Wisła 1:50 h przez Jawornik 1 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "21,0 km",
+      "time_hours": "6:20",
+      "elevation": "886 m",
+      "attractions": "",
+      "place": "Soszów Wielki",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "22,5 km",
+      "time_hours": "6:40",
+      "elevation": "920 m",
+      "attractions": "",
+      "place": "Cieślar",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "23,0 km",
+      "time_hours": "6:50",
+      "elevation": "843 m",
+      "attractions": "",
+      "place": "Stożek Mały",
+      "trail_intersections": "dołącza ze Stacji PKP Wisła Dziechcinka 1:30 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "25,0 km",
+      "time_hours": "7:20",
+      "elevation": "978 m",
+      "attractions": "",
+      "place": "Stożek Wielki – Schronisko PTTK na Stożku",
+      "trail_intersections": "stacja PKP Wisła Głębce 1:50 h; dołącza ze Stacji PKP Wisła Głębce 2:05 h↑"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "26,8 km",
+      "time_hours": "7:45",
+      "elevation": "989 m",
+      "attractions": "",
+      "place": "Kiczory",
+      "trail_intersections": "skręca do Jaworzynki 3 h przez Jasnowice 2 h; odbija na Baranią Górę 5:30 – 6 h przez Istebnę Bucznik 1:35 h i; Schronisko PTTK Przysłop pod Baranią Górą 4:40 – 4:50 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "28,0 km",
+      "time_hours": "8:10",
+      "elevation": "774 m",
+      "attractions": "",
+      "place": "Przełęcz Łączecko",
+      "trail_intersections": "Schronisko PTTK na Stożku 0:50 h ← → Stacja PKP Wisła Głębce 1:10 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "31,5 km",
+      "time_hours": "9:10",
+      "elevation": "761 m",
+      "attractions": "",
+      "place": "przełęcz Kubalonka",
+      "trail_intersections": "Stacja PKP Wisła Głębce 0:50 h ← → na Smerekowiec 2:50 – 3:15 h przez Nową Osadę 1:35 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "34,0 km",
+      "time_hours": "9:50",
+      "elevation": "760 m",
+      "attractions": "",
+      "place": "Przełęcz Szarcula",
+      "trail_intersections": "Stacja PKP Wisła Głębce 1:20 h ← → do Koniakowa 3:30 h przez Istebną Olzę 1:35 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "37,0 km",
+      "time_hours": "10:40",
+      "elevation": "760 m",
+      "attractions": "",
+      "place": "Stecówka – kościół",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "40,8 km",
+      "time_hours": "11:40",
+      "elevation": "900 m",
+      "attractions": "",
+      "place": "Schronisko PTTK Przysłop pod Baranią Górą",
+      "trail_intersections": "Zwardoń 4 h przez Koniaków 1:50 h ← → na Baranią Górę 1 h; Schronisko PTTK na Stożku 4:45 – 5:15 h przez Istebną Bucznik 2:35 h ← → na Baranią Górę 1 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "44,5 km",
+      "time_hours": "12:40",
+      "elevation": "1220 m",
+      "attractions": "",
+      "place": "Barania Góra",
+      "trail_intersections": "Kamesznica 2:30 h skręca do Wisły Czarnego 2 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "46,5 km",
+      "time_hours": "13:15",
+      "elevation": "1140 m",
+      "attractions": "",
+      "place": "Magurka Wiślańska",
+      "trail_intersections": "odbija do Bielska-Białej (Straconka) 10:30 – 12 h przez Skrzyczne 1:50 h, Szczyrk 3:30 h, Schronisko PTTK na Klimczoku 5:20 – 5:40 h, przełęcz Kołowrót 6:20 – 6:50 h, Bystrą 7:10 – 7:50 h, Stację PKP Wilkowice-Bystra 7:50 – 8:40 h oraz Schronisko PTTK na Magurce Wilkowickiej 9:30 – 10:30 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "48,3 km",
+      "time_hours": "13:45",
+      "elevation": "1108 m",
+      "attractions": "",
+      "place": "Magurka Radziechowska",
+      "trail_intersections": "Ostre 1:40 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "49,9 km",
+      "time_hours": "14:05",
+      "elevation": "1039 m",
+      "attractions": "",
+      "place": "Hala Radziechowska",
+      "trail_intersections": "Radziechowy 1:45 h"
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "51,7 km",
+      "time_hours": "14:30",
+      "elevation": "1034 m",
+      "attractions": "",
+      "place": "Glinne",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Śląski",
+      "distance": "57,8 km",
+      "time_hours": "16:05",
+      "elevation": "413 m",
+      "attractions": "",
+      "place": "Węgierska Górka",
+      "trail_intersections": "Kamesznica Fajkówka 2:35 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "0,0 km",
+      "time_hours": "",
+      "elevation": "413 m",
+      "attractions": "",
+      "place": "Węgierska Górka",
+      "trail_intersections": "Kamesznica Fajkówka 2:35 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "2,6 km",
+      "time_hours": "0:35",
+      "elevation": "489 m",
+      "attractions": "",
+      "place": "Żabnica",
+      "trail_intersections": "Rajcza PKP 4:20 h przez Schronisko PTTK na Hali Boraczej 2:20 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "7,2 km",
+      "time_hours": "2:00",
+      "elevation": "857 m",
+      "attractions": "",
+      "place": "Abrahamów",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "10,3 km",
+      "time_hours": "2:55",
+      "elevation": "646 m",
+      "attractions": "",
+      "place": "Stacja Słowianka",
+      "trail_intersections": "Schronisko PTTK na Hali Boraczej 1:50 h przez Żabnicę Skałki 0:50 h; Bystra 1:25 h ← → Żywiec 6:40 – 7:30 h przez Romankę 1:45 h i; Sopotnię Małą 4:15 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "18,0 km",
+      "time_hours": "5:00",
+      "elevation": "1290 m",
+      "attractions": "",
+      "place": "Schronisko PTTK na Hali Rysiance",
+      "trail_intersections": "Złatna 1:25 h; Żabnica Skałki 1:50 h ← → Milówka PKP 3:20 h przez Schronisko PTTK na Hali Lipowskiej 0:10 h i Schronisko PTTK na Hali Boraczej 1:40 h; Rajcza PKP 3:30 h przez Schronisko PTTK na Hali Lipowskiej 0:10 h ← → Romanka 1 h; Bacówka PTTK na Krawcowym Wierchu 3:50 h przez Schronisko PTTK na Hali Lipowskiej 0:10 h i Złatną Szkołę 2 h ← → Sopotnia Wielka 1:35 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "20,1 km",
+      "time_hours": "5:30",
+      "elevation": "1216 m",
+      "attractions": "",
+      "place": "Trzy Kopce",
+      "trail_intersections": "Bacówka PTTK na Rycerzowej 6:45 h – 7:15 h przez Bacówkę PTTK na Krawcowym Wierchu 2:30 h i Glinkę 3:55 h oraz Soblówkę 5 – 5:15 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "26,5 km",
+      "time_hours": "6:55",
+      "elevation": "1330 m",
+      "attractions": "",
+      "place": "Schronisko PTTK na Hali Miziowej",
+      "trail_intersections": "Góra Pięciu Kopców 0:45 h; Góra Pięciu Kopców 0:45 h ← → Korbielów 1:40 h; Sopotnia Wielka 1:25 h ← → Korbielów 1:40 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "32,0 km",
+      "time_hours": "8:15",
+      "elevation": "808 m",
+      "attractions": "",
+      "place": "Przełęcz Glinne",
+      "trail_intersections": "Przełęcz Jałowiecka 7:30 – 8 h przez Korbielów 1 h i Krzyżówki 2:05 h oraz Halę Kamińskiego 5:30 – 6 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "36,4 km",
+      "time_hours": "9:25",
+      "elevation": "854 m",
+      "attractions": "",
+      "place": "Przełęcz pod Beskidem Krzyżowskim",
+      "trail_intersections": "Schronisko PTTK na Hali Miziowej 3:10 h przez Korbielów 0:55 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "40,6 km",
+      "time_hours": "10:35",
+      "elevation": "1046 m",
+      "attractions": "",
+      "place": "Jaworzyna",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "42,4 km",
+      "time_hours": "11:05",
+      "elevation": "830 m",
+      "attractions": "",
+      "place": "Przełęcz Głuchaczki",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "46,1 km",
+      "time_hours": "12:00",
+      "elevation": "1024 m",
+      "attractions": "",
+      "place": "Mędralowa Zachodnia",
+      "trail_intersections": "Przyborów Moczarki 1:35 h; Koszarawa Bystra 0:50 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "48,0 km",
+      "time_hours": "12:25",
+      "elevation": "1169 m",
+      "attractions": "",
+      "place": "Mędralowa",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "48,3 km",
+      "time_hours": "12:30",
+      "elevation": "1151 m",
+      "attractions": "",
+      "place": "Kolisty Groń",
+      "trail_intersections": "do szlaku 0:05 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "51,3 km",
+      "time_hours": "13:25",
+      "elevation": "998 m",
+      "attractions": "",
+      "place": "Przełęcz Jałowiecka Północna",
+      "trail_intersections": "Przełęcz Glinne 7:40 – 8:20 h przez Halę Kamińskiego 2:15 h i Krzyżówki 5:30 – 6 h oraz Korbielów 6:30 – 7 h; Sidzina przez Hucisko PKP 4:25 h i Zawoję 9:30 – 10:15 h oraz Przełęcz Kucałową ← → Żywieckie Rozstaje 0:35 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "52,1 km",
+      "time_hours": "13:40",
+      "elevation": "997 m",
+      "attractions": "",
+      "place": "Przełęcz Jałowiecka Południowa",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "53,0 km",
+      "time_hours": "14:00",
+      "elevation": "1100 m",
+      "attractions": "",
+      "place": "Żywieckie Rozstaje",
+      "trail_intersections": "odbija do Jabłonki 6:30 – 7 h przez Małą Babią Górę 1:10 h i Babią Górę 2:30 h oraz Kiczory 5:15 – 5:35 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "53,9 km",
+      "time_hours": "14:15",
+      "elevation": "1100 m",
+      "attractions": "",
+      "place": "Fickowe Rozstaje",
+      "trail_intersections": "Zawoja Widły 2:20 h przez Zawoję Czatoża 1:20 h ← → Schronisko PTTK na Markowych Szczawinach 0:40 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "56,3 km",
+      "time_hours": "14:55",
+      "elevation": "1180 m",
+      "attractions": "",
+      "place": "Schronisko PTTK na Markowych Szczawinach",
+      "trail_intersections": "Zawoja Czatoża 4:45 – 5 h przez Przełęcz Lipnicką 1:35 h, Zawoję Policzne 2:35 h i Zawoję Markowa 4:15 h; Zawoja Widły 2:05 h przez Zawoję Markowa 1:15 h; Zawoja Podryzowane 1:45 h; Perć Akademików !!! – odbija na Babią Górę 1:50 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "57,9 km",
+      "time_hours": "15:35",
+      "elevation": "1408 m",
+      "attractions": "",
+      "place": "Przełęcz Brona",
+      "trail_intersections": "Sidzina przez Małą Babią Górę 0:25 h, Hucisko PKP 6:50 – 7:20 h i Zawoję Centrum ← → na Babią Górę 1 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "60,0 km",
+      "time_hours": "16:35",
+      "elevation": "1725 m",
+      "attractions": "",
+      "place": "Babia Góra",
+      "trail_intersections": "Zawoja Widły 4:25 h przez Schronisko PTTK na Markowych Szczawinach 1:30 h; odbija do Jabłonki 5:10 – 5:30"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "62,8 km",
+      "time_hours": "17:25",
+      "elevation": "1367 m",
+      "attractions": "",
+      "place": "Sokolica",
+      "trail_intersections": "Szkolnikowe Rozstaje 0:35 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "65,0 km",
+      "time_hours": "18:10",
+      "elevation": "1012 m",
+      "attractions": "",
+      "place": "Przełęcz Lipnicka",
+      "trail_intersections": "(Szlak im. Karola Wojtyły) Przełęcz Kucałowa 2:55 h; Schronisko PTTK na Markowych Szczawinach 1:40 h ← → Zawoja Czatoża 3:15 h przez Zawoję Policzne 1 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "70,7 km",
+      "time_hours": "19:50",
+      "elevation": "1298 m",
+      "attractions": "",
+      "place": "Cyl Hali Śmietanowej",
+      "trail_intersections": "Zawoja Podryzowane 1:40 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "72,5 km",
+      "time_hours": "20:25",
+      "elevation": "1369 m",
+      "attractions": "",
+      "place": "Polica",
+      "trail_intersections": "Schronisko PTTK na Starych Wierchach 11 – 11:45 h przez Przełęcz Zubrzycką 1:15 h i Żelaźnicę 6:30 – 7 h oraz Rdzawkę (stację paliwową) 9:40 – 10:15 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "74,5 km",
+      "time_hours": "21:05",
+      "elevation": "1170 m",
+      "attractions": "",
+      "place": "Przełęcz Kucałowa",
+      "trail_intersections": "(Szlak im. Karola Wojtyły) odbija do Skawicy 2:10 h; Skawica 2:10 h; Juszczyn PKP 3:05 h; Schronisko PTTK na Hali Krupowej 0:05 h ← → Sidzina Wielka Polana 1:15 h; Jabłonka przez Zawoję Centrum 2:25 h i Hucisko PKP 8:10 – 8:40 h oraz Babią Górę ← → Sidzina Dąb 2 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "75,7 km",
+      "time_hours": "21:20",
+      "elevation": "1247 m",
+      "attractions": "",
+      "place": "Okrąglica",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "81,1 km",
+      "time_hours": "22:50",
+      "elevation": "845 m",
+      "attractions": "",
+      "place": "Judaszka",
+      "trail_intersections": "dołącza ze Skawy PKP 4:35 h przez Sidzinę Dąb 1:30 h i Wysoką 3:50 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "82,2 km",
+      "time_hours": "23:05",
+      "elevation": "875 m",
+      "attractions": "",
+      "place": "Drobny Wierch",
+      "trail_intersections": "odbija do Kojszówki PKP 1:10 h i PKS 1:15 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "83,3 km",
+      "time_hours": "23:20",
+      "elevation": "887 m",
+      "attractions": "",
+      "place": "Cupel",
+      "trail_intersections": "Trzebunia 7:15 – 7:45 h przez Osielec 1:20 h i Skomielną Czarną 4:20 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "87,9 km",
+      "time_hours": "24:20",
+      "elevation": "448 m",
+      "attractions": "",
+      "place": "Bystra Podhalańska",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "92,0 km",
+      "time_hours": "25:15",
+      "elevation": "482 m",
+      "attractions": "",
+      "place": "Jordanów (rynek)",
+      "trail_intersections": "Wieliczka przez Lubień 4:20 h i Dobczyce; Brzeźnica PKP przez Bieńkówkę 4:30 h i Lanckoronę ← Jordanów (rynek) → Łopuszna przez Luboń Wielki 4 h i Rabkę-Zdrój 6:20 – 6:30 h oraz Turbacz"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "97,5 km",
+      "time_hours": "26:30",
+      "elevation": "463 m",
+      "attractions": "",
+      "place": "Skawa PKP",
+      "trail_intersections": "Kojszówka 6:20 – 6:30 h przez Sidzinę Dąb 3:10 h"
+    },
+    {
+      "section": "Beskid Żywiecki i Makowski",
+      "distance": "100,8 km",
+      "time_hours": "27:15",
+      "elevation": "605 m",
+      "attractions": "",
+      "place": "Zakopianka",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Gorce",
+      "distance": "0,0 km",
+      "time_hours": "",
+      "elevation": "605 m",
+      "attractions": "",
+      "place": "Zakopianka",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Gorce",
+      "distance": "4,4 km",
+      "time_hours": "1:00",
+      "elevation": "481 m",
+      "attractions": "",
+      "place": "Rabka-Zdrój",
+      "trail_intersections": "Harkabuz 4:45 h przez Rabę Wyżną 3:05 h; Luboń Wielki 2:40 h"
+    },
+    {
+      "section": "Gorce",
+      "distance": "9,2 km",
+      "time_hours": "2:30",
+      "elevation": "815 m",
+      "attractions": "",
+      "place": "Maciejowa",
+      "trail_intersections": "Rabka-Zdrój Słone (szkoła) 0:35 h"
+    },
+    {
+      "section": "Gorce",
+      "distance": "10,3 km",
+      "time_hours": "2:55",
+      "elevation": "853 m",
+      "attractions": "",
+      "place": "Bacówka PTTK na Maciejowej",
+      "trail_intersections": "Piątkowa Góra (kościół św. Krzyża) 2:30 h przez Ponice 0:55 h ← → Poręba Górna 1 h"
+    },
+    {
+      "section": "Gorce",
+      "distance": "13,8 km",
+      "time_hours": "3:50",
+      "elevation": "983 m",
+      "attractions": "",
+      "place": "Schronisko PTTK na Starych Wierchach",
+      "trail_intersections": "Luboń Wielki 4:30 h przez Olszówkę 1:50 h; Polica 11 – 12:30 h przez Pyzówkę PKP 2 h i Żeleźnicę 4:35 h; Nowy Targ Kowaniec 2:15 h przez Obidową 0:25 h ← → Obidowiec 0:45 h"
+    },
+    {
+      "section": "Gorce",
+      "distance": "15,9 km",
+      "time_hours": "4:35",
+      "elevation": "1106 m",
+      "attractions": "",
+      "place": "Obidowiec",
+      "trail_intersections": "odbija do Koninek 1:15 h"
+    },
+    {
+      "section": "Gorce",
+      "distance": "20,2 km",
+      "time_hours": "5:55",
+      "elevation": "1310 m",
+      "attractions": "",
+      "place": "Turbacz",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Gorce",
+      "distance": "20,4 km",
+      "time_hours": "6:00",
+      "elevation": "1278 m",
+      "attractions": "",
+      "place": "Schronisko PTTK na Turbaczu",
+      "trail_intersections": "Nowy Targ-Kowaniec1:55 h ← → Tymbark PKP 10:30 – 12 h przez Kudłoń 2:05 h i Lubomierz Przysłop 3:50 h oraz Mogielicę 7 – 7:40 h; Nowy Targ Kowaniec 2 h ← → Szczebel 7:30 h przez Muzeum Biograficzne Władysława Orkana „Orkanówka” w Porębie Wielkiej 2:35 h i Rabę Niżną PKP 4:50 – 5 h; Brzeźnica PKP przez Koninki 1:40 h, Olszówkę 3:30 h, Rabkę-Zdrój 4:45 h, Luboń Wielki 7:15 – 8:15 h, Jordanów 10 – 12 h, Koskową Górę i Lanckoronę ← → Łopuszna 2:40 h"
+    },
+    {
+      "section": "Gorce",
+      "distance": "21,1 km",
+      "time_hours": "6:10",
+      "elevation": "1180 m",
+      "attractions": "",
+      "place": "Hala Długa",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Gorce",
+      "distance": "22,6 km",
+      "time_hours": "6:30",
+      "elevation": "1269 m",
+      "attractions": "",
+      "place": "Polana Gabrowska Duża",
+      "trail_intersections": "Grywałd 8 – 9 h przez Gorc 2:20 h i Ochotnicę Dolną (ośrodek zdrowia) 4:10 h oraz Lubań 6:30 – 7:15 h"
+    },
+    {
+      "section": "Gorce",
+      "distance": "23,5 km",
+      "time_hours": "6:45",
+      "elevation": "1282 m",
+      "attractions": "",
+      "place": "Kiczora",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Gorce",
+      "distance": "24,4 km",
+      "time_hours": "7:00",
+      "elevation": "1180 m",
+      "attractions": "",
+      "place": "Zielenica",
+      "trail_intersections": "Łopuszna (ośrodek Zarębek) 1:45 h"
+    },
+    {
+      "section": "Gorce",
+      "distance": "29,4 km",
+      "time_hours": "8:10",
+      "elevation": "846 m",
+      "attractions": "",
+      "place": "Przełęcz Knurowska",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Gorce",
+      "distance": "32,0 km",
+      "time_hours": "9:00",
+      "elevation": "915 m",
+      "attractions": "",
+      "place": "Studzionki",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Gorce",
+      "distance": "39,9 km",
+      "time_hours": "11:15",
+      "elevation": "1036 m",
+      "attractions": "",
+      "place": "Morgi",
+      "trail_intersections": "Polana Gabrowska Duża – 6 – 6:40 h przez Ochotnicę Dolną (ośrodek zdrowia) 1:20 h i Gorc 3:55 h ← Morgi → Lubań 0:50 h"
+    },
+    {
+      "section": "Gorce",
+      "distance": "42,4 km",
+      "time_hours": "12:05",
+      "elevation": "1211 m",
+      "attractions": "",
+      "place": "Lubań",
+      "trail_intersections": "odbija do Grywałdu 1:55 h; Tarnów przez Ochotnicę Dolną 1:40 h, Kamienica 3:40 h, Limanową 8:40 – 10 h, Jezioro Rożnowskie 13 – 18 h, Gródek nad Dunajcem, Ciężkowice i Tuchów ← → Wielki Rogacz przez Czorsztyn 2:10 h, Trzy Korony 4:40 – 5:10 h, Schronisko PTTK „Orlica” 7:45 – 8:45 h i Wysoką"
+    },
+    {
+      "section": "Gorce",
+      "distance": "42,9 km",
+      "time_hours": "12:10",
+      "elevation": "1200 m",
+      "attractions": "",
+      "place": "Średni Groń",
+      "trail_intersections": "Jaworzynka 4:20 h przez Tylmanową Rzeka I PKS 2:20 h"
+    },
+    {
+      "section": "Gorce",
+      "distance": "52,4 km",
+      "time_hours": "14:55",
+      "elevation": "420 m",
+      "attractions": "",
+      "place": "Krościenko nad Dunajcem",
+      "trail_intersections": "Sromowce Niżne 2:40 h przez Przełęcz Szopka 1:35 h i Schronisko PTTK „Trzy Korony” 2:25 h; Czertezik 1:15 h ← Krościenko nad Dunajcem → Sokolica 1:10 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "0,0 km",
+      "time_hours": "",
+      "elevation": "420 m",
+      "attractions": "",
+      "place": "Krościenko nad Dunajcem",
+      "trail_intersections": "Sromowce Niżne 2:40 h przez Przełęcz Szopka 1:35 h i Schronisko PTTK „Trzy Korony” 2:25 h; Czertezik 1:15 h ← Krościenko nad Dunajcem → Sokolica 1:10 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "5,5 km",
+      "time_hours": "2:25",
+      "elevation": "983 m",
+      "attractions": "Popradzki P.K.",
+      "place": "Dzwonkówka",
+      "trail_intersections": "Modyń 7 h przez Łącko 3:40 h ← → Szafranówka 2:40 h przez Bacówka pod Bereśnikiem 0:50 h i Szczawnicę 1:45 h oraz Palenicę 2:30 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "6,4 km",
+      "time_hours": "2:40",
+      "elevation": "832 m",
+      "attractions": "",
+      "place": "Przełęcz Przysłop",
+      "trail_intersections": "Obidza Zarębki 1:45 h; Jazowsko 2:30 h przez Obidzę Zarębki 1:40 h – ew. (szlakiem gminnym ) Gołkowice (kościół) 4:20 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "12,3 km",
+      "time_hours": "4:35",
+      "elevation": "1175 m",
+      "attractions": "",
+      "place": "Schronisko PTTK na Przehybie",
+      "trail_intersections": "Szczawnica 2:25 h ← → Wielka Przehyba 0:20 h; Szczawnica 2:10 h ← → Jazowsko 2:50 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "13,7 km",
+      "time_hours": "4:55",
+      "elevation": "1155 m",
+      "attractions": "",
+      "place": "Wielka Przehyba (zach. zbocze)",
+      "trail_intersections": "skręca do Rytra PKP i PKS 2:45 h; Stary Sącz PKP 3:55 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "16,0 km",
+      "time_hours": "5:30",
+      "elevation": "1207 m",
+      "attractions": "",
+      "place": "Mała Radziejowa",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "16,9 km",
+      "time_hours": "6:05",
+      "elevation": "1262 m",
+      "attractions": "",
+      "place": "Radziejowa",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "17,8 km",
+      "time_hours": "6:20",
+      "elevation": "1106 m",
+      "attractions": "",
+      "place": "Przełęcz Żłobki",
+      "trail_intersections": "Roztoka Wielka (pomnik) 2:25 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "18,6 km",
+      "time_hours": "6:35",
+      "elevation": "1182 m",
+      "attractions": "",
+      "place": "Wielki Rogacz",
+      "trail_intersections": "Tarnów przez Przełęcz Rozdziela 1:45 h, Wysoką 3 h, Szafranówkę 4:50 – 5 h, Schronisko PTTK „Orlica” 5:40 – 5:50 h, Sokolicę 6:30 – 7 h, Trzy Korony 8:30 – 9:30 h, Czorsztyn 10:45 – 12 h, Lubań 13 – 15 h, Limanową, Jezioro Rożnowskie, Gródek nad Dunajcem, Ciężkowice i Tuchów.; Zobacz artykuł o szlaku Tarnów – Wielki Rogacz"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "21,7 km",
+      "time_hours": "7:20",
+      "elevation": "1001 m",
+      "attractions": "",
+      "place": "Niemcowa",
+      "trail_intersections": "Piwniczna-Zdrój PKP 1:40 h; Chatka pod Niemcową 0:10 h; (szlak gminny) Roztoka Ryterska 1:45 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "24,1 km",
+      "time_hours": "8:00",
+      "elevation": "763 m",
+      "attractions": "",
+      "place": "Kordowiec",
+      "trail_intersections": "(szlak gminny) Sucha Struga (Kretówki) 2:20 h przez Młodów PKP 1 h; (szlak gminny) Rytro PKP 1:05 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "28,4 km",
+      "time_hours": "9:25",
+      "elevation": "338 m",
+      "attractions": "",
+      "place": "Rytro (PKP i PKS)",
+      "trail_intersections": "Szczawnica 6 – 6:30 h przez Schronisko PTTK na Przehybie 3:50 h; (szlak gminny) Kordowiec 1:40 h; (szlak gminny) Kanarkówka 1:55 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "30,3 km",
+      "time_hours": "10:35",
+      "elevation": "719 m",
+      "attractions": "",
+      "place": "Sucha Struga (Kretówki)",
+      "trail_intersections": "(szlak gminny) Kordowiec 2:20 h przez Młodów PKP 1 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "31,5 km",
+      "time_hours": "10:55",
+      "elevation": "844 m",
+      "attractions": "",
+      "place": "Schronisko Cyrla",
+      "trail_intersections": "(szlak gminny) Życzanów PKS 1:45 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "32,7 km",
+      "time_hours": "11:15",
+      "elevation": "921 m",
+      "attractions": "",
+      "place": "Makowica (zach. zbocze) – okolice Polany Wyrąb",
+      "trail_intersections": "Barcice PKP 2:30 h; Nowy Sącz PKP 4 h przez Żeleźnikową Małą 2:25 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "36,1 km",
+      "time_hours": "12:15",
+      "elevation": "1044 m",
+      "attractions": "",
+      "place": "Hala Pisana",
+      "trail_intersections": "Piwniczna-Zdrój 2:05 h ← → Frycowa PKS 2:25 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "40,8 km",
+      "time_hours": "13:20",
+      "elevation": "1061 m",
+      "attractions": "",
+      "place": "Schronisko PTTK na Hali Łabowskiej",
+      "trail_intersections": "Piwniczna-Zdrój PKP 2:35 h przez Łomnicę-Zdrój 1:40 h ← → Łabowa PKS 2:05 h; Łomnica-Zdrój PKP 2:35 h przez Łomnicę Zdrój (pocztę i szkołę) 2:05 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "48,1 km",
+      "time_hours": "15:00",
+      "elevation": "1082 m",
+      "attractions": "",
+      "place": "Runek",
+      "trail_intersections": "Żegiestów-Zdrój PKS 3:50 h przez Bacówkę PTTK nad Wierchomlą 0:35 h i Pustą Wielką 1:50 h oraz Żegiestów Palenicę 2:35 h ← → Leluchów PKP 8 – 9 h przez Drabiakówkę 1:05 h, przełęcz Krzyżową 1:35 h, Krynicę Zdrój 2:10 h i Górę Parkową 2:40 h oraz Powroźnik 5 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "51,4 km",
+      "time_hours": "16:00",
+      "elevation": "1114 m",
+      "attractions": "",
+      "place": "Jaworzyna Krynicka",
+      "trail_intersections": "Muszyna 2:25 h przez Złockie 1:45 h ← → Diabelski Kamień 0:45 h przez Muzeum Turystyki Górskiej PTTK na Jaworzynie Krynickiej 0:20 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "52,4 km",
+      "time_hours": "16:25",
+      "elevation": "962 m",
+      "attractions": "",
+      "place": "Diabelski Kamień – Diabla Dziura",
+      "trail_intersections": "Muszyna 3:20 h przez Muzeum Turystyki Górskiej PTTK na Jaworzynie Krynickiej 0:30 h i Jaworzynę Krynicką 0:55 h oraz Złockie 2:40 h ← → Stróże PKP przez Przełęcz Krzyżową 1 h, Krynicę Zdrój 1:35 h, Huzary 2:35 h, Dzielec 4:10 h, Lackową 5:30 – 6 h, Wysową Zdrój, Kozie Żebro, Skwirtne, Magurę Małastowską, Przełęcz Zdżar, Szymbark i Maślaną Górę; Zobacz artykuł o Szlaku Wincentego Pola"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "54,6 km",
+      "time_hours": "17:10",
+      "elevation": "601 m",
+      "attractions": "",
+      "place": "Czarny Potok (Ośr. wyp. AR) PKS",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "58,0 km",
+      "time_hours": "18:15",
+      "elevation": "572 m",
+      "attractions": "",
+      "place": "Krynica-Zdrój",
+      "trail_intersections": "Kopciowa PKS 2:10 h przez Przełęcz Krzyżową 0:45 h i Drabiakówkę 1:15 h ← Krynica-Zdrój → Kopciowa PKS 2:30 h przez Górę Parkową 0:30 h i Huzary 1:10 h; Żegiestów-Zdrój PKS 6:15 – 6:45 h przez Przełęcz Krzyżową 0:45 h, Drabiakówkę 1:15 h, Runek 2:40 h, Bacówkę PTTK nad Wierchomlą 3:15 h i Pustą Wielką 4:30 h oraz Żegiestów Palenicę 5:10 – 5:20 h ← Krynica-Zdrój → Leluchów PKP 6 – 6:45 h przez Górę Parkową 0:30 h i Powroźnik 2:50 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "59,0 km",
+      "time_hours": "18:25",
+      "elevation": "582 m",
+      "attractions": "",
+      "place": "Krynica-Zdrój (kościół NMP Wniebowziętej)",
+      "trail_intersections": "Muszyna 5:10 h przez Przełęcz Krzyżową 0:45 h, Muzeum Turystyki Górskiej PTTK na Jaworzynie Krynickiej 2:20 h i Jaworzynę Krynicką 2:45 h oraz Złockie 4:30 h ← → Huzary 1 h"
+    },
+    {
+      "section": "Beskid Sądecki",
+      "distance": "62,4 km",
+      "time_hours": "19:25",
+      "elevation": "864 m",
+      "attractions": "Popradzki P.K.",
+      "place": "Huzary",
+      "trail_intersections": "Drabiakówka 2:20 h przez Kopciową PKS 1:20 h ← → Drabiakówka 2:15 h przez Górę Parkową 0:35 h i Krynicę-Zdrój 1 h oraz Przełęcz Krzyżową 1:45 h; Kopiec Pułaskiego w Krynicy-Zdroju 0:15 h ← → Tylicz 1 h; (Szlak Wincentego Pola) odchodzi do Stróż PKP przez Dzielec 1:35 h, Lackową 3 – 3:30 h, Wysową Zdrój, Kozie Żebro, Skwirtne, Magurę Małastowską, Przełęcz Zdżar, Szymbark i Maślaną Górę"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "0,0 km",
+      "time_hours": "",
+      "elevation": "864 m",
+      "attractions": "",
+      "place": "Huzary",
+      "trail_intersections": "Drabiakówka 2:20 h przez Kopciową PKS 1:20 h ← → Drabiakówka 2:15 h przez Górę Parkową 0:35 h i Krynicę-Zdrój 1 h oraz Przełęcz Krzyżową 1:45 h; Kopiec Pułaskiego w Krynicy-Zdroju 0:15 h ← → Tylicz 1 h; (Szlak Wincentego Pola) – odchodzi do Stróż PKP przez Dzielec 1:35 h, Lackową 3 – 3:30 h, Wysową Zdrój, Kozie Żebro, Skwirtne, Magurę Małastowską, Przełęcz Zdżar, Szymbark i Maślaną Górę"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "2,7 km",
+      "time_hours": "1:00",
+      "elevation": "629 m",
+      "attractions": "",
+      "place": "Mochnaczka Niżna",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "6,7 km",
+      "time_hours": "",
+      "elevation": "530 m",
+      "attractions": "",
+      "place": "Banica",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "8,7 km",
+      "time_hours": "",
+      "elevation": "550 m",
+      "attractions": "",
+      "place": "droga do Izb",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "14,0 km",
+      "time_hours": "4:00",
+      "elevation": "560 m",
+      "attractions": "",
+      "place": "Ropki",
+      "trail_intersections": "Niebieski szlak turystyczny Rzeszów – Grybów; Grybów przez Bordiów Wierch – Homolę – Wawrzkę i Chełm ← Ropki → Rzeszów przez Wysową-Zdrój – Przełęcz Regetowską – Jaworzynę Konieczniańską – Konieczną – Przełęcz Beskid nad Ożenną – Ożenną – Hutę Polańską – Barwinek – Przełęcz Dukielską – Przełęcz Radoszycką – a dalej przez: Bieszczady Zachodnie, Góry Sanocko-Turczańskie, Pogórze Przemyskie i Pogórze Dynowskie; Ostry Wierch przez Przełęcz Prehyba i Białą Skałę"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "17,0 km",
+      "time_hours": "4:55",
+      "elevation": "450 m",
+      "attractions": "",
+      "place": "Hańczowa",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "20,2 km",
+      "time_hours": "6:55",
+      "elevation": "847 m",
+      "attractions": "",
+      "place": "Kozie Żebro",
+      "trail_intersections": "(Szlak Wincentego Pola); Stróże przez Skwirtne, Smerekowiec, Magurę Małastowską, Przełęcz Zdżar, Szymbark i Maślaną Górę ← → Muszyna przez Wysową-Zdrój, Ostry Wierch, Lackową, Huzary, Krynicę-Zdrój i Jaworzynę Krynicką"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "23,2 km",
+      "time_hours": "7:40",
+      "elevation": "535 m",
+      "attractions": "",
+      "place": "Regietów",
+      "trail_intersections": "Wysowa-Zdrój przez Przełęcz Regetowską i Przełęcz Wysowską oraz Blechnarkę"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "24,9 km",
+      "time_hours": "",
+      "elevation": "771 m",
+      "attractions": "",
+      "place": "Rotunda",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "28,3 km",
+      "time_hours": "9:40",
+      "elevation": "475 m",
+      "attractions": "",
+      "place": "Zdynia (Ług)",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "30,7 km",
+      "time_hours": "",
+      "elevation": "684 m",
+      "attractions": "",
+      "place": "Popowe Wierchy",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "33,4 km",
+      "time_hours": "12:10",
+      "elevation": "570 m",
+      "attractions": "",
+      "place": "Krzywa",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "36,0 km",
+      "time_hours": "13:10",
+      "elevation": "500 m",
+      "attractions": "",
+      "place": "Wołowiec",
+      "trail_intersections": "Folusz przez Banicę i Bartne ← → Przełęcz Dujawa przez Nieznajową i Radocynę"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "40,1 km",
+      "time_hours": "15:10",
+      "elevation": "620 m",
+      "attractions": "",
+      "place": "Bacówka PTTK w Bartnem",
+      "trail_intersections": "Szalowa PKP przez Banicę, Magurę Małastowską, Obocz, Siary i Gorlice"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "41,6 km",
+      "time_hours": "",
+      "elevation": "625 m",
+      "attractions": "",
+      "place": "Przełęcz Majdan",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "42,2 km",
+      "time_hours": "16:40",
+      "elevation": "842 m",
+      "attractions": "",
+      "place": "Magura",
+      "trail_intersections": "Gorlice PKP i PKS przez Wątkową, Kornuty, Barwinok, Mały Ferdel, Wapienne i Męcinę Wielką ← → Ożenna przez Folusz, Mrukową, Nowy Żmigród, Grzywacką Górę, Kąty, Obszar Ochrony Ścisłej Kamień, Krempną i Wysokie"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "45,4 km",
+      "time_hours": "",
+      "elevation": "801 m",
+      "attractions": "",
+      "place": "Świerzowa",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "49,1 km",
+      "time_hours": "19:00",
+      "elevation": "635 m",
+      "attractions": "",
+      "place": "Ostrysz (wsch. zbocze)",
+      "trail_intersections": "Mrukowa przez Kaplicę pod Trzema Kopcami ← Ostrysz → Przełęcz Hałbowska przez Kotań"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "50,3 km",
+      "time_hours": "",
+      "elevation": "705 m",
+      "attractions": "",
+      "place": "Kolanin",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "55,6 km",
+      "time_hours": "21:20",
+      "elevation": "577 m",
+      "attractions": "",
+      "place": "Przełęcz Hałbowska",
+      "trail_intersections": "Ostrysz (wsch. zbocze) przez Kotań ← → Krempna"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "58,0 km",
+      "time_hours": "21:55",
+      "elevation": "630 m",
+      "attractions": "",
+      "place": "Obszar Ochrony Ścisłej Kamień",
+      "trail_intersections": "Ożenna przez Krempną i Wysokie ← → Grzywacka Góra przez Kąty"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "62,2 km",
+      "time_hours": "23:10",
+      "elevation": "335 m",
+      "attractions": "",
+      "place": "Kąty",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "66,3 km",
+      "time_hours": "24:10",
+      "elevation": "540 m",
+      "attractions": "",
+      "place": "Grzywacka Góra (płd zbocze)",
+      "trail_intersections": "skręca do Gorlic PKP i PKS przez Nowy Żmigród, Mrukową, Folusz, Magurę, Wątkową, Kornuty, Barwinok, Mały Ferdel, Wapienne i Męcinę Wielką"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "68,0 km",
+      "time_hours": "",
+      "elevation": "641 m",
+      "attractions": "",
+      "place": "Łysa Góra",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "70,9 km",
+      "time_hours": "",
+      "elevation": "651 m",
+      "attractions": "",
+      "place": "Polana",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "73,9 km",
+      "time_hours": "26:10",
+      "elevation": "558 m",
+      "attractions": "",
+      "place": "Chyrowa",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "78,0 km",
+      "time_hours": "27:40",
+      "elevation": "600 m",
+      "attractions": "",
+      "place": "Chyrowa (płd zbocze)",
+      "trail_intersections": "Dukla przez Kardasz"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "82,3 km",
+      "time_hours": "29:00",
+      "elevation": "500 m",
+      "attractions": "",
+      "place": "Pustelnia Świętego Jana",
+      "trail_intersections": "Barwinek przez Stasiane, Ostrą, Czerwony Horb i Zyndranową; Rezerwat Tysiąclecia na Cergowej Górze przez Nową Wieś"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "83,4 km",
+      "time_hours": "29:20",
+      "elevation": "350 m",
+      "attractions": "",
+      "place": "Droga krajowa nr 9 między Nową Wsią a Trzcianą",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "87,6 km",
+      "time_hours": "31:00",
+      "elevation": "716 m",
+      "attractions": "",
+      "place": "Cergowa",
+      "trail_intersections": "Dukla przez Rezerwat Tysiąclecia na Cergowej Górze ← → Stasiane przez Zawadkę Rymanowską i Piotrusia"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "92,6 km",
+      "time_hours": "32:30",
+      "elevation": "415 m",
+      "attractions": "",
+      "place": "Lubatowa",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "93,6 km",
+      "time_hours": "",
+      "elevation": "480 m",
+      "attractions": "",
+      "place": "Żabia (płd.-wsch. zbocze)",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "96,4 km",
+      "time_hours": "33:45",
+      "elevation": "400 m",
+      "attractions": "",
+      "place": "Iwonicz-Zdrój",
+      "trail_intersections": "Rymanów-Zdrój 2 h przez Górę Przymiarki 1:15 h; Klimkówka (Kościółek Świętokrzyski) 1:10 h; Las Piekliska (kapliczka) 1 h (szlak im. F. Piwarskiego); Góra Żabia 1 h (szlak im W. Bełzy); Las Grabiński 1:30 h przez Cyrenajkę 0:50 h; Bałucianka (cerkiew) 1:40 h przez Górę Przymiarki 1:15 h ← → Warzelnia Soli 1:15 h przez Źródło Bełkotka 0:15 h"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "104,7 km",
+      "time_hours": "36:00",
+      "elevation": "380 m",
+      "attractions": "",
+      "place": "Rymanów-Zdrój",
+      "trail_intersections": "Iwonicz-Zdrój przez Kopę; Rymanów-Zdrój przez Wołtuszową (szlak wokół uzdrowiska)"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "106,8 km",
+      "time_hours": "",
+      "elevation": "450 m",
+      "attractions": "",
+      "place": "Rymanów-Zdrój (Wołtuszowa)",
+      "trail_intersections": "Rymanów-Zdrój (leśniczówka) przez Zamczyska; Rymanów-Zdrój ← → Rymanów-Zdrój"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "110,6 km",
+      "time_hours": "38:00",
+      "elevation": "470 m",
+      "attractions": "",
+      "place": "Wisłoczek",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "113,3 km",
+      "time_hours": "",
+      "elevation": "388 m",
+      "attractions": "",
+      "place": "Rudawka Rymanowska",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "115,6 km",
+      "time_hours": "39:00",
+      "elevation": "390 m",
+      "attractions": "",
+      "place": "Puławy Dolne",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "118,4 km",
+      "time_hours": "39:30",
+      "elevation": "460 m",
+      "attractions": "",
+      "place": "Puławy Górne",
+      "trail_intersections": "Besko przez Pastwiska ← → Rezerwat Bukowica"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "121,1 km",
+      "time_hours": "41:00",
+      "elevation": "750 m",
+      "attractions": "",
+      "place": "Rezerwat Bukowica",
+      "trail_intersections": "skręca do Komańczy PKP przez Moszczaniec, Babę, Garb Średni i Dołżycę"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "128,4 km",
+      "time_hours": "43:15",
+      "elevation": "700 m",
+      "attractions": "",
+      "place": "Pasmo Bukowicy",
+      "trail_intersections": "Wola Piotrowa ← Pasmo Bukowicy → Baba przez Wisłok Wielki i Wisłok Górny"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "130,1 km",
+      "time_hours": "",
+      "elevation": "778 m",
+      "attractions": "",
+      "place": "Tokarnia",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "132,9 km",
+      "time_hours": "",
+      "elevation": "545 m",
+      "attractions": "",
+      "place": "Przybyszów",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "136,7 km",
+      "time_hours": "45:15",
+      "elevation": "640 m",
+      "attractions": "",
+      "place": "Kamień (płd zbocze)",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "142,0 km",
+      "time_hours": "",
+      "elevation": "666 m",
+      "attractions": "",
+      "place": "Wahalowski Wierch",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "146,9 km",
+      "time_hours": "",
+      "elevation": "460 m",
+      "attractions": "",
+      "place": "Komańcza Letnisko PKP",
+      "trail_intersections": "Komańcza PKP ← → Komańcza PKP (szlak wokół miejscowości)"
+    },
+    {
+      "section": "Beskid Niski",
+      "distance": "147,4 km",
+      "time_hours": "47:15",
+      "elevation": "450 m",
+      "attractions": "",
+      "place": "Komańcza PKP",
+      "trail_intersections": "Besko przez Dołżycę, Garb Średni, Babę, Moszczaniec, Rezerwat Bukowica, Puławy Górne i Pastwiska"
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "0,0 km",
+      "time_hours": "",
+      "elevation": "450 m",
+      "attractions": "",
+      "place": "Komańcza PKP",
+      "trail_intersections": "Besko przez Dołżycę, Garb Średni, Babę, Moszczaniec, Rezerwat Bukowica, Puławy Górne i Pastwiska"
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "2,7 km",
+      "time_hours": "0:50",
+      "elevation": "446 m",
+      "attractions": "← Ciśniańsko-Wetliński P.K.",
+      "place": "Prełuki",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "5,6 km",
+      "time_hours": "1:35",
+      "elevation": "496 m",
+      "attractions": "",
+      "place": "Duszatyn",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "9,6 km",
+      "time_hours": "2:40",
+      "elevation": "698 m",
+      "attractions": "",
+      "place": "Jeziorka Duszatyńskie – Rezerwat Zwiezło",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "13,2 km",
+      "time_hours": "3:45",
+      "elevation": "997 m",
+      "attractions": "",
+      "place": "Chryszczata",
+      "trail_intersections": "Schronisko Kropiwne 2:30 h przez Rabe 1:20 h; Sanok PKP i PKS przez Turzańsk 1:35 h, Suliłę 2:05 h, Morochów PKP i Stróże Wielkie; (Szlak dojściowy do bazy namiotowej PTTK Rabe) Wola Michowa 4:35 h przez SBN Rabe 1:10 h i Jaworne 2:35 h (UWAGA: Szlak słabo widoczny)"
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "17,7 km",
+      "time_hours": "5:05",
+      "elevation": "816 m",
+      "attractions": "",
+      "place": "Przełęcz Żebrak",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "20,2 km",
+      "time_hours": "6:00",
+      "elevation": "992 m",
+      "attractions": "",
+      "place": "Jaworne",
+      "trail_intersections": "(Szlak dojściowy do bazy namiotowej PTTK Rabe) Wola Michowa 2 h ← → Chryszczata 2:40 h przez SBN Rabe 1:05 h (UWAGA: Szlak słabo widoczny)"
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "20,9 km",
+      "time_hours": "6:10",
+      "elevation": "928 m",
+      "attractions": "",
+      "place": "Jaworne (płd.-wsch. zbocze)",
+      "trail_intersections": "Przełęcz Mieczysława Orłowicza 10 – 11:20 h przez Kołonice (Łubne) 1:20 h, Jabłonki 1:35 h, Łopiennik 4:05 h, Dołżycę PKP 5:10 – 5:20 h, Czereninę 6:45 – 7:15 h i Bacówkę PTTK „Jaworzec” 8 – 8:30 h"
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "24,0 km",
+      "time_hours": "6:50",
+      "elevation": "1071 m",
+      "attractions": "",
+      "place": "Wołosań (Patryja)",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "30,5 km",
+      "time_hours": "8:20",
+      "elevation": "820 m",
+      "attractions": "",
+      "place": "Hon",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "31,5 km",
+      "time_hours": "8:35",
+      "elevation": "657 m",
+      "attractions": "",
+      "place": "Bacówka PTTK „Pod Honem”",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "33,0 km",
+      "time_hours": "9:00",
+      "elevation": "562 m",
+      "attractions": "(V – IX)",
+      "place": "Cisna",
+      "trail_intersections": "Przełęcz nad Roztokami Górnymi 2:25 h przez Majdan (skrzyżowanie) 0:35 h, Liszną 1 h i Roztoki Górne 2 h"
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "38,4 km",
+      "time_hours": "10:45",
+      "elevation": "1097 m",
+      "attractions": "",
+      "place": "Małe Jasło",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "40,4 km",
+      "time_hours": "11:35",
+      "elevation": "1153 m",
+      "attractions": "",
+      "place": "Jasło",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "42,0 km",
+      "time_hours": "12:05",
+      "elevation": "1101 m",
+      "attractions": "",
+      "place": "Okrąglik",
+      "trail_intersections": "Grybów przez Przełęcz nad Roztokami Górnymi 1 h, Czerenin, Przejście graniczne Balnica-Osadné, Nowy Łupków, a dalej przez: Beskid Niski ← → Rzeszów przez Dziurkowiec 2:10 h, Riabą Skałę 2:40 h, Czoło 3:20 h, Borsuk 3:55 h, Czerteż 4:45 h, Hrubki 5:10 h, Kamienną 5:35 – 5:45 h, Krzemieniec 6 – 6:15 h, Wielką Rawkę 6:40 – 7 h, Ustrzyki Górne 8:10 – 9 h, Wołosate 9:20 – 10:20 h, Przełęcz pod Tarnicą 11 – 12:20 h, a dalej przez: Góry Sanocko-Turczańskie, Pogórze Przemyskie i Pogórze Dynowskie; Zobacz artykuł o szlaku Rzeszów – Grybów"
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "44,3 km",
+      "time_hours": "12:45",
+      "elevation": "1102 m",
+      "attractions": "",
+      "place": "Fereczata",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "50,0 km",
+      "time_hours": "14:05",
+      "elevation": "602 m",
+      "attractions": "",
+      "place": "Smerek Wieś",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "55,3 km",
+      "time_hours": "16:10",
+      "elevation": "1222 m",
+      "attractions": "",
+      "place": "Smerek",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "56,5 km",
+      "time_hours": "16:35",
+      "elevation": "1075 m",
+      "attractions": "",
+      "place": "Przełęcz Mieczysława Orłowicza",
+      "trail_intersections": "Jaworne (płd.-wsch. zbocze) 10:15 – 11:15 h przez Bacówkę PTTK „Jaworzec” 1:55 h, Czereninę 3:50 h, Dołżycę PKP 5 h, Łopiennik 6:30 – 6:50 h, Jabłonki 8:20 – 8:50 h i Kołonice (Łubne) 8:40 – 9:10 h"
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "59,2 km",
+      "time_hours": "17:25",
+      "elevation": "1253 m",
+      "attractions": "",
+      "place": "Połonina Wetlińska (Osadzki Wierch)",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "62,0 km",
+      "time_hours": "18:10",
+      "elevation": "1228 m",
+      "attractions": "",
+      "place": "Schronisko PTTK „Chatka Puchatka” na Połoninie Wetlińskiej",
+      "trail_intersections": "Przełęcz Wyżna 0:55 h"
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "65,0 km",
+      "time_hours": "19:20",
+      "elevation": "738 m",
+      "attractions": "",
+      "place": "Brzegi Górne",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "70,8 km",
+      "time_hours": "21:25",
+      "elevation": "1230 m",
+      "attractions": "",
+      "place": "Połonina Caryńska",
+      "trail_intersections": "Jawornik 6 – 6:20 h przez Przełęcz Wyżniańską 1:15 h, Bacówkę PTTK Pod Małą Rawką 1:35 h, Małą Rawkę 2:35 h i Wetlinę (kościół) 4:50 – 5 h ← → Magura Stuposiańska (płd.-wsch. zbocze – szlak ) 1:50 h przez Przysłup Caryński (Koliba Studencka) 1:15 h"
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "74,5 km",
+      "time_hours": "22:30",
+      "elevation": "656 m",
+      "attractions": "",
+      "place": "Ustrzyki Górne",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "79,5 km",
+      "time_hours": "24:30",
+      "elevation": "1240 m",
+      "attractions": "",
+      "place": "Szeroki Wierch (zach. szczyt)",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "81,8 km",
+      "time_hours": "25:10",
+      "elevation": "1315 m",
+      "attractions": "",
+      "place": "Szeroki Wierch (Tarniczka)",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "82,0 km",
+      "time_hours": "25:15",
+      "elevation": "1276 m",
+      "attractions": "",
+      "place": "Przełęcz pod Tarnicą",
+      "trail_intersections": "Tarnica 0:15 h; Grybów przez Wołosate 1:20 h, Ustrzyki Górne 2:30 h, Wielką Rawkę 4:40 – 5 h, Krzemieniec 5:15 – 5:35 h, Kamienną 5:40 – 6 h, Hrubki 6:05 – 6:25 h, Czerteż 6:30 – 6:50 h, Borsuk 7:15 – 7:45 h, Czoło 7:50 – 8:30 h, Riabą Skałę 8:30 – 9:10 h, Dziurkowiec, 8:55 – 9:35 h, Okrąglik 10:45 – 11:45 h i Przełęcz nad Roztokami Górnymi 11:40 – 12:50 h, a dalej przez: Beskid Niski ← → Przełęcz Goprowców 0:15 h,"
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "83,2 km",
+      "time_hours": "25:30",
+      "elevation": "1160 m",
+      "attractions": "",
+      "place": "Przełęcz Goprowców",
+      "trail_intersections": "odbija do Rzeszowa przez Krzemień 0:20 h, Bukowe Berdo (kulminacja najwyższego szczytu) 0:40 h, Bukowe Berdo (płn szczyt) 1:10 h, Pszczeliny (Widełki) PKS 3:10 h, Magurę Stuposiańską 4:40 – 5 h, Dwernik (kościół) 5:40 – 6 h, Dwernik (skrzyżowanie) 6:15 – 6:35 h, Otryt (Chata Socjologa) 7:20 – 7:50 h, Polanę 10:30 – 11:30 h, a dalej przez: Góry Sanocko-Turczańskie, Pogórze Przemyskie i Pogórze Dynowskie; Zobacz artykuł o szlaku Rzeszów – Grybów"
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "85,7 km",
+      "time_hours": "25:55",
+      "elevation": "1320 m",
+      "attractions": "",
+      "place": "Kopa Bukowska",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "88,0 km",
+      "time_hours": "26:20",
+      "elevation": "1333 m",
+      "attractions": "",
+      "place": "Halicz",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "89,2 km",
+      "time_hours": "26:45",
+      "elevation": "1280 m",
+      "attractions": "",
+      "place": "Rozsypaniec",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "90,3 km",
+      "time_hours": "27:05",
+      "elevation": "1107 m",
+      "attractions": "",
+      "place": "Przełęcz Bukowska",
+      "trail_intersections": ""
+    },
+    {
+      "section": "Bieszczady",
+      "distance": "97,2 km",
+      "time_hours": "28:50",
+      "elevation": "724 m",
+      "attractions": "",
+      "place": "Wołosate",
+      "trail_intersections": "Niebieski szlak turystyczny Rzeszów – Grybów"
+    }
+  ],
+  "meta": {
+    "title": "Główny Szlak Beskidzki – punkty i odcinki - Free Download",
+    "description": "Punkty Głównego Szlaku Beskidzkiego w podziale na odcinki, z odległościami, wysokością nad poziomem morza, atrakcjami i skrzyżowaniami szlaków. Contains 178 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Główny Szlak Beskidzki – punkty i odcinki | ListBase",
+    "seo_description": "Download Główny Szlak Beskidzki – punkty i odcinki — 178 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 178 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/G%C5%82%C3%B3wny_Szlak_Beskidzki"
+    ]
+  }
+}

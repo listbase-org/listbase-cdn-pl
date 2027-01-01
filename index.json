@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2027-01-01T02:24:33.115Z",
-  "total_datasets": 679,
-  "total_records": 1104093,
+  "generated": "2027-01-01T02:24:42.194Z",
+  "total_datasets": 680,
+  "total_records": 1104271,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -17343,6 +17343,34 @@
         "xlsx": {
           "name": "pl-dlugodystansowe-szlaki-rowerowe_PL.xlsx",
           "size": 9785
+        }
+      }
+    },
+    {
+      "id": "pl-glowny-szlak-beskidzki-punkty",
+      "name": "Główny Szlak Beskidzki – punkty i odcinki",
+      "category": "tourism",
+      "record_count": 178,
+      "columns": [
+        "section",
+        "distance",
+        "time_hours",
+        "elevation",
+        "attractions",
+        "place",
+        "trail_intersections"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/G%C5%82%C3%B3wny_Szlak_Beskidzki",
+      "updated": "2027-01",
+      "size": 58714,
+      "files": {
+        "csv": {
+          "name": "pl-glowny-szlak-beskidzki-punkty_PL.csv",
+          "size": 28667
+        },
+        "xlsx": {
+          "name": "pl-glowny-szlak-beskidzki-punkty_PL.xlsx",
+          "size": 20547
         }
       }
     },
