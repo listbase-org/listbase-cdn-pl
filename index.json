@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2026-12-31T02:24:22.349Z",
-  "total_datasets": 677,
-  "total_records": 1103994,
+  "generated": "2027-01-01T02:24:23.511Z",
+  "total_datasets": 678,
+  "total_records": 1104000,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -7102,6 +7102,30 @@
         "xlsx": {
           "name": "pl-prezydenci_PL.xlsx",
           "size": 9461
+        }
+      }
+    },
+    {
+      "id": "pl-referenda-ogolnokrajowe-frekwencja",
+      "name": "Frekwencja w ogólnokrajowych referendach w Polsce (1996–2023)",
+      "category": "politics",
+      "record_count": 6,
+      "columns": [
+        "year",
+        "referendum",
+        "turnout"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Referenda_w_Polsce",
+      "updated": "2027-01",
+      "size": 2204,
+      "files": {
+        "csv": {
+          "name": "pl-referenda-ogolnokrajowe-frekwencja_PL.csv",
+          "size": 278
+        },
+        "xlsx": {
+          "name": "pl-referenda-ogolnokrajowe-frekwencja_PL.xlsx",
+          "size": 6916
         }
       }
     },
