@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2027-01-01T02:24:23.511Z",
-  "total_datasets": 678,
-  "total_records": 1104000,
+  "generated": "2027-01-01T02:24:33.115Z",
+  "total_datasets": 679,
+  "total_records": 1104093,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -16030,6 +16030,31 @@
         "xlsx": {
           "name": "pl-kluby-medale-mistrzostw-polski_PL.xlsx",
           "size": 8191
+        }
+      }
+    },
+    {
+      "id": "pl-mistrzostwa-polski-siatkowka-mezczyzni",
+      "name": "Mistrzostwa Polski w piłce siatkowej mężczyzn – medaliści",
+      "category": "sports",
+      "record_count": 93,
+      "columns": [
+        "year",
+        "champion",
+        "runner_up",
+        "third_place"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Mistrzostwa_Polski_w_pi%C5%82ce_siatkowej_m%C4%99%C5%BCczyzn",
+      "updated": "2027-01",
+      "size": 16638,
+      "files": {
+        "csv": {
+          "name": "pl-mistrzostwa-polski-siatkowka-mezczyzni_PL.csv",
+          "size": 6689
+        },
+        "xlsx": {
+          "name": "pl-mistrzostwa-polski-siatkowka-mezczyzni_PL.xlsx",
+          "size": 9762
         }
       }
     },
