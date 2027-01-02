@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2027-01-01T02:24:42.194Z",
-  "total_datasets": 680,
-  "total_records": 1104271,
+  "generated": "2027-01-02T02:19:15.704Z",
+  "total_datasets": 681,
+  "total_records": 1104293,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -5133,6 +5133,33 @@
         "xlsx": {
           "name": "pl-apteki_PL.xlsx",
           "size": 302662
+        }
+      }
+    },
+    {
+      "id": "pl-bazy-lotniczego-pogotowia-ratunkowego",
+      "name": "Bazy Lotniczego Pogotowia Ratunkowego w Polsce",
+      "category": "health",
+      "record_count": 22,
+      "columns": [
+        "callsign",
+        "city",
+        "base",
+        "aircraft_model",
+        "operating_hours",
+        "voivodeship"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Lotnicze_Pogotowie_Ratunkowe",
+      "updated": "2027-01",
+      "size": 6969,
+      "files": {
+        "csv": {
+          "name": "pl-bazy-lotniczego-pogotowia-ratunkowego_PL.csv",
+          "size": 2206
+        },
+        "xlsx": {
+          "name": "pl-bazy-lotniczego-pogotowia-ratunkowego_PL.xlsx",
+          "size": 8045
         }
       }
     },

@@ -1,0 +1,232 @@
+{
+  "id": "pl-bazy-lotniczego-pogotowia-ratunkowego",
+  "name": "Bazy Lotniczego Pogotowia Ratunkowego w Polsce",
+  "title": "Bazy Lotniczego Pogotowia Ratunkowego w Polsce",
+  "description": "Wykaz baz śmigłowcowej służby ratownictwa medycznego (HEMS) w Polsce wraz z lokalizacją, modelami śmigłowców i godzinami działania.",
+  "category": "health",
+  "source": "https://pl.wikipedia.org/wiki/Lotnicze_Pogotowie_Ratunkowe",
+  "source_url": "https://pl.wikipedia.org/wiki/Lotnicze_Pogotowie_Ratunkowe",
+  "updated": "2027-01",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "callsign",
+      "label": "Callsign",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "base",
+      "label": "Base",
+      "type": "string"
+    },
+    {
+      "key": "aircraft_model",
+      "label": "Aircraft Model",
+      "type": "string"
+    },
+    {
+      "key": "operating_hours",
+      "label": "Operating Hours",
+      "type": "string"
+    },
+    {
+      "key": "voivodeship",
+      "label": "Voivodeship",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "callsign": "Ratownik 1",
+      "city": "Białystok",
+      "base": "Lotnisko Białystok-Krywlany",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "podlaskie"
+    },
+    {
+      "callsign": "Ratownik 2",
+      "city": "Bydgoszcz",
+      "base": "Lądowisko Żołędowo",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "kujawsko-pomorskie"
+    },
+    {
+      "callsign": "Ratownik 3",
+      "city": "Gdańsk",
+      "base": "Port Lotniczy Gdańsk",
+      "aircraft_model": "EC135",
+      "operating_hours": "całodobowo",
+      "voivodeship": "pomorskie"
+    },
+    {
+      "callsign": "Ratownik 4",
+      "city": "Katowice",
+      "base": "Lotnisko Katowice-Muchowiec",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "śląskie"
+    },
+    {
+      "callsign": "Ratownik 5",
+      "city": "Kielce",
+      "base": "Lotnisko Kielce-Masłów",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "świętokrzyskie"
+    },
+    {
+      "callsign": "Ratownik 6",
+      "city": "Kraków",
+      "base": "Lądowisko Kraków-Kokotów",
+      "aircraft_model": "EC135",
+      "operating_hours": "całodobowo",
+      "voivodeship": "małopolskie"
+    },
+    {
+      "callsign": "Ratownik 7",
+      "city": "Lublin",
+      "base": "Lądowisko LPR Janowice 32A",
+      "aircraft_model": "EC135",
+      "operating_hours": "całodobowo",
+      "voivodeship": "lubelskie"
+    },
+    {
+      "callsign": "Ratownik 8",
+      "city": "Olsztyn",
+      "base": "Lądowisko Gryźliny",
+      "aircraft_model": "EC135",
+      "operating_hours": "całodobowo",
+      "voivodeship": "warmińsko-mazurskie"
+    },
+    {
+      "callsign": "Ratownik 9",
+      "city": "Poznań",
+      "base": "Port lotniczy Poznań-Ławica",
+      "aircraft_model": "EC135",
+      "operating_hours": "całodobowo",
+      "voivodeship": "wielkopolskie"
+    },
+    {
+      "callsign": "Ratownik 10",
+      "city": "Sanok",
+      "base": "Lądowisko Sanok",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "podkarpackie"
+    },
+    {
+      "callsign": "Ratownik 11",
+      "city": "Szczecin",
+      "base": "Port lotniczy Szczecin-Goleniów",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "zachodniopomorskie"
+    },
+    {
+      "callsign": "Ratownik 12",
+      "city": "Warszawa",
+      "base": "Lądowisko Babice",
+      "aircraft_model": "EC135",
+      "operating_hours": "całodobowo",
+      "voivodeship": "mazowieckie"
+    },
+    {
+      "callsign": "Ratownik 13",
+      "city": "Wrocław",
+      "base": "Port lotniczy Wrocław-Strachowice",
+      "aircraft_model": "EC135",
+      "operating_hours": "całodobowo",
+      "voivodeship": "dolnośląskie"
+    },
+    {
+      "callsign": "Ratownik 15",
+      "city": "Zielona Góra",
+      "base": "Lotnisko Zielona Góra-Przylep",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "lubuskie"
+    },
+    {
+      "callsign": "Ratownik 16",
+      "city": "Łódź",
+      "base": "Port lotniczy Łódź-Lublinek",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "łódzkie"
+    },
+    {
+      "callsign": "Ratownik 17",
+      "city": "Suwałki",
+      "base": "Baza LPR w Suwałkach",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "podlaskie"
+    },
+    {
+      "callsign": "Ratownik 18",
+      "city": "Płock",
+      "base": "Lotnisko Płock",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "mazowieckie"
+    },
+    {
+      "callsign": "Ratownik 19",
+      "city": "Sokołów Podlaski",
+      "base": "Baza LPR w Sokołowie Podlaskim",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "mazowieckie"
+    },
+    {
+      "callsign": "Ratownik 21",
+      "city": "Ostrów Wielkopolski",
+      "base": "Lotnisko Ostrów Wielkopolski-Michałków",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "wielkopolskie"
+    },
+    {
+      "callsign": "Ratownik 22",
+      "city": "Koszalin",
+      "base": "Lądowisko Koszalin-Zegrze Pomorskie",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00 (baza sezonowa)",
+      "voivodeship": "zachodniopomorskie"
+    },
+    {
+      "callsign": "Ratownik 23",
+      "city": "Opole",
+      "base": "Lotnisko Opole-Polska Nowa Wieś",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "opolskie"
+    },
+    {
+      "callsign": "Ratownik 24",
+      "city": "Gorzów Wielkopolski",
+      "base": "Lądowisko Gorzów Wlkp.-Szpital",
+      "aircraft_model": "EC135",
+      "operating_hours": "od 7:00 do 20:00",
+      "voivodeship": "lubuskie"
+    }
+  ],
+  "meta": {
+    "title": "Bazy Lotniczego Pogotowia Ratunkowego w Polsce - Free Download",
+    "description": "Wykaz baz śmigłowcowej służby ratownictwa medycznego (HEMS) w Polsce wraz z lokalizacją, modelami śmigłowców i godzinami działania. Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bazy Lotniczego Pogotowia Ratunkowego w Polsce | ListBase",
+    "seo_description": "Download Bazy Lotniczego Pogotowia Ratunkowego w Polsce — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Lotnicze_Pogotowie_Ratunkowe"
+    ]
+  }
+}
