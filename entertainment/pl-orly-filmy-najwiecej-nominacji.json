@@ -1,0 +1,238 @@
+{
+  "id": "pl-orly-filmy-najwiecej-nominacji",
+  "name": "Filmy z co najmniej dziesięcioma nominacjami do Orłów",
+  "title": "Filmy z co najmniej dziesięcioma nominacjami do Orłów",
+  "description": "Polskie filmy, które otrzymały dziesięć lub więcej nominacji do Polskich Nagród Filmowych Orły, wraz z liczbą zdobytych nagród.",
+  "category": "entertainment",
+  "source": "https://pl.wikipedia.org/wiki/Polskie_Nagrody_Filmowe",
+  "source_url": "https://pl.wikipedia.org/wiki/Polskie_Nagrody_Filmowe",
+  "updated": "2027-01",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "film",
+      "label": "Film",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "nominations",
+      "label": "Nominations",
+      "type": "number"
+    },
+    {
+      "key": "awards",
+      "label": "Awards",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "film": "Kos",
+      "year": "2023",
+      "nominations": "16",
+      "awards": "6"
+    },
+    {
+      "film": "25 lat niewinności. Sprawa Tomka Komendy",
+      "year": "2020",
+      "nominations": "15",
+      "awards": "7"
+    },
+    {
+      "film": "Biała odwaga",
+      "year": "2024",
+      "nominations": "15",
+      "awards": "2"
+    },
+    {
+      "film": "Dom dobry",
+      "year": "2025",
+      "nominations": "13",
+      "awards": "5"
+    },
+    {
+      "film": "Boże Ciało",
+      "year": "2019",
+      "nominations": "15",
+      "awards": "11"
+    },
+    {
+      "film": "Wołyń",
+      "year": "2017",
+      "nominations": "14",
+      "awards": "9"
+    },
+    {
+      "film": "Dziewczyna z igłą",
+      "year": "2024",
+      "nominations": "13",
+      "awards": "11"
+    },
+    {
+      "film": "Rewers",
+      "year": "2009",
+      "nominations": "13",
+      "awards": "8"
+    },
+    {
+      "film": "Pianista",
+      "year": "2002",
+      "nominations": "13",
+      "awards": "8"
+    },
+    {
+      "film": "Bogowie",
+      "year": "2015",
+      "nominations": "13",
+      "awards": "7"
+    },
+    {
+      "film": "Życie jako śmiertelna choroba / przenoszona drogą płciową",
+      "year": "2000",
+      "nominations": "12",
+      "awards": "7"
+    },
+    {
+      "film": "Prymas. Trzy lata z tysiąca",
+      "year": "2000",
+      "nominations": "12",
+      "awards": "1"
+    },
+    {
+      "film": "Jack Strong",
+      "year": "2015",
+      "nominations": "12",
+      "awards": "1"
+    },
+    {
+      "film": "Zimna wojna",
+      "year": "2018",
+      "nominations": "12",
+      "awards": "7"
+    },
+    {
+      "film": "Cicha noc",
+      "year": "2017",
+      "nominations": "11",
+      "awards": "10"
+    },
+    {
+      "film": "Katyń",
+      "year": "2007",
+      "nominations": "11",
+      "awards": "7"
+    },
+    {
+      "film": "Pan Tadeusz",
+      "year": "1999",
+      "nominations": "11",
+      "awards": "6"
+    },
+    {
+      "film": "Tydzień z życia mężczyzny",
+      "year": "1999",
+      "nominations": "11",
+      "awards": "0"
+    },
+    {
+      "film": "Mój Nikifor",
+      "year": "2004",
+      "nominations": "10",
+      "awards": "6"
+    },
+    {
+      "film": "Wesele",
+      "year": "2004",
+      "nominations": "10",
+      "awards": "6"
+    },
+    {
+      "film": "Cześć Tereska",
+      "year": "2001",
+      "nominations": "10",
+      "awards": "5"
+    },
+    {
+      "film": "Dług",
+      "year": "1999",
+      "nominations": "10",
+      "awards": "5"
+    },
+    {
+      "film": "Ostatnia rodzina",
+      "year": "2017",
+      "nominations": "10",
+      "awards": "4"
+    },
+    {
+      "film": "Obława",
+      "year": "2012",
+      "nominations": "10",
+      "awards": "4"
+    },
+    {
+      "film": "33 sceny z życia",
+      "year": "2008",
+      "nominations": "10",
+      "awards": "4"
+    },
+    {
+      "film": "Persona non grata",
+      "year": "2005",
+      "nominations": "10",
+      "awards": "4"
+    },
+    {
+      "film": "Historia kina w Popielawach",
+      "year": "1998",
+      "nominations": "10",
+      "awards": "4"
+    },
+    {
+      "film": "Weiser",
+      "year": "2001",
+      "nominations": "10",
+      "awards": "3"
+    },
+    {
+      "film": "Edi",
+      "year": "2002",
+      "nominations": "10",
+      "awards": "2"
+    },
+    {
+      "film": "Pręgi",
+      "year": "2004",
+      "nominations": "10",
+      "awards": "1"
+    },
+    {
+      "film": "Kroniki domowe",
+      "year": "1998",
+      "nominations": "10",
+      "awards": "1"
+    },
+    {
+      "film": "Tam i z powrotem",
+      "year": "2002",
+      "nominations": "10",
+      "awards": "0"
+    }
+  ],
+  "meta": {
+    "title": "Filmy z co najmniej dziesięcioma nominacjami do Orłów - Free Download",
+    "description": "Polskie filmy, które otrzymały dziesięć lub więcej nominacji do Polskich Nagród Filmowych Orły, wraz z liczbą zdobytych nagród. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Filmy z co najmniej dziesięcioma nominacjami do Orłów | ListBase",
+    "seo_description": "Download Filmy z co najmniej dziesięcioma nominacjami do Orłów — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Polskie_Nagrody_Filmowe"
+    ]
+  }
+}
