@@ -1,0 +1,400 @@
+{
+  "id": "pl-prezesi-izb-sadu-najwyzszego",
+  "name": "Prezesi Sądu Najwyższego kierujący pracą jego izb",
+  "title": "Prezesi Sądu Najwyższego kierujący pracą jego izb",
+  "description": "Lista prezesów Sądu Najwyższego kierujących pracą poszczególnych izb Sądu Najwyższego w Polsce oraz okresy pełnienia przez nich funkcji.",
+  "category": "law",
+  "source": "https://pl.wikipedia.org/wiki/Sąd_Najwyższy_(Polska)",
+  "source_url": "https://pl.wikipedia.org/wiki/Sąd_Najwyższy_(Polska)",
+  "updated": "2027-01",
+  "record_count": 59,
+  "columns": [
+    {
+      "key": "chamber",
+      "label": "Chamber",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "term",
+      "label": "Term",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "chamber": "Izby Karnej",
+      "name": "Kazimierz Bzowski",
+      "term": "13 kwietnia 1945 – 7 kwietnia 1951",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Marian Mazur",
+      "term": "7 kwietnia 1951 – 31 stycznia 1953",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Kazimierz Borys",
+      "term": "31 stycznia 1953 – 10 grudnia 1956",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Stefan Kurowski",
+      "term": "10 grudnia 1956 – 5 sierpnia 1958",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Zygmunt Opuszyński",
+      "term": "5 sierpnia 1958 – 22 maja 1962",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Franciszek Wróblewski",
+      "term": "22 maja 1962 – 7 kwietnia 1975",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Bogdan Dzięcioł",
+      "term": "7 kwietnia 1975 – 29 maja 1990",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Andrzej Murzynowski",
+      "term": "29 czerwca 1990 – 29 maja 1996",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Zbigniew Doda",
+      "term": "29 maja 1996 – 4 lutego 1999",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Lech Paprzycki",
+      "term": "4 lutego 1999 – 30 sierpnia 2016",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Stanisław Zabłocki",
+      "term": "30 sierpnia 2016 – 13 lutego 2020",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "p.o. Wiesław Kozielewicz",
+      "term": "14 lutego 2020 – 25 maja 2020",
+      "notes": "pełnił funkcję po przejściu w stan spoczynku S. Zabłockiego"
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Michał Laskowski",
+      "term": "26 maja 2020 – 26 maja 2023",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Zbigniew Kapiński",
+      "term": "27 maja 2023 – 27 maja 2026",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "p.o. Igor Zgoliński",
+      "term": "13 czerwca 2026-19 listopada 2026",
+      "notes": "pełnił funkcję po powołaniu Z. Kapińskiego na I prezesa SN"
+    },
+    {
+      "chamber": "Izby Karnej",
+      "name": "Igor Zgoliński",
+      "term": "od 20 listopada 2026",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "Artur Sieradzki",
+      "term": "15 kwietnia 1945 – 31 maja 1948",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "Witold Święcicki",
+      "term": "28 września 1948 – 24 grudnia 1954",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "Zbigniew Resich",
+      "term": "24 grudnia 1954 – 18 grudnia 1956",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "Bronisław Dobrzański",
+      "term": "18 grudnia 1956 – 23 stycznia 1958",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "Zbigniew Resich",
+      "term": "23 stycznia 1958 – 23 maja 1967",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "Jan Pawlak",
+      "term": "23 maja 1967 – 1 października 1981",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "Antoni Filcek",
+      "term": "1 października 1981 – 19 grudnia 1983",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "Wacław Sutkowski",
+      "term": "19 grudnia 1983 – 29 czerwca 1990",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "Stanisław Rudnicki",
+      "term": "29 czerwca 1990 – 21 listopada 1996",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "Tadeusz Ereciński",
+      "term": "21 listopada 1996 – 30 sierpnia 2016",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "Dariusz Zawistowski",
+      "term": "30 sierpnia 2016 – 30 sierpnia 2021",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "p.o. Małgorzata Manowska",
+      "term": "2 września 2021 – 30 września 2021",
+      "notes": "pełniła funkcję po zakończeniu kadencji D. Zawistowskiego"
+    },
+    {
+      "chamber": "Izby Cywilnej",
+      "name": "Joanna Misztal-Konecka",
+      "term": "od 30 września 2021",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Pracy i Ubezpieczeń Społecznych",
+      "name": "Zygmunt Opuszyński",
+      "term": "12 maja 1962 – 22 maja 1972",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Pracy i Ubezpieczeń Społecznych",
+      "name": "Franciszek Rusek",
+      "term": "22 maja 1972 – 5 listopada 1981",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Pracy i Ubezpieczeń Społecznych",
+      "name": "Tadeusz Szymanek",
+      "term": "17 grudnia 1981 – 29 czerwca 1990",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Pracy i Ubezpieczeń Społecznych",
+      "name": "Jan Wasilewski",
+      "term": "29 czerwca 1990 – 15 maja 2001",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Pracy i Ubezpieczeń Społecznych",
+      "name": "Walerian Sanetra",
+      "term": "15 maja 2001 – 14 grudnia 2013",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Pracy i Ubezpieczeń Społecznych",
+      "name": "Teresa Flemming-Kulesza",
+      "term": "21 stycznia 2014 – 30 sierpnia 2016",
+      "notes": "pierwsza kobieta na stanowisku prezesa Izby SN"
+    },
+    {
+      "chamber": "Izby Pracy i Ubezpieczeń Społecznych",
+      "name": "Józef Iwulski",
+      "term": "30 sierpnia 2016 – 30 sierpnia 2021",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Pracy i Ubezpieczeń Społecznych",
+      "name": "Piotr Prusinowski",
+      "term": "2 września 2021 – 2 września 2024",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Pracy i Ubezpieczeń Społecznych",
+      "name": "p.o. Dawid Miąsik",
+      "term": "3 września 2024 – 19 sierpnia 2025",
+      "notes": "pełnił funkcję po zakończeniu kadencji P. Prusinowskiego"
+    },
+    {
+      "chamber": "Izby Pracy i Ubezpieczeń Społecznych",
+      "name": "p.o. Agnieszka Góra-Błaszczykowska",
+      "term": "19 sierpnia 2025 - 28 maja 2026",
+      "notes": "pełniła funkcję po zakończeniu kadencji P. Prusinowskiego"
+    },
+    {
+      "chamber": "Izby Pracy i Ubezpieczeń Społecznych",
+      "name": "p.o. Ewa Stryczyńska",
+      "term": "od 29 maja 2026",
+      "notes": "pełni funkcję po zakończeniu kadencji P. Prusinowskiego"
+    },
+    {
+      "chamber": "Izby Kontroli Nadzwyczajnej i Spraw Publicznych",
+      "name": "p.o. Dariusz Czajkowski",
+      "term": "24 października 2018 – 26 lutego 2019",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Kontroli Nadzwyczajnej i Spraw Publicznych",
+      "name": "Joanna Lemańska",
+      "term": "26 lutego 2019 – 26 lutego 2025",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Kontroli Nadzwyczajnej i Spraw Publicznych",
+      "name": "Krzysztof Wiak",
+      "term": "od 28 lutego 2025",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Odpowiedzialności Zawodowej",
+      "name": "p.o. Małgorzata Manowska",
+      "term": "15 lipca 2022 – 27 października 2022",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Odpowiedzialności Zawodowej",
+      "name": "Wiesław Kozielewicz",
+      "term": "27 października 2022 – 9 grudnia 2025",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Odpowiedzialności Zawodowej",
+      "name": "Maria Szczepaniec",
+      "term": "od 9 lipca 2026",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Dyscyplinarnej",
+      "name": "p.o. Jan Majchrowski",
+      "term": "10 października 2018 – 26 lutego 2019",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Dyscyplinarnej",
+      "name": "Tomasz Przesławski",
+      "term": "26 lutego 2019 – 26 lutego 2022",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Dyscyplinarnej",
+      "name": "Adam Roch",
+      "term": "27 lutego 2022 – 15 lipca 2022",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Wojskowej",
+      "name": "Aleksander Tarnowski",
+      "term": "22 lipca 1944 – 22 listopada 1945",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Wojskowej",
+      "name": "płk. Aleksander Michniewicz",
+      "term": "22 listopada 1945 – 18 marca 1947",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Wojskowej",
+      "name": "płk. Władysław Garnowski",
+      "term": "18 marca 1947 – 2 listopada 1947",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Wojskowej",
+      "name": "Wilhelm Świątkowski",
+      "term": "2 listopada 1947 – 15 maja 1954",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Wojskowej",
+      "name": "Jan Miłek",
+      "term": "15 maja 1954 – 21 maja 1962",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Wojskowej",
+      "name": "gen. Kazimierz Jankowski",
+      "term": "21 maja 1962 – 25 listopada 1971",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Wojskowej",
+      "name": "płk. Bogdan Dzięcioł",
+      "term": "25 listopada 1971 – 7 kwietnia 1975",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Wojskowej",
+      "name": "gen. bryg. Kazimierz Lipiński",
+      "term": "7 kwietnia 1975 – 29 czerwca 1990",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Wojskowej",
+      "name": "gen. dyw. rez. Janusz Godyń",
+      "term": "29 czerwca 1990 – 30 sierpnia 2016",
+      "notes": ""
+    },
+    {
+      "chamber": "Izby Wojskowej",
+      "name": "Wiesław Błuś",
+      "term": "30 sierpnia 2016 – 3 kwietnia 2018",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Prezesi Sądu Najwyższego kierujący pracą jego izb - Free Download",
+    "description": "Lista prezesów Sądu Najwyższego kierujących pracą poszczególnych izb Sądu Najwyższego w Polsce oraz okresy pełnienia przez nich funkcji. Contains 59 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Prezesi Sądu Najwyższego kierujący pracą jego izb | ListBase",
+    "seo_description": "Download Prezesi Sądu Najwyższego kierujący pracą jego izb — 59 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 59 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pl.wikipedia.org/wiki/Sąd_Najwyższy_(Polska)"
+    ]
+  }
+}

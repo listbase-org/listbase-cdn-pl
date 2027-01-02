@@ -1,8 +1,8 @@
 {
   "lang": "pl",
-  "generated": "2027-01-02T02:19:15.704Z",
-  "total_datasets": 681,
-  "total_records": 1104293,
+  "generated": "2027-01-02T02:19:28.021Z",
+  "total_datasets": 682,
+  "total_records": 1104352,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "math",
@@ -6230,6 +6230,31 @@
         "xlsx": {
           "name": "pl-pierwsi-prezesi-sadu-najwyzszego_PL.xlsx",
           "size": 8323
+        }
+      }
+    },
+    {
+      "id": "pl-prezesi-izb-sadu-najwyzszego",
+      "name": "Prezesi Sądu Najwyższego kierujący pracą jego izb",
+      "category": "law",
+      "record_count": 59,
+      "columns": [
+        "chamber",
+        "name",
+        "term",
+        "notes"
+      ],
+      "source": "https://pl.wikipedia.org/wiki/Sąd_Najwyższy_(Polska)",
+      "updated": "2027-01",
+      "size": 11562,
+      "files": {
+        "csv": {
+          "name": "pl-prezesi-izb-sadu-najwyzszego_PL.csv",
+          "size": 5416
+        },
+        "xlsx": {
+          "name": "pl-prezesi-izb-sadu-najwyzszego_PL.xlsx",
+          "size": 9270
         }
       }
     },
